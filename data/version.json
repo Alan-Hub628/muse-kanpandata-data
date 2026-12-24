@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "6.3",
-  "apk_url": "https://muse.ai/files/1435168729690621/1499887408885059/jw9hzaslavaixbp2ypnupk3p/fa-ren-chou-ma.apk",
-  "sha256": "3e5abe6ec67a85ca96c263b30ebc7de1e1fecd4b2493b1cf9bd4c21754d59468",
-  "expires_at": "2026-12-26T16:57:54+08:00",
-  "changelog": "v6.3：分時圖改富途格式，左走勢（價格／漲跌%雙軸、均價、前收虛線）右逐筆明細（可收合），下方成交量；台股價格軸漲停至跌停全距，大戶紅柱／散戶綠柱累積圖與控盤比例；國際期貨新浪價差推估、台股富果真實逐筆\nv6.2：每次啟動／回前景自動檢查更新，有新版跳提示一鍵下載安裝\nv6.1：國際期貨新浪近即時主源＋Yahoo備援，Finnhub選配\nv6.0：盤勢觸發清單新增條件③外資連續三日買超／賣超，三觸發置頂"
+  "versionCode": 55,
+  "versionName": "6.4",
+  "apk_url": "https://muse.ai/files/1435168729690621/1172141232307881/4ao0nptkwedp7t3fcjpnvvsw/fa-ren-chou-ma.apk",
+  "sha256": "d8af61c1c2257b9809c5e0f73e96944890064eecb93c12a2691a60d60bd7898a",
+  "expires_at": "2026-12-26T17:00:28+08:00",
+  "changelog": "v6.4：全App改深灰版面語言（頂部標題搜尋、文字分頁橘色底線、扁平區塊、底部功能列），詳情頁底部列分時/大戶散戶/價量/法人/新聞；保留全部功能\nv6.3：分時富途格式、台股大戶紅柱散戶綠柱\nv6.2：自動檢查更新\nv6.1：國際新浪+Yahoo、Finnhub選配"
 }
