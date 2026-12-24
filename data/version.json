@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "6.7",
-  "apk_url": "https://muse.ai/files/1435168729690621/1864878581303479/r15bsvthsrojmn3w9zvdfcpa/fa-ren-chou-ma.apk",
-  "sha256": "29255cf257b452cc32d57e2e3fc5bf9636a0aa6d3a2882ea343fdbe1e7f8afdf",
-  "expires_at": "2026-12-26T18:07:18+08:00",
-  "changelog": "v6.7：盤後最下方改外資／投信當天買賣超前十大（含收盤價、漲跌%、成交量）\nv6.6：盤後新增前十大價量表\nv6.5：移除上方分頁列，只保留底部功能列"
+  "versionCode": 59,
+  "versionName": "6.8",
+  "apk_url": "https://muse.ai/files/1435168729690621/2630334580725036/88kkagv6160lrbhzc2ds32mi/fa-ren-chou-ma.apk",
+  "sha256": "92bcd008b61a5b50eb39ed41ffcac37799a14eff81591858dc72c5abfe3bc186",
+  "expires_at": "2026-12-27T00:17:17+08:00",
+  "changelog": "v6.8：國際指數分時照 Mark 呈現（昨收白虛線、紅綠切色漸層、均價線、量柱，延遲約15分鐘非即時）\nv6.7：盤後最下方當天外資／投信買賣超前十大價量表\nv6.6：盤後新增前十大價量表"
 }
