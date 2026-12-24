@@ -1,8 +1,8 @@
 {
-  "versionCode": 62,
-  "versionName": "7.1",
-  "apk_url": "https://muse.ai/files/1435168729690621/1502335705180599/jnm3pvefst0dx6q39dyigx1e/fa-ren-chou-ma.apk",
-  "sha256": "586ec82516a10ff76c1c302b78af6ca7a219850cb35866bf430e042c767f701f",
-  "expires_at": "2026-12-27T00:40:38+08:00",
-  "changelog": "v7.1：修大盤加權/櫃買夜間空白（顯示最近交易日收盤、標日期，Yahoo備援）；台股電子盤改臺指期電子盤夜盤（原誤抓電子類股指數期貨）；電子盤鉅亨1分鐘回補全夜盤累積走勢（15:00起、昨收基準、紅綠、均價白線、量柱、高低標籤）＋期交所即時尾段\nv7.0：大盤最左＋即時走勢\nv6.9：新增大盤分頁；修股期夜盤報價"
+  "versionCode": 63,
+  "versionName": "7.2",
+  "apk_url": "https://muse.ai/files/1435168729690621/1076306415497127/xusxfp7a8q6wr61q94uzdlhe/fa-ren-chou-ma.apk",
+  "sha256": "fad5202994c310b8a4da1ccf4b82385a04aed5abf1d8545687856ca8fafaf14d",
+  "expires_at": "2026-12-27T00:48:18+08:00",
+  "changelog": "v7.2：修更新失敗洗版——期交所請求改輪替抓取（指數每輪、其他類別輪流、對照時段30秒一次），429硬停退避60秒不重試；股票MIS連線改Connection:close避免斷流、失敗拆半重試、退避15–60秒；錯誤訊息縮短、保留快取標時間\nv7.1：大盤加權/櫃買收盤備援、電子盤全夜盤累積走勢\nv7.0：大盤最左＋即時走勢"
 }
