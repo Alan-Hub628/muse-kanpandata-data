@@ -1,8 +1,8 @@
 {
-  "versionCode": 68,
-  "versionName": "7.7",
-  "apk_url": "https://muse.ai/files/1435168729690621/1924264529017299/h7y8va9mxp09155tc9swx4wl/fa-ren-chou-ma.apk",
-  "sha256": "22ece3af0e3c356d87818334d36182e5bd8676cea2ed7f34c8c864a302d22db1",
-  "expires_at": "2026-12-27T01:16:15+08:00",
-  "changelog": "v7.7：修富果/Finnhub金鑰無法儲存與測試連線（寫入後讀回驗證、儲存空間不足自動清舊快取重試、失敗保留欄位並顯示原因、儲存成功顯示長度、測試繞過冷卻佇列並顯示401/403/429/逾時原因）\nv7.6：更新速度改善與左右滑切頁"
+  "versionCode": 69,
+  "versionName": "7.8",
+  "apk_url": "https://muse.ai/files/1435168729690621/1821568128904350/2i859hjbc84hict1py9pkxgl/fa-ren-chou-ma.apk",
+  "sha256": "65729619a58fc54403e72f0753b919da82e8a136b574c8241873822f6f9724f1",
+  "expires_at": "2026-12-27T01:22:43+08:00",
+  "changelog": "v7.8：深修富果/Finnhub金鑰儲存與測試（獨立金鑰邏輯先於主程式執行、按鈕即時回饋與狀態框、儲存讀回驗證）；移除大盤焦點快訊加快更新；修櫃買指數空白（櫃買中心官方指數備援）與電子指數錯誤值防呆\nv7.7：修金鑰儲存與測試"
 }
