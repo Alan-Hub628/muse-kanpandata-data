@@ -1,8 +1,8 @@
 {
-  "versionCode": 67,
-  "versionName": "7.6",
-  "apk_url": "https://muse.ai/files/1435168729690621/2410467556363820/otamhphhoutkfouuymxkys33/fa-ren-chou-ma.apk",
-  "sha256": "464a3e137202f64b0638346f63daad1346740c606a48e8dbdf3f45043073344b",
-  "expires_at": "2026-12-27T01:09:21+08:00",
-  "changelog": "v7.6：更新速度改善（啟動報價與法人平行、可見分頁優先、股票優先批次並行＋非優先增量輪替、隱藏分頁不重繪、快取節流）；版本檢查改 GitHub API 繞過 CDN 快取＋每90秒/進設定頁檢查並直接安裝；左右滑動切換功能頁（圖表/橫滑表格/詳情不衝突）\nv7.5：設定大戶門檻與金鑰卡"
+  "versionCode": 68,
+  "versionName": "7.7",
+  "apk_url": "https://muse.ai/files/1435168729690621/1924264529017299/h7y8va9mxp09155tc9swx4wl/fa-ren-chou-ma.apk",
+  "sha256": "22ece3af0e3c356d87818334d36182e5bd8676cea2ed7f34c8c864a302d22db1",
+  "expires_at": "2026-12-27T01:16:15+08:00",
+  "changelog": "v7.7：修富果/Finnhub金鑰無法儲存與測試連線（寫入後讀回驗證、儲存空間不足自動清舊快取重試、失敗保留欄位並顯示原因、儲存成功顯示長度、測試繞過冷卻佇列並顯示401/403/429/逾時原因）\nv7.6：更新速度改善與左右滑切頁"
 }
