@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "7.9",
-  "apk_url": "https://muse.ai/files/1435168729690621/30027723793498312/ltyc10zwws3kixetulq1rtkd/fa-ren-chou-ma.apk",
-  "sha256": "83adc18c3000ba43b2f5552725347736a896d6b2203cc16aff3282c344af3f99",
-  "expires_at": "2026-12-27T01:29:22+08:00",
-  "changelog": "v7.9：深修大戶門檻儲存（獨立邏輯、預設鈕、讀回驗證、狀態回饋）；設定頁新增每來源診斷（成功/失敗時間與原因）；櫃買/電子/金融指數改MIS專用抓取(t00/o00/t13/t17)節流重試\nv7.8：深修金鑰儲存與測試；移除焦點快訊"
+  "versionCode": 71,
+  "versionName": "8.0",
+  "apk_url": "https://muse.ai/files/1435168729690621/1728855245414698/om3nbkkamh65qccj0rwojsg0/fa-ren-chou-ma.apk",
+  "sha256": "24f1531c8b13bb7c0c9f89baff2115e2eac7b206c42ca096c890764ff045f71b",
+  "expires_at": "2026-12-27T01:34:07+08:00",
+  "changelog": "v8.0：修期貨暫停更新（escHtml 宣告順序 TDZ）；診斷/全域錯誤不中斷報價更新，更新迴圈永遠重排\nv7.9：深修大戶門檻儲存；每來源診斷；櫃買/電子/金融指數MIS專用抓取"
 }
