@@ -1,0 +1,8 @@
+{
+  "versionCode": 48,
+  "versionName": "5.7",
+  "apk_url": "https://muse.ai/files/1435168729690621/2754738018317754/5j40y5ntabxv3zwfeti0ndct/fa-ren-chou-ma.apk",
+  "sha256": "05d4ef1938ef964385d24c3476b04ffe532f6a48bdc764386bf443d358b1a81b",
+  "expires_at": "2026-12-26T15:46:30+08:00",
+  "changelog": "v5.7：App 內檢查更新、一鍵下載並開啟系統安裝（每天自動檢查一次）\nv5.6：盤勢分析、有股期個股推薦評分、台指期做多做空建議\nv5.5：T86 出現時間、自選排序分組、警示中心、期現基差、資料時間戳"
+}
