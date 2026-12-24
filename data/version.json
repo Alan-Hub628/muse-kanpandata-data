@@ -1,8 +1,8 @@
 {
-  "versionCode": 75,
-  "versionName": "8.4",
-  "apk_url": "https://muse.ai/files/1435168729690621/2063148064350936/9idz6faxyq1re9q3w2xc4oov/fa-ren-chou-ma.apk",
-  "sha256": "9eac4d6df2be92f537df24864cc17d8b9197ddb15c8f3343093d7eb37210cec1",
-  "expires_at": "2026-12-27T01:42:48+08:00",
-  "changelog": "v8.4：國際/大盤詳情新增日線分頁（近180日日K、MA5/10/20/60/120/240、成交量、十字游標OHLC與均線值）；含v8.3功能列順序自訂"
+  "versionCode": 76,
+  "versionName": "8.5",
+  "apk_url": "https://muse.ai/files/1435168729690621/1736796961484163/ac5lxxu8dtarfnym8d6rd1ul/fa-ren-chou-ma.apk",
+  "sha256": "44d594c281f8f588907c2f3b0849f67dde636b65b313a3daaaf386783101cfe2",
+  "expires_at": "2026-12-27T01:49:49+08:00",
+  "changelog": "v8.5：夜盤期貨修復——期交所429限流冷卻退避（2-5分鐘不敲門）、穩態每輪單一請求降低限流、期交所失敗時臺指/小臺指改用鉅亨1分鐘備援並標來源"
 }
