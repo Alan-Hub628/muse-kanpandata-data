@@ -1,8 +1,8 @@
 {
-  "versionCode": 65,
-  "versionName": "7.4",
-  "apk_url": "https://muse.ai/files/1435168729690621/2202103751191750/6l8fzempbav28bsm52auj8o4/fa-ren-chou-ma.apk",
-  "sha256": "3efbdc27d1fb5ae289b37641d7072f884849b2eb31565165fa1fb480ec6f15eb",
-  "expires_at": "2026-12-27T01:01:23+08:00",
-  "changelog": "v7.4：新增設定分頁（第九，頂部功能欄），各分頁上方系統訊息/資料時間/富果/Finnhub/字體集中設定頁；版本更新放設定且有新版直接下載安裝不再詢問（Android系統安裝確認仍可能跳出）；焦點快訊與個股新聞點入App內閱讀（擷取原文標題內文圖片，失敗顯示摘要），返回回大盤；修櫃買指數空白（Yahoo代號失效，改證交所MIS備援290.22）與電子盤夜盤誤顯示日盤價（改鉅亨臺指期夜盤）\nv7.3：功能欄置頂、返回鍵修正"
+  "versionCode": 66,
+  "versionName": "7.5",
+  "apk_url": "https://muse.ai/files/1435168729690621/1005220522330335/aglwel44cm21dz9vfoi7i1ar/fa-ren-chou-ma.apk",
+  "sha256": "e09cf17254cb66c12d17ec9d3cedb9719e410ddfa2b84080d4d65ec70409baed",
+  "expires_at": "2026-12-27T01:04:00+08:00",
+  "changelog": "v7.5：設定分頁加入大戶門檻（張數3/10/20/50/100或金額萬元、自訂儲存，變更後以已抓富果逐筆即時重算大戶/散戶）與富果/Finnhub金鑰卡片（儲存/測試連線/清除，只存手機本機）；更新自動直接安裝\nv7.4：設定分頁、系統訊息集中、新聞App內閱讀"
 }
