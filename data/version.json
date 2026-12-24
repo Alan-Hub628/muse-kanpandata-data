@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "6.9",
-  "apk_url": "https://muse.ai/files/1435168729690621/1964809078235221/1s17eza2qpo3zygotjlcmi7m/fa-ren-chou-ma.apk",
-  "sha256": "1517477f561ed413a588de74312d76da1a4caad8eaf2bba60fad6fc656dcb3d4",
-  "expires_at": "2026-12-27T00:28:02+08:00",
-  "changelog": "v6.9：新增大盤分頁（加權/櫃買/台股電子盤三卡分時、焦點快訊、類股與個股漲跌分佈、美股指數、三大法人/融資券/期貨未平倉）；修股期夜盤報價（夜盤時段主表抓期交所夜盤即時，不再顯示日盤舊價；HTTP 520 重試退避並標資料時間）\nv6.8：國際指數分時照 Mark 呈現\nv6.7：盤後最下方當天外資／投信買賣超前十大價量表"
+  "versionCode": 61,
+  "versionName": "7.0",
+  "apk_url": "https://muse.ai/files/1435168729690621/1216090150926747/jh4i7k7wgi37ft5fstgeejmk/fa-ren-chou-ma.apk",
+  "sha256": "d4c83238e797de71dd1d1447cbce160ea1fed99fb083d0a5eb9072559e0a82d5",
+  "expires_at": "2026-12-27T00:35:54+08:00",
+  "changelog": "v7.0：大盤分頁移到最左邊並設為開啟預設頁；大盤即時報價走勢圖（加權/櫃買/台股電子盤點卡切換，真時間軸、昨收虛線、紅綠漸層、均價線、量柱、高低標籤、十字游標；電子盤夜盤約每2–3秒即時累積並保留、加權/櫃買 Yahoo回補延遲約15分鐘＋MIS即時尾段）\nv6.9：新增大盤分頁；修股期夜盤報價\nv6.8：國際指數分時照 Mark 呈現"
 }
