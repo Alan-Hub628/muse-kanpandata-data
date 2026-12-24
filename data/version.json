@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "6.6",
-  "apk_url": "https://muse.ai/files/1435168729690621/1157548577116620/itasrd5jxwqhv93fg45lkmb4/fa-ren-chou-ma.apk",
-  "sha256": "5db6f763b257e95e30137a3ca0bca389ada6ab62908f6bf997847ebff714838d",
-  "expires_at": "2026-12-26T18:02:06+08:00",
-  "changelog": "v6.6：盤後分頁新增外資／投信近5日買賣超前十大（含收盤價、漲跌%、成交量）\nv6.5：移除上方分頁列，只保留底部功能列切換\nv6.4：全App深灰版面、底部功能列\nv6.3：分時富途格式、台股大戶紅柱散戶綠柱"
+  "versionCode": 58,
+  "versionName": "6.7",
+  "apk_url": "https://muse.ai/files/1435168729690621/1864878581303479/r15bsvthsrojmn3w9zvdfcpa/fa-ren-chou-ma.apk",
+  "sha256": "29255cf257b452cc32d57e2e3fc5bf9636a0aa6d3a2882ea343fdbe1e7f8afdf",
+  "expires_at": "2026-12-26T18:07:18+08:00",
+  "changelog": "v6.7：盤後最下方改外資／投信當天買賣超前十大（含收盤價、漲跌%、成交量）\nv6.6：盤後新增前十大價量表\nv6.5：移除上方分頁列，只保留底部功能列"
 }
