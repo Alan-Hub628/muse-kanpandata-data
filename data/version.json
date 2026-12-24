@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "5.7",
-  "apk_url": "https://muse.ai/files/1435168729690621/2754738018317754/5j40y5ntabxv3zwfeti0ndct/fa-ren-chou-ma.apk",
-  "sha256": "05d4ef1938ef964385d24c3476b04ffe532f6a48bdc764386bf443d358b1a81b",
-  "expires_at": "2026-12-26T15:46:30+08:00",
-  "changelog": "v5.7：App 內檢查更新、一鍵下載並開啟系統安裝（每天自動檢查一次）\nv5.6：盤勢分析、有股期個股推薦評分、台指期做多做空建議\nv5.5：T86 出現時間、自選排序分組、警示中心、期現基差、資料時間戳"
+  "versionCode": 49,
+  "versionName": "5.8",
+  "apk_url": "https://muse.ai/files/1435168729690621/2194605728081610/jpsdg4srxbpsl6y6bgsemn8o/fa-ren-chou-ma.apk",
+  "sha256": "d6ff62f6ed795c8679212e131229484c68be3aebbbc71c332659d763388628da",
+  "expires_at": "2026-12-26T15:54:15+08:00",
+  "changelog": "v5.8：取消看盤不中斷功能；說明／資料來源區塊改可收合（預設收合、記住狀態）\nv5.7：App 內檢查更新、一鍵下載並開啟系統安裝\nv5.6：盤勢分析、有股期個股推薦評分、台指期做多做空建議"
 }
