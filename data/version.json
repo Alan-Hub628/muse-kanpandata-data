@@ -1,8 +1,8 @@
 {
-  "versionCode": 66,
-  "versionName": "7.5",
-  "apk_url": "https://muse.ai/files/1435168729690621/1005220522330335/aglwel44cm21dz9vfoi7i1ar/fa-ren-chou-ma.apk",
-  "sha256": "e09cf17254cb66c12d17ec9d3cedb9719e410ddfa2b84080d4d65ec70409baed",
-  "expires_at": "2026-12-27T01:04:00+08:00",
-  "changelog": "v7.5：設定分頁加入大戶門檻（張數3/10/20/50/100或金額萬元、自訂儲存，變更後以已抓富果逐筆即時重算大戶/散戶）與富果/Finnhub金鑰卡片（儲存/測試連線/清除，只存手機本機）；更新自動直接安裝\nv7.4：設定分頁、系統訊息集中、新聞App內閱讀"
+  "versionCode": 67,
+  "versionName": "7.6",
+  "apk_url": "https://muse.ai/files/1435168729690621/2410467556363820/otamhphhoutkfouuymxkys33/fa-ren-chou-ma.apk",
+  "sha256": "464a3e137202f64b0638346f63daad1346740c606a48e8dbdf3f45043073344b",
+  "expires_at": "2026-12-27T01:09:21+08:00",
+  "changelog": "v7.6：更新速度改善（啟動報價與法人平行、可見分頁優先、股票優先批次並行＋非優先增量輪替、隱藏分頁不重繪、快取節流）；版本檢查改 GitHub API 繞過 CDN 快取＋每90秒/進設定頁檢查並直接安裝；左右滑動切換功能頁（圖表/橫滑表格/詳情不衝突）\nv7.5：設定大戶門檻與金鑰卡"
 }
