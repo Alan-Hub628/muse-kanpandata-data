@@ -1,8 +1,8 @@
 {
-  "versionCode": 72,
-  "versionName": "8.1",
-  "apk_url": "https://muse.ai/files/1435168729690621/2376231756561614/fv4k86z8ozcpxrqj71cmyhpk/fa-ren-chou-ma.apk",
-  "sha256": "cdb088b721ffc0d9db828d1739fdae6f82a4083ae4f024c8f1ced75eb7f901f5",
-  "expires_at": "2026-12-27T01:38:07+08:00",
-  "changelog": "v8.1：大盤美股指數（道瓊/那斯達克/S&P 500/費半）可點進詳情分時/K線；三大法人/融資券/期貨未平倉區塊可點進詳情明細與判讀\nv8.0：修期貨暫停更新（escHtml TDZ）；診斷/全域錯誤不中斷報價更新"
+  "versionCode": 73,
+  "versionName": "8.2",
+  "apk_url": "https://muse.ai/files/1435168729690621/2227614527835016/9erh4m2awl5ytpld7yx1w67q/fa-ren-chou-ma.apk",
+  "sha256": "4265cf4d629b7ff82276a1cf560100ca7450b9a05f3c9ab24241b6ab221140d0",
+  "expires_at": "2026-12-27T01:39:38+08:00",
+  "changelog": "v8.2：頂部功能列固定不隨捲動（App外殼，內容區獨立捲動）；含v8.1大盤美股/法人/融資/未平倉點進詳情"
 }
