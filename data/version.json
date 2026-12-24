@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "6.5",
-  "apk_url": "https://muse.ai/files/1435168729690621/1017460080987128/46a0lp09xpr6fw7hvmb8byff/fa-ren-chou-ma.apk",
-  "sha256": "33bc3a9d5547d940293c46e007e4e06d21c2f950b35b5394af819df9df75ee9d",
-  "expires_at": "2026-12-26T17:13:19+08:00",
-  "changelog": "v6.5：移除上方分頁列，只保留底部功能列切換\nv6.4：全App深灰版面、底部功能列\nv6.3：分時富途格式、台股大戶紅柱散戶綠柱\nv6.2：自動檢查更新"
+  "versionCode": 57,
+  "versionName": "6.6",
+  "apk_url": "https://muse.ai/files/1435168729690621/1157548577116620/itasrd5jxwqhv93fg45lkmb4/fa-ren-chou-ma.apk",
+  "sha256": "5db6f763b257e95e30137a3ca0bca389ada6ab62908f6bf997847ebff714838d",
+  "expires_at": "2026-12-26T18:02:06+08:00",
+  "changelog": "v6.6：盤後分頁新增外資／投信近5日買賣超前十大（含收盤價、漲跌%、成交量）\nv6.5：移除上方分頁列，只保留底部功能列切換\nv6.4：全App深灰版面、底部功能列\nv6.3：分時富途格式、台股大戶紅柱散戶綠柱"
 }
