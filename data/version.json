@@ -1,8 +1,8 @@
 {
-  "versionCode": 73,
-  "versionName": "8.2",
-  "apk_url": "https://muse.ai/files/1435168729690621/2227614527835016/9erh4m2awl5ytpld7yx1w67q/fa-ren-chou-ma.apk",
-  "sha256": "4265cf4d629b7ff82276a1cf560100ca7450b9a05f3c9ab24241b6ab221140d0",
-  "expires_at": "2026-12-27T01:39:38+08:00",
-  "changelog": "v8.2：頂部功能列固定不隨捲動（App外殼，內容區獨立捲動）；含v8.1大盤美股/法人/融資/未平倉點進詳情"
+  "versionCode": 74,
+  "versionName": "8.3",
+  "apk_url": "https://muse.ai/files/1435168729690621/2318684595369522/9m8bx6u704a862v5x34j2x8p/fa-ren-chou-ma.apk",
+  "sha256": "450ee5c73b94b85aa17d6ef2e45e60f6347a03dee9a55dc66d9b1596b5d75d4d",
+  "expires_at": "2026-12-27T01:41:42+08:00",
+  "changelog": "v8.3：功能列九分頁可左右調整順序（設定頁拖曳或◀▶移動，自動保存，左右滑切頁依新順序，可恢復預設）"
 }
