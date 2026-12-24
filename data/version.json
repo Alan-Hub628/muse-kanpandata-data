@@ -1,8 +1,8 @@
 {
-  "versionCode": 64,
-  "versionName": "7.3",
-  "apk_url": "https://muse.ai/files/1435168729690621/2043368066358478/ye2zjonuqbn2dnqpxdt79ku7/fa-ren-chou-ma.apk",
-  "sha256": "119ca8006e009368ae2fb558ba964508c20be43b0da57a69e54fdae74dea36be",
-  "expires_at": "2026-12-27T00:51:42+08:00",
-  "changelog": "v7.3：功能欄置頂（八分頁固定頂部、大盤最左）；返回鍵修正——先關彈窗/詳情、回上一分頁、回大盤，大盤再按一次才離開，不再一按跳出App\nv7.2：修更新失敗洗版、限流退避\nv7.1：大盤加權/櫃買收盤備援、電子盤全夜盤累積走勢"
+  "versionCode": 65,
+  "versionName": "7.4",
+  "apk_url": "https://muse.ai/files/1435168729690621/2202103751191750/6l8fzempbav28bsm52auj8o4/fa-ren-chou-ma.apk",
+  "sha256": "3efbdc27d1fb5ae289b37641d7072f884849b2eb31565165fa1fb480ec6f15eb",
+  "expires_at": "2026-12-27T01:01:23+08:00",
+  "changelog": "v7.4：新增設定分頁（第九，頂部功能欄），各分頁上方系統訊息/資料時間/富果/Finnhub/字體集中設定頁；版本更新放設定且有新版直接下載安裝不再詢問（Android系統安裝確認仍可能跳出）；焦點快訊與個股新聞點入App內閱讀（擷取原文標題內文圖片，失敗顯示摘要），返回回大盤；修櫃買指數空白（Yahoo代號失效，改證交所MIS備援290.22）與電子盤夜盤誤顯示日盤價（改鉅亨臺指期夜盤）\nv7.3：功能欄置頂、返回鍵修正"
 }
