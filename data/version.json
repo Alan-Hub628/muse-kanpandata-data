@@ -1,8 +1,8 @@
 {
-  "versionCode": 69,
-  "versionName": "7.8",
-  "apk_url": "https://muse.ai/files/1435168729690621/1821568128904350/2i859hjbc84hict1py9pkxgl/fa-ren-chou-ma.apk",
-  "sha256": "65729619a58fc54403e72f0753b919da82e8a136b574c8241873822f6f9724f1",
-  "expires_at": "2026-12-27T01:22:43+08:00",
-  "changelog": "v7.8：深修富果/Finnhub金鑰儲存與測試（獨立金鑰邏輯先於主程式執行、按鈕即時回饋與狀態框、儲存讀回驗證）；移除大盤焦點快訊加快更新；修櫃買指數空白（櫃買中心官方指數備援）與電子指數錯誤值防呆\nv7.7：修金鑰儲存與測試"
+  "versionCode": 70,
+  "versionName": "7.9",
+  "apk_url": "https://muse.ai/files/1435168729690621/30027723793498312/ltyc10zwws3kixetulq1rtkd/fa-ren-chou-ma.apk",
+  "sha256": "83adc18c3000ba43b2f5552725347736a896d6b2203cc16aff3282c344af3f99",
+  "expires_at": "2026-12-27T01:29:22+08:00",
+  "changelog": "v7.9：深修大戶門檻儲存（獨立邏輯、預設鈕、讀回驗證、狀態回饋）；設定頁新增每來源診斷（成功/失敗時間與原因）；櫃買/電子/金融指數改MIS專用抓取(t00/o00/t13/t17)節流重試\nv7.8：深修金鑰儲存與測試；移除焦點快訊"
 }
