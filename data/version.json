@@ -1,8 +1,8 @@
 {
-  "versionCode": 79,
-  "versionName": "8.8",
-  "apk_url": "https://muse.ai/files/1435168729690621/1529588139030472/gemtxe1t4rxfcfnbo8k4u7s7/fa-ren-chou-ma.apk",
-  "sha256": "27e6747a604bfecd7e272ae0491c0fb8ba24a457a1ce1224956f1c0296794bdd",
-  "expires_at": "2026-12-27T10:54:01+08:00",
-  "changelog": "v8.8：本機快取先顯示舊資料再背景更新（大盤/股期/自選/盤勢/匯率/國際/晨報/盤後標示快取時間，更新失敗保留舊資料不空白）；快取備份匯出改存自己雲端，系統存檔選單選 Google Drive 資料夾（不需App內登入），匯入從檔案還原，不含金鑰"
+  "versionCode": 80,
+  "versionName": "8.9",
+  "apk_url": "https://muse.ai/files/1435168729690621/1999123587724312/uvlw3bvzsg4yvvneo7clf000/fa-ren-chou-ma.apk",
+  "sha256": "b51f6c5cfc8d49a9f870342fcf3adac2d6c8e6cba45fbdba2d69f5551385e26a",
+  "expires_at": "2026-12-27T11:01:03+08:00",
+  "changelog": "v8.9：國際/匯率/大盤美股指數詳情走勢圖改富途式版式（大字現價、右側最高/最低/成交量、資訊格、單行期間分頁、藍色價格線+橙色均價線+昨收虛線、左價格右漲跌%刻度、量柱與十字線），相關新聞保留圖下"
 }
