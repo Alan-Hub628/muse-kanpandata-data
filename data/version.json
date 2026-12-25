@@ -1,8 +1,8 @@
 {
-  "versionCode": 87,
-  "versionName": "8.16",
-  "apk_url": "https://muse.ai/files/1435168729690621/1685860879387831/5zsj2p7k8zul9d6bf427k8cs/fa-ren-chou-ma.apk",
-  "sha256": "af05012efe315e42d77ac49cc7931d00f97ec86a3bdafbfab805f852be7c8c91",
-  "expires_at": "2026-12-27T11:51:15+08:00",
-  "changelog": "v8.16：所有日線圖（個股、台股指數、國際/匯率/BTC）支援雙指捏合縮放、單指拖曳平移、雙擊還原，主圖/成交量/KD三段同步，縮放最少約20根、最多完整歷史，MA/KD以完整歷史計算"
+  "versionCode": 88,
+  "versionName": "8.17",
+  "apk_url": "https://muse.ai/files/1435168729690621/2314506112442665/r3783s2pqz56ko2ssy5jgrdu/fa-ren-chou-ma.apk",
+  "sha256": "57e45cb0a62ed973940b1f23727e9417a2ec13741a5c9b4f5dfc4aa9f8a36729",
+  "expires_at": "2026-12-28T00:04:52+08:00",
+  "changelog": "v8.17：功能列匯率併入國際，國際頁加子功能欄（主要指數／匯率／美股／日股）；美股預設18檔可搜尋新增自選，Finnhub自填金鑰即時、無金鑰Yahoo延遲約15分；日股預設24檔可搜尋新增，Naver延遲約15分（非即時）／Yahoo備援；點進詳情走勢/日線量KD/新聞"
 }
