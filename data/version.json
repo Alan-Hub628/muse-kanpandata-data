@@ -1,8 +1,8 @@
 {
-  "versionCode": 83,
-  "versionName": "8.12",
-  "apk_url": "https://muse.ai/files/1435168729690621/1161882013299742/2hvom4aclqsjaghiymx5z8qy/fa-ren-chou-ma.apk",
-  "sha256": "5d1197a818849301c8a327608fadaa987418bc8e6d3d86d2f93c8640494aaeee",
-  "expires_at": "2026-12-27T11:16:18+08:00",
-  "changelog": "v8.12：大盤指數可點進詳情——三卡（加權/櫃買/台股電子盤）與台灣指數列（電子/金融保險/台股期貨）共用富途式詳情頁（分時/日線/5日/1月/6月/1年、走勢/K線、資訊格、十字線、相關新聞），資料源與延遲標明"
+  "versionCode": 84,
+  "versionName": "8.13",
+  "apk_url": "https://muse.ai/files/1435168729690621/3011567399176311/vwxigatpzq8oyylq3pajn93j/fa-ren-chou-ma.apk",
+  "sha256": "de853a3326d165eec22f8c758f66da6bb420fe92d316342c3329684a68e80c35",
+  "expires_at": "2026-12-27T11:35:11+08:00",
+  "changelog": "v8.13：歷史K線 GitHub 雲端快取——個股/指數/國際/匯率詳情日K先顯示本機、再讀雲端K線（標更新日期）、背景向原來源補最新合併，加速日線載入；分時不變"
 }
