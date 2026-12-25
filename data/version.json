@@ -1,8 +1,8 @@
 {
- "versionCode": 90,
- "versionName": "8.19",
- "apk_url": "https://muse.ai/files/1435168729690621/2358262768344515/hnczohouvw8y6nf4izxs0157/fa-ren-chou-ma.apk",
- "sha256": "aa72788302ec89ea89e5c285b6eb3fc901dcde8de48a8e4df786e0c096b2d423",
- "expires_at": "2026-12-28T00:20:28+08:00",
- "changelog": "v8.19：功能列「盤勢」改名「選股」，選股頁加子功能欄（技術選股／籌碼選股）；技術選股為原觸發清單與評分，籌碼選股新增外資投信連三同買／同賣（T86／櫃買真實盤後）與大戶連三買／賣（日K量價推估明標，非分點真實資料）；功能列七分頁換適合圖示（大盤走勢、股期K棒、選股靶心、自選星號、資訊報紙、國際地球、設定齒輪）"
+ "versionCode": 91,
+ "versionName": "8.20",
+ "apk_url": "https://muse.ai/files/1435168729690621/29792059800423408/lz5o6a8yp8lclmygz2vlxszu/fa-ren-chou-ma.apk",
+ "sha256": "9d11460be1b8e33dab5c49771aadf77cc989401deb467bf999f7af5609c5dd66",
+ "expires_at": "2026-12-28T00:28:13+08:00",
+ "changelog": "v8.20：各功能欄內的子功能欄固定置頂（國際／資訊／選股子分頁、股期搜尋篩選排序、自選排序與分組篩選、大盤類股分頁、籌碼買賣篩選、個股詳情分頁、國際詳情區間列），捲動內容時緊貼頂部功能列下方不捲走"
 }
