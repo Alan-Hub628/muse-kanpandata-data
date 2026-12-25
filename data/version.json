@@ -1,8 +1,8 @@
 {
-  "versionCode": 86,
-  "versionName": "8.15",
-  "apk_url": "https://muse.ai/files/1435168729690621/1187844457508268/ordy72906zaj6gu8cffuge8j/fa-ren-chou-ma.apk",
-  "sha256": "a1f06c8cc76ad22f52bfca37f1696a5ad1dfe8432ef433606a2881d4d6c32afa",
-  "expires_at": "2026-12-27T11:46:34+08:00",
-  "changelog": "v8.15：所有日線圖統一三段（主圖K線＋MA、成交量、KD(9,3,3)，走勢/K線模式一致，十字線三段同步，無成交量/KD資料不足明示）；詳情頂部漲跌改以昨收計算，區間高低/區間漲幅另外標明"
+  "versionCode": 87,
+  "versionName": "8.16",
+  "apk_url": "https://muse.ai/files/1435168729690621/1685860879387831/5zsj2p7k8zul9d6bf427k8cs/fa-ren-chou-ma.apk",
+  "sha256": "af05012efe315e42d77ac49cc7931d00f97ec86a3bdafbfab805f852be7c8c91",
+  "expires_at": "2026-12-27T11:51:15+08:00",
+  "changelog": "v8.16：所有日線圖（個股、台股指數、國際/匯率/BTC）支援雙指捏合縮放、單指拖曳平移、雙擊還原，主圖/成交量/KD三段同步，縮放最少約20根、最多完整歷史，MA/KD以完整歷史計算"
 }
