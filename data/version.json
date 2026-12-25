@@ -1,8 +1,8 @@
 {
-  "versionCode": 80,
-  "versionName": "8.9",
-  "apk_url": "https://muse.ai/files/1435168729690621/1999123587724312/uvlw3bvzsg4yvvneo7clf000/fa-ren-chou-ma.apk",
-  "sha256": "b51f6c5cfc8d49a9f870342fcf3adac2d6c8e6cba45fbdba2d69f5551385e26a",
-  "expires_at": "2026-12-27T11:01:03+08:00",
-  "changelog": "v8.9：國際/匯率/大盤美股指數詳情走勢圖改富途式版式（大字現價、右側最高/最低/成交量、資訊格、單行期間分頁、藍色價格線+橙色均價線+昨收虛線、左價格右漲跌%刻度、量柱與十字線），相關新聞保留圖下"
+  "versionCode": 81,
+  "versionName": "8.10",
+  "apk_url": "https://muse.ai/files/1435168729690621/2358826451637349/fqriwir6pkta94onu3nazdny/fa-ren-chou-ma.apk",
+  "sha256": "8626edc130cd152eb5026a6bb9f819cbba376bf5deda11d85e38403c576e679c",
+  "expires_at": "2026-12-27T11:05:57+08:00",
+  "changelog": "v8.10：大盤台灣指數移除新加坡富台期指與新加坡富台期指電子盤兩列（含抓取與說明，舊快取欄位自動清除），電子指數、金融保險、台股期貨保留"
 }
