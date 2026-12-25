@@ -1,8 +1,8 @@
 {
-  "versionCode": 78,
-  "versionName": "8.7",
-  "apk_url": "https://muse.ai/files/1435168729690621/1812941523271883/pachgte9ftul5fg8y6o1lerw/fa-ren-chou-ma.apk",
-  "sha256": "b748bf86f51770d13087dae4b3efc22d07a9037d94b17fd4e26fe91d76d4e0fd",
-  "expires_at": "2026-12-27T10:47:25+08:00",
-  "changelog": "v8.7：設定分頁新增快取備份，可匯出備份檔（自選股/分組排序/警示/功能列順序/字體/大戶門檻等，不含富果/Finnhub金鑰與token/密碼）存到下載資料夾並跳系統分享選單傳檔，也可匯入備份檔還原（不覆蓋現有金鑰）"
+  "versionCode": 79,
+  "versionName": "8.8",
+  "apk_url": "https://muse.ai/files/1435168729690621/1529588139030472/gemtxe1t4rxfcfnbo8k4u7s7/fa-ren-chou-ma.apk",
+  "sha256": "27e6747a604bfecd7e272ae0491c0fb8ba24a457a1ce1224956f1c0296794bdd",
+  "expires_at": "2026-12-27T10:54:01+08:00",
+  "changelog": "v8.8：本機快取先顯示舊資料再背景更新（大盤/股期/自選/盤勢/匯率/國際/晨報/盤後標示快取時間，更新失敗保留舊資料不空白）；快取備份匯出改存自己雲端，系統存檔選單選 Google Drive 資料夾（不需App內登入），匯入從檔案還原，不含金鑰"
 }
