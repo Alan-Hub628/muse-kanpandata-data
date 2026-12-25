@@ -1,8 +1,8 @@
 {
-  "versionCode": 85,
-  "versionName": "8.14",
-  "apk_url": "https://muse.ai/files/1435168729690621/1900758487619861/ed0nyo2ak71mnpktlh1fwmky/fa-ren-chou-ma.apk",
-  "sha256": "2753b2c8bf766eeb646c68c9286bb3bd2b3039c1c44e5b2c6ab00a35dd2c6512",
-  "expires_at": "2026-12-27T11:40:59+08:00",
-  "changelog": "v8.14：雲端K線改走 jsDelivr CDN 加速（過舊/失敗退回 GitHub raw，舊資料不蓋本機較新）；啟動/回前景閒置預抓自選股、置頂股期標的與常用指數K線（設定可開關），點詳情秒顯示再背景補最新"
+  "versionCode": 86,
+  "versionName": "8.15",
+  "apk_url": "https://muse.ai/files/1435168729690621/1187844457508268/ordy72906zaj6gu8cffuge8j/fa-ren-chou-ma.apk",
+  "sha256": "a1f06c8cc76ad22f52bfca37f1696a5ad1dfe8432ef433606a2881d4d6c32afa",
+  "expires_at": "2026-12-27T11:46:34+08:00",
+  "changelog": "v8.15：所有日線圖統一三段（主圖K線＋MA、成交量、KD(9,3,3)，走勢/K線模式一致，十字線三段同步，無成交量/KD資料不足明示）；詳情頂部漲跌改以昨收計算，區間高低/區間漲幅另外標明"
 }
