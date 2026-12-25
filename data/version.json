@@ -1,8 +1,8 @@
 {
-  "versionCode": 81,
-  "versionName": "8.10",
-  "apk_url": "https://muse.ai/files/1435168729690621/2358826451637349/fqriwir6pkta94onu3nazdny/fa-ren-chou-ma.apk",
-  "sha256": "8626edc130cd152eb5026a6bb9f819cbba376bf5deda11d85e38403c576e679c",
-  "expires_at": "2026-12-27T11:05:57+08:00",
-  "changelog": "v8.10：大盤台灣指數移除新加坡富台期指與新加坡富台期指電子盤兩列（含抓取與說明，舊快取欄位自動清除），電子指數、金融保險、台股期貨保留"
+  "versionCode": 82,
+  "versionName": "8.11",
+  "apk_url": "https://muse.ai/files/1435168729690621/1550417823602344/8n7ceuo1h7mn326yo6f8bthy/fa-ren-chou-ma.apk",
+  "sha256": "e8062c9395fb4d98a01ddb8616eef52f8866ee52a7966edf1d1793f6fcc97863",
+  "expires_at": "2026-12-27T11:08:33+08:00",
+  "changelog": "v8.11：所有頁面格式精緻化——九分頁與詳情頁統一設計語言（卡片圓角陰影、橙色標題標記、表格數字對齊、按鈕分頁選中態、觸控目標加大、長文排版與語音列、空狀態與快取標示），不改功能與資料口徑"
 }
