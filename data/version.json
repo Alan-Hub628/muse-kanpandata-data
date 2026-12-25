@@ -1,8 +1,8 @@
 {
-  "versionCode": 82,
-  "versionName": "8.11",
-  "apk_url": "https://muse.ai/files/1435168729690621/1550417823602344/8n7ceuo1h7mn326yo6f8bthy/fa-ren-chou-ma.apk",
-  "sha256": "e8062c9395fb4d98a01ddb8616eef52f8866ee52a7966edf1d1793f6fcc97863",
-  "expires_at": "2026-12-27T11:08:33+08:00",
-  "changelog": "v8.11：所有頁面格式精緻化——九分頁與詳情頁統一設計語言（卡片圓角陰影、橙色標題標記、表格數字對齊、按鈕分頁選中態、觸控目標加大、長文排版與語音列、空狀態與快取標示），不改功能與資料口徑"
+  "versionCode": 83,
+  "versionName": "8.12",
+  "apk_url": "https://muse.ai/files/1435168729690621/1161882013299742/2hvom4aclqsjaghiymx5z8qy/fa-ren-chou-ma.apk",
+  "sha256": "5d1197a818849301c8a327608fadaa987418bc8e6d3d86d2f93c8640494aaeee",
+  "expires_at": "2026-12-27T11:16:18+08:00",
+  "changelog": "v8.12：大盤指數可點進詳情——三卡（加權/櫃買/台股電子盤）與台灣指數列（電子/金融保險/台股期貨）共用富途式詳情頁（分時/日線/5日/1月/6月/1年、走勢/K線、資訊格、十字線、相關新聞），資料源與延遲標明"
 }
