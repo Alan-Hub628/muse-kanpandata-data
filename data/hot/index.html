@@ -8335,7 +8335,18 @@ window.__handleBack=function(){
     if(hotLabel)hotLabel.textContent=CUR_HOT>0?(" · 熱 v"+CUR_HOT):"";
   }
   hotStatusText("");
-  window.__hotCb=function(status,msg){ hotStatusText(msg||status); if(hotBanner&&(status==="error")){hotBanner.textContent=msg;hotBanner.style.display="block";} };
+  var hotRetryLeft=0;
+  window.__hotCb=function(status,msg){
+    if(status==="error"&&hotRetryLeft>0&&hotLatest&&hotLatest.cdnUrl){
+      hotRetryLeft--;
+      hotStatusText("主來源下載驗證失敗，改用備援來源重試…");
+      AndroidBridge.hotApply(bust(hotLatest.cdnUrl),hotLatest.sha256||"",+hotLatest.size||0,
+        +hotLatest.hotVersion||0,+hotLatest.minApkVersionCode||0);
+      return;
+    }
+    hotStatusText(msg||status); if(hotBanner&&(status==="error")){hotBanner.textContent=msg;hotBanner.style.display="block";}
+  };
+  function bust(u){ return u+(u.indexOf("?")>=0?"&":"?")+"v="+(hotLatest?hotLatest.hotVersion:0)+"&t="+Date.now(); }
   // decision: pure logic, unit-testable
   function hotDecision(curHot,curApk,remote){
     if(!remote||!(+remote.hotVersion>0))return "none";
@@ -8348,7 +8359,8 @@ window.__handleBack=function(){
     if(!hotLatest)return;
     if(window.AndroidBridge&&AndroidBridge.hotApply){
       hotStatusText("套用熱更新 v"+hotLatest.hotVersion+" 中…");
-      AndroidBridge.hotApply(hotLatest.jsUrl||"",hotLatest.sha256||"",+hotLatest.size||0,
+      hotRetryLeft=hotLatest.cdnUrl?1:0;
+      AndroidBridge.hotApply(bust(hotLatest.jsUrl||""),hotLatest.sha256||"",+hotLatest.size||0,
         +hotLatest.hotVersion||0,+hotLatest.minApkVersionCode||0);
     }else hotStatusText("此環境不支援熱更新，請用手機 App 操作。");
   }
