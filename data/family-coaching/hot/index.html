@@ -2,6 +2,7 @@
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>家庭育兒輔導 優化版</title>
+<script>window.__uiReady=false;window.onerror=function(m){if(!window.__uiReady){try{if(window.AndroidBridge&&AndroidBridge.jsError)AndroidBridge.jsError(String(m||"未知錯誤"))}catch(e){}}return false};</script>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;font-family:-apple-system,"Noto Sans TC","PingFang TC",sans-serif;background:#FFF7EE;color:#3D2C22;font-size:16px;line-height:1.55}
@@ -740,8 +741,9 @@ function startDemo(){
 }
 /* ---------- 啟動 ---------- */
 try{var vc=document.getElementById("verChip");if(vc&&window.AndroidBridge&&AndroidBridge.appVersionName)vc.textContent="優化版 v"+AndroidBridge.appVersionName()}catch(e){}
-save();render();
+try{save();render()}catch(e){try{if(window.AndroidBridge&&AndroidBridge.jsError)AndroidBridge.jsError(String(e&&e.message||e))}catch(_){}throw e}
 if(state.update&&state.update.auto)setTimeout(function(){checkUpdateNow(true);checkHotNow(false)},800);
+window.__uiReady=true;
 window.__hotReady();
 </script>
 </body></html>
