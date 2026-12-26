@@ -1,10 +1,10 @@
 {
- "hotVersion": 5,
+ "hotVersion": 6,
  "minApkVersionCode": 93,
- "jsUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/931da5ba0956f70ddf215c21ddcdd1b2ee95768e/data/hot/index.html",
- "cdnUrl": "https://cdn.jsdelivr.net/gh/Alan-Hub628/muse-kanpandata-data@931da5ba0956f70ddf215c21ddcdd1b2ee95768e/data/hot/index.html",
+ "jsUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/4981586331375da3a4a63697b9c68df162552220/data/hot/index.html",
+ "cdnUrl": "https://cdn.jsdelivr.net/gh/Alan-Hub628/muse-kanpandata-data@4981586331375da3a4a63697b9c68df162552220/data/hot/index.html",
  "sha256": "7776dc120b5b76e343cc1d59522bb2c7d382efc1ae400bc265cc9f6129c7e0b8",
  "size": 541076,
- "changelog": "修分時時間軸標籤重疊（共用抽稀最多6個）；櫃買分時鉅亨OTC01 1分K回補全段＋MIS尾段；詳情開啟時點功能列先關詳情再切頁；刪除台指期貨（近月）卡片",
- "publishedAt": "2026-12-26T18:03:27+08:00"
+ "changelog": "v5同版號重發為v6（已套18:00首版v5者亦會更新）：刪除台指期貨（近月）卡片；修分時時間軸標籤重疊（共用抽稀最多6個）；櫃買分時鉅亨OTC01 1分K回補全段＋MIS尾段；詳情開啟時點功能列先關詳情再切頁",
+ "publishedAt": "2026-12-26T18:05:43+08:00"
 }
