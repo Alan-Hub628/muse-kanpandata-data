@@ -66,6 +66,11 @@ details{border-top:1px solid #F6E7D7;padding:10px 0}
 details:first-of-type{border-top:0}
 summary{font-weight:800;color:#8A4B1F;cursor:pointer;font-size:15.5px}
 details p,details li{font-size:14.5px}
+.banner{background:#FFF1E4;border:2px solid #F28C52;border-radius:16px;padding:12px 14px;margin:10px 0}
+.banner b{color:#8A4B1F}
+.reader h2{font-size:20px;line-height:1.45}
+.reader p{font-size:16.5px;line-height:1.85;margin:0 0 14px;word-break:break-word}
+.newsTitle{color:#8A4B1F;cursor:pointer}
 details ul{margin:4px 0}
 </style></head><body>
 <div class="wrap">
@@ -74,6 +79,7 @@ details ul{margin:4px 0}
 <div class="sub">AI 破冰打卡 → 本週小目標 → 真人導師 → 定期報告</div>
 <div id="saveStatus" class="mut" style="margin-top:4px"></div>
 </header>
+<div id="updateBanner"></div>
 <div id="app"></div>
 </div>
 <nav id="nav"></nav>
@@ -285,17 +291,17 @@ var TABS=[["home","🏠","首頁"],["checkin","💛","打卡"],["ai","💬","AI�
 function render(){
   $("nav").innerHTML=TABS.map(function(t){return '<button class="'+(state.tab===t[0]?"on":"")+'" onclick="go(\''+t[0]+'\')"><span class="ic">'+t[1]+"</span>"+t[2]+"</button>"}).join("");
   var f=fam();
-  if(!f){$("app").innerHTML=(state.tab==="more"?guideCardHtml()+updateCardHtml()+geminiCardHtml():state.tab==="news"?newsHtml():welcomeHtml());return}
+  if(!f){$("app").innerHTML=(state.tab==="more"?guideCardHtml()+updateCardHtml()+geminiCardHtml():state.tab==="news"?(ui.article?articleHtml():newsHtml()):welcomeHtml());if(ui.restoreScroll!=null){var y2=ui.restoreScroll;ui.restoreScroll=null;window.scrollTo(0,y2)}return}
   var head='<div class="card"><div class="row"><div><b style="font-size:17px">'+esc(f.nickname)+'</b> <span class="mut">'+esc(f.ageBand)+"</span>"
     +(f.demo?' <span class="chip">示範資料</span>':"")+'</div></div>'
     +'<div class="seg">'+[["parent","家長"],["child","孩子"],["mentor","導師"]].map(function(r){return '<button class="'+(state.role===r[0]?"on":"")+'" onclick="setRole(\''+r[0]+'\')">'+r[1]+"</button>"}).join("")+"</div>"
     +(state.families.length>1?'<label>切換家庭</label><select onchange="switchFam(this.value)">'+state.families.map(function(x){return '<option value="'+x.id+'"'+(x.id===f.id?" selected":"")+">"+esc(x.nickname)+(x.demo?"（示範）":"")+"</option>"}).join("")+"</select>":"")
     +"</div>";
-  var body={home:homeHtml,checkin:checkinHtml,ai:aiHtml,goals:goalsHtml,report:reportHtml,mentor:mentorHtml,news:newsHtml,more:moreHtml}[state.tab](f);
-  $("app").innerHTML=head+body;
-  window.scrollTo(0,0);
+  var body=(state.tab==="news"&&ui.article)?articleHtml():{home:homeHtml,checkin:checkinHtml,ai:aiHtml,goals:goalsHtml,report:reportHtml,mentor:mentorHtml,news:newsHtml,more:moreHtml}[state.tab](f);
+  $("app").innerHTML=(state.tab==="news"&&ui.article)?body:head+body;
+  if(ui.restoreScroll!=null){var y=ui.restoreScroll;ui.restoreScroll=null;window.scrollTo(0,y)}else window.scrollTo(0,0);
 }
-function go(t){state.tab=t;save();render();if(t==="news")maybeFetchNews()}
+function go(t){ui.article=null;state.tab=t;save();render();if(t==="news")maybeFetchNews()}
 function goGuide(){state.tab="more";save();render();setTimeout(function(){var el=document.getElementById("guideCard");if(el)el.scrollIntoView({behavior:"smooth",block:"start"})},50)}
 function setRole(r){state.role=r;if(r==="mentor")state.tab="mentor";save();render();toast("已切換為"+{parent:"家長",child:"孩子",mentor:"導師"}[r]+"視角")}
 function switchFam(id){state.activeId=id;save();render()}
@@ -413,9 +419,9 @@ function curVer(){
 function updateCardHtml(){
   var u=state.update||{auto:true,lastCheck:"",lastResult:"尚未檢查"};
   var info=ui.updateInfo;
-  return '<div class="card"><h2>🔄 版本更新</h2>'
+  return '<div class="card" id="updateCard"><h2>🔄 版本更新</h2>'
   +'<p>APK 版本：<b>'+esc(curVer())+'</b><br>介面版本：<b>'+(CUR_HOT>0?("熱更新 v"+CUR_HOT):"內建版")+'</b></p>'
-  +'<label class="check"><input type="checkbox" '+(u.auto?"checked":"")+' onchange="setAutoUpdate(this.checked)"><span>開啟 App 時自動檢查新版</span></label>'
+  +'<label class="check"><input type="checkbox" '+(u.auto?"checked":"")+' onchange="setAutoUpdate(this.checked)"><span>開啟／回前景自動檢查新版並通知（橫幅＋系統通知，同版本只通知一次）</span></label>'
   +'<div id="updateStatus" class="mut" style="margin:8px 0">'+esc(u.lastCheck?("上次檢查："+u.lastCheck+"｜"):"")+esc(u.lastResult||"尚未檢查")+'</div>'
   +(info&&info.status==="new"
     ?'<div class="ok"><b>有新版 v'+esc(info.latestVersionName)+'</b><div>'+esc(info.changelog||"")+'</div></div>'
@@ -430,10 +436,38 @@ function updateCardHtml(){
   +(CUR_HOT>0?'<button class="ghost" onclick="rollbackBuiltin()">回滾內建版</button>':'')+'</div>'
   +'<p class="mut">冷更新（APK）改原生功能時才需要安裝；熱更新只換介面、免安裝。來源為公開 GitHub repo，下載後驗證大小與 SHA-256 才套用，失敗自動回滾，資料保留。</p></div>';
 }
+/* ---- 自動通知更新：橫幅＋系統通知，同版本只通知一次 ---- */
+function showUpdateBanner(title,body){
+  var el=$("updateBanner");if(!el)return;
+  el.innerHTML='<div class="banner"><b>🔄 '+esc(title)+'</b><div>'+esc(body||"")+'</div>'
+  +'<div class="row" style="margin-top:8px"><button class="small" onclick="goUpdate()">去更新</button>'
+  +'<button class="ghost small" onclick="dismissUpdateBanner()">稍後</button></div></div>';
+}
+function dismissUpdateBanner(){var el=$("updateBanner");if(el)el.innerHTML=""}
+function goUpdate(){
+  dismissUpdateBanner();ui.article=null;state.tab="more";save();render();
+  setTimeout(function(){var el=document.getElementById("updateCard");if(el)el.scrollIntoView({behavior:"smooth",block:"start"})},60);
+}
+window.__openUpdate=function(){goUpdate();checkUpdateNow(true);checkHotNow(true)};
+function notifyNewVersion(kind,verKey,title,body){
+  if(!state.update||!state.update.auto)return false;
+  var field=kind==="hot"?"notifiedHot":"notifiedCold";
+  if(String(state.update[field]||"")===String(verKey))return false;
+  state.update[field]=String(verKey);save();
+  showUpdateBanner(title,body);
+  try{if(window.AndroidBridge&&AndroidBridge.notifyUpdate)AndroidBridge.notifyUpdate(title,body||"",kind+":"+verKey)}catch(e){}
+  return true;
+}
+window.__notifyNewVersion=notifyNewVersion;
+window.__onForeground=function(){
+  if(!state.update||!state.update.auto)return;
+  checkUpdateNow(true);checkHotNow(false);
+};
 function setAutoUpdate(on){
   state.update.auto=!!on;save();
-  toast(on?"已開啟自動檢查更新 ✓":"已關閉自動檢查更新");
-  if(on)checkUpdateNow(true);
+  toast(on?"已開啟自動檢查與通知更新 ✓":"已關閉自動檢查更新（不通知）");
+  if(on){try{if(window.AndroidBridge&&AndroidBridge.requestNotifyPermission)AndroidBridge.requestNotifyPermission()}catch(e){}
+    checkUpdateNow(true);checkHotNow(true)}
 }
 function setUpdateStatus(text){
   state.update.lastResult=text;save();
@@ -441,6 +475,11 @@ function setUpdateStatus(text){
   if(el)el.textContent=(state.update.lastCheck?("上次檢查："+state.update.lastCheck+"｜"):"")+text;
 }
 function checkUpdateNow(auto){
+  if(auto){
+    var last=+(state.update.lastColdCheckAt||0);
+    if(Date.now()-last<300000)return;
+    state.update.lastColdCheckAt=Date.now();save();
+  }
   ui.updateManual=!auto;
   setUpdateStatus("檢查更新中…");
   if(window.AndroidBridge&&AndroidBridge.checkUpdate){AndroidBridge.checkUpdate();return}
@@ -486,7 +525,9 @@ window.onHotCheck=function(json){
   info.status=d;ui.hotInfo=info;
   if(d==="hot"){
     setHotStatus("有介面熱更新 v"+info.hotVersion+" 可套用（免安裝）");
-    if(ui.hotManual||state.tab!=="more")toast("有介面熱更新 v"+info.hotVersion+"，到「更多」套用");
+    notifyNewVersion("hot",info.hotVersion,
+      "有介面熱更新 v"+info.hotVersion+"（免安裝）",
+      (info.changelog||"")+" 點通知或「去更新」到更多頁套用。");
   }else if(d==="need_apk"){
     setHotStatus("熱更新 v"+info.hotVersion+" 需要新版 APK（冷更新），請先更新 App。");
     checkUpdateNow(true);
@@ -524,7 +565,9 @@ window.onUpdateCheck=function(json){
   state.update.lastCheck=new Date().toLocaleString("zh-TW",{hour12:false});
   if(info.status==="new"){
     setUpdateStatus("有新版 v"+info.latestVersionName+" 可更新");
-    showUpdatePrompt(info);
+    notifyNewVersion("cold",info.latestVersionCode||info.latestVersionName,
+      "有新版 v"+info.latestVersionName+" 可更新",
+      (info.changelog||"")+" 點通知或「去更新」到更多頁下載安裝。");
   }else if(info.status==="latest"){
     setUpdateStatus("已是最新版 v"+info.currentVersionName);
     if(ui.updateManual)toast("已是最新版 ✓");
@@ -538,13 +581,6 @@ window.onUpdateStatus=function(status,msg){
   setUpdateStatus(msg);
   toast(msg);
 };
-function showUpdatePrompt(info){
-  $("modal").innerHTML='<div class="modal"><div class="sheet"><h2>🔄 有新版 v'+esc(info.latestVersionName)+'</h2>'
-  +'<p>'+esc(info.changelog||"")+'</p>'
-  +'<p class="mut">目前 v'+esc(info.currentVersionName)+'。下載後驗證大小與 SHA-256，再跳系統安裝確認；資料保留。</p>'
-  +'<button style="width:100%" onclick="closeOnboard();downloadUpdate()">下載並安裝</button>'
-  +'<button class="ghost" style="width:100%;margin-top:8px" onclick="closeOnboard()">稍後再說</button></div></div>';
-}
 
 
 /* ---------- AI 問答頁 ---------- */
@@ -649,6 +685,11 @@ function clearGeminiKey(){
 
 /* ---------- 新聞（公開 RSS，原生橋接抓取，快取先顯示） ---------- */
 var NEWS_FILTERS=[["all","全部"],["育兒","育兒親子"],["情緒","兒童情緒"],["霸凌","校園霸凌"],["3C","3C沉迷"],["政策","教養政策"]];
+function cleanNewsText(t){
+  return String(t||"").replace(/&nbsp;/gi," ").replace(/&amp;/gi,"&").replace(/&lt;/gi,"<")
+    .replace(/&gt;/gi,">").replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'")
+    .replace(/\s+/g," ").trim();
+}
 function newsState(){if(!state.news)state.news={at:0,items:[],error:"",filter:"all"};return state.news}
 function maybeFetchNews(){var n=newsState();if(Date.now()-(n.at||0)>1800000)fetchNewsNow(false)}
 function fetchNewsNow(manual){
@@ -679,20 +720,82 @@ function newsHtml(){
     return true;
   });
   var h='<div class="card"><h2>📰 最新育兒新聞</h2>'
-    +'<p class="mut">收集育兒、親子、兒童情緒、校園霸凌、3C 沉迷、教養政策等最新報導。來源：Google 新聞 RSS（公開來源），點標題開原文。</p>'
+    +'<p class="mut">收集育兒、親子、兒童情緒、校園霸凌、3C 沉迷、教養政策等最新報導。來源：Google 新聞 RSS（公開來源），點標題在 App 內閱讀全文。</p>'
     +'<div>'+NEWS_FILTERS.map(function(x){return '<span class="chip'+((n.filter||"all")===x[0]?" on":"")+'" onclick="state.news.filter=\''+x[0]+'\';save();render()">'+x[1]+'</span>'}).join("")+'</div>'
     +'<div class="row" style="margin-top:8px"><button class="ghost small" onclick="fetchNewsNow(true)">'+(ui.newsLoading?"抓取中…":"重新整理")+'</button>'
     +'<span class="mut">'+(n.at?("上次更新："+new Date(n.at).toLocaleString("zh-TW",{hour12:false})):"尚未抓取")+'</span></div>'
     +(n.error?'<div class="alert" style="margin-top:10px">'+esc(n.error)+'</div>':"")
     +'</div>';
   if(!items.length)return h+'<div class="card"><p class="mut">'+(ui.newsLoading?"正在抓取最新報導…":"目前沒有符合的報導，按「重新整理」再試。")+'</p></div>';
+  var all=n.items||[];
   return h+items.map(function(x){
-    return '<div class="card"><a href="'+esc(x.link)+'" style="color:#8A4B1F;text-decoration:none"><b style="font-size:16px">'+esc(x.title)+'</b></a>'
-      +(x.summary?'<p style="margin:6px 0">'+esc(x.summary)+'</p>':"")
-      +'<div class="mut">'+esc(x.source||"未知來源")+(x.date?("｜"+esc(x.date)):"")+(x.topic?("｜"+esc(x.topic)):"")+'</div></div>';
+    var idx=all.indexOf(x);
+    var sum=cleanNewsText(x.summary);
+    if(sum===cleanNewsText(x.title))sum="";
+    return '<div class="card"><div class="newsTitle" onclick="openArticle('+idx+')"><b style="font-size:16px">'+esc(x.title)+'</b></div>'
+      +(sum?'<p style="margin:6px 0">'+esc(sum)+'</p>':"")
+      +'<div class="mut">'+esc(x.source||"未知來源")+(x.date?("｜"+esc(x.date)):"")+(x.topic?("｜"+esc(x.topic)):"")+'｜點標題在 App 內閱讀</div></div>';
   }).join("");
 }
 
+/* ---- 新聞 App 內閱讀：原生抓原文擷取正文，失敗顯示摘要＋原文連結 ---- */
+function openArticle(idx){
+  var n=newsState(),x=(n.items||[])[idx];if(!x)return;
+  ui.newsScroll=window.scrollY||window.pageYOffset||0;
+  var cache=ui.articleCache||(ui.articleCache={});
+  if(cache[x.link]){
+    ui.article={item:x,loading:false,result:cache[x.link]};
+    render();return;
+  }
+  ui.article={item:x,loading:true,result:null};
+  render();
+  if(window.AndroidBridge&&AndroidBridge.fetchArticle){AndroidBridge.fetchArticle(x.link);return}
+  ui.article={item:x,loading:false,result:{status:"error",message:"此環境無法抓取原文（需在 App 內），以下顯示 RSS 摘要。",finalUrl:x.link,paragraphs:[]}};
+  render();
+}
+function closeArticle(){
+  ui.article=null;
+  ui.restoreScroll=(ui.newsScroll!=null?ui.newsScroll:0);
+  render();
+}
+window.__handleBack=function(){
+  if(ui.article){closeArticle();return true}
+  var m=$("modal");if(m&&m.innerHTML){m.innerHTML="";return true}
+  return false;
+};
+window.onArticle=function(json){
+  if(!ui.article)return;
+  var d;try{d=JSON.parse(json)}catch(e){d={status:"error",message:"原文回應格式不正確，以下顯示 RSS 摘要。",paragraphs:[]}}
+  if(d.link&&ui.article.item.link&&d.link!==ui.article.item.link)return;
+  ui.article.loading=false;ui.article.result=d;
+  (ui.articleCache||(ui.articleCache={}))[ui.article.item.link]=d;
+  render();
+};
+function articleHtml(){
+  var a=ui.article,x=a.item,r=a.result||{};
+  var paras=(r.paragraphs||[]).map(cleanNewsText).filter(function(t){return t.length>0});
+  var sum=cleanNewsText(x.summary);if(sum===cleanNewsText(x.title))sum="";
+  var h='<div class="card reader">'
+    +'<button class="ghost small" onclick="closeArticle()">← 返回新聞列表</button>'
+    +'<h2 style="margin-top:12px">'+esc(x.title)+'</h2>'
+    +'<div class="mut">來源：'+esc(x.source||"未知來源")+(x.date?("｜"+esc(x.date)):"")+(x.topic?("｜"+esc(x.topic)):"")+'</div>'
+    +'<hr style="border:0;border-top:1px solid #F3E2D0;margin:12px 0">';
+  if(a.loading){
+    h+='<p class="mut">正在抓取原文內容…</p>'+(sum?'<p>'+esc(sum)+'</p>':"");
+  }else if(paras.length){
+    if(r.status==="partial"&&r.message)h+='<div class="alert">'+esc(r.message)+'</div>';
+    h+=paras.map(function(t){return '<p>'+esc(t)+'</p>'}).join("");
+    if(r.truncated)h+='<p class="mut">（內容較長，App 內顯示節錄，全文請看原文連結）</p>';
+  }else{
+    h+='<div class="alert">'+esc(r.message||"無法取得原文正文，以下顯示 RSS 摘要。")+'</div>'
+      +(sum?'<p>'+esc(sum)+'</p>':'<p class="mut">（此則新聞沒有 RSS 摘要）</p>');
+  }
+  var orig=r.finalUrl||x.link;
+  h+='<p class="mut">本文版權屬原來源（'+esc(x.source||"未知來源")+'），App 內僅擷取正文供閱讀。</p>'
+    +'<div class="row"><a href="'+esc(orig)+'" style="flex:1;text-align:center;padding:11px 16px;background:#FFF1E4;color:#B45E24;border:1px solid #F5C9A5;border-radius:12px;text-decoration:none;font-weight:700">開啟原文連結</a>'
+    +'<button class="ghost" onclick="closeArticle()">返回列表</button></div></div>';
+  return h;
+}
 function guideCardHtml(){
   var items=[
   ["💛 情緒打卡：為什麼每天要打卡？",
@@ -708,7 +811,7 @@ function guideCardHtml(){
   ["🆘 安全與危機求助",
    "<p><b>為什麼：</b>出現自傷、家暴、霸凌等危機訊號時，安全永遠第一，不能等下次會談。</p><ul><li><b>怎麼用：</b>打卡時勾選危機訊號、或在 AI 問答提到相關字詞，App 會優先顯示求助專線：安心 1925、生命線 1995、張老師 1980、保護專線 113、緊急 110，點號碼即可撥打。</li></ul>"],
   ["📰 新聞：最新育兒報導",
-   "<p><b>為什麼：</b>教養政策、校園事件與兒童議題變化很快，家長先掌握最新報導，比較知道要留意什麼。</p><ul><li><b>怎麼用：</b>點下方「新聞」看最新育兒相關報導，可用上方標籤篩選主題，點標題開原文。來源與時間都標在每則下方。</li><li><b>提醒：</b>新聞來自公開 RSS，僅供參考；涉及孩子狀況時，請以導師與專業人員意見為準。</li></ul>"],
+   "<p><b>為什麼：</b>教養政策、校園事件與兒童議題變化很快，家長先掌握最新報導，比較知道要留意什麼。</p><ul><li><b>怎麼用：</b>點下方「新聞」看最新育兒相關報導，可用上方標籤篩選主題，點標題直接在 App 內閱讀全文，不會跳出；閱讀頁下方才有原文連結。來源與時間都標在每則下方。</li><li><b>提醒：</b>新聞來自公開 RSS，僅供參考；涉及孩子狀況時，請以導師與專業人員意見為準。</li></ul>"],
   ["🔄 版本更新",
    "<p><b>為什麼：</b>新功能與修正會持續推出，自動檢查就不用自己找安裝檔。</p><ul><li><b>怎麼用：</b>在「更多」開啟自動檢查。介面小改版走熱更新免安裝（按「套用熱更新」即可）；原生功能改版才需要冷更新安裝 APK。下載都會驗證，失敗自動回滾，資料保留。</li></ul>"],
   ["🔒 資料保存、匯出與刪除",
@@ -791,7 +894,11 @@ function startDemo(){
 /* ---------- 啟動 ---------- */
 try{var vc=document.getElementById("verChip");if(vc&&window.AndroidBridge&&AndroidBridge.appVersionName)vc.textContent="優化版 v"+AndroidBridge.appVersionName()}catch(e){}
 try{save();render()}catch(e){try{if(window.AndroidBridge&&AndroidBridge.jsError)AndroidBridge.jsError(String(e&&e.message||e))}catch(_){}throw e}
-if(state.update&&state.update.auto)setTimeout(function(){checkUpdateNow(true);checkHotNow(false)},800);
+if(state.update&&state.update.auto){
+  try{if(window.AndroidBridge&&AndroidBridge.requestNotifyPermission)AndroidBridge.requestNotifyPermission()}catch(e){}
+  setTimeout(function(){checkUpdateNow(true);checkHotNow(false)},800);
+}
+try{if(window.AndroidBridge&&AndroidBridge.consumeOpenUpdate&&AndroidBridge.consumeOpenUpdate())setTimeout(function(){window.__openUpdate()},600)}catch(e){}
 window.__uiReady=true;
 window.__hotReady();
 </script>
