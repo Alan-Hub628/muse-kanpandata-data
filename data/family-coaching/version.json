@@ -1,0 +1,9 @@
+{
+ "versionCode": 3,
+ "versionName": "1.2",
+ "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
+ "sha256": "5582ab7cf2d580b1a27769653746366ab77dfa8842ad07ccf390a023d05554ee",
+ "size": 54144,
+ "changelog": "新增自動檢查與一鍵下載安裝更新（更多頁版本更新區塊）；語音輸入改 Android 原生辨識。",
+ "publishedAt": "2026-12-26T22:57:00+08:00"
+}
