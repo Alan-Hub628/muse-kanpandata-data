@@ -1,9 +1,9 @@
 {
- "versionCode": 5,
- "versionName": "1.4",
+ "versionCode": 6,
+ "versionName": "1.5",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "f7bfaad28834a7f52b67017850af7808fc8fabaff67e1a5d0e151d66ba185593",
+ "sha256": "250739e12e0e37e0730c3ead22be06576e9bb1f07596f3424b67335c3b405ae5",
  "size": 66432,
- "changelog": "使用方法說明移到更多頁最上方並預設展開第一項，首頁加入口",
- "publishedAt": "2026-12-26T23:10:17+08:00"
+ "changelog": "修復版號標示：標題與版本更新區塊改讀實際版本，不再顯示舊版號",
+ "publishedAt": "2026-12-26T23:30:18+08:00"
 }
