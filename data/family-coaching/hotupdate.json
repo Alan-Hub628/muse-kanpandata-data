@@ -1,10 +1,10 @@
 {
- "hotVersion": 2,
- "minApkVersionCode": 8,
- "jsUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/71724c6e304d4e48b52f04972da583ca0a22c9b9/data/family-coaching/hot/index.html",
- "cdnUrl": "https://cdn.jsdelivr.net/gh/Alan-Hub628/muse-kanpandata-data@71724c6e304d4e48b52f04972da583ca0a22c9b9/data/family-coaching/hot/index.html",
- "sha256": "4e0553bbd2333e77c3db2fe5f40b8abc21d9c2107610febaacc42a04f4ba058b",
- "size": 75147,
- "changelog": "v1.7 安全介面版：黑屏修復＋新聞分頁（與內建相同）",
- "publishedAt": "2026-12-26T23:45:49+08:00"
+ "hotVersion": 3,
+ "minApkVersionCode": 9,
+ "jsUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/b55ee82e925b2664d2b0d7c3563dfe50ad771630/data/family-coaching/hot/index.html",
+ "cdnUrl": "https://cdn.jsdelivr.net/gh/Alan-Hub628/muse-kanpandata-data@b55ee82e925b2664d2b0d7c3563dfe50ad771630/data/family-coaching/hot/index.html",
+ "sha256": "f05ea21e57380ea114e13608cd065d10e7b15a6f526a9ba54e98d9d2aa024b84",
+ "size": 81290,
+ "changelog": "新聞 App 內閱讀＋自動通知更新（需 v1.8）",
+ "publishedAt": "2026-12-27T00:45:02+08:00"
 }
