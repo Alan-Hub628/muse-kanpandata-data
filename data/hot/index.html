@@ -738,7 +738,7 @@ header{z-index:30}
 <header><h1>Muse看盤 <span style="font-size:12px;color:#94a3b8;font-weight:400">v8.22<span id="hot-ver-label"></span></span></h1></header>
 <div id="hot-banner" style="display:none;background:#b91c1c;color:#fff;padding:10px 14px;font-size:14px;font-weight:600;cursor:pointer"></div>
 <div id="view-settings" style="display:none">
-<section class="setsec"><h2>系統訊息</h2><div class="setmsg"><div id="status">載入中…</div><div id="set-stamps"></div><div id="set-t86"></div><div id="set-err"></div><div id="set-diag" style="margin-top:8px;line-height:1.7">來源診斷載入中…</div></div>
+<section class="setsec"><h2>系統訊息</h2><div class="setmsg"><div id="status">載入中…</div><div id="set-stamps"></div><div id="set-t86"></div><div id="set-err"></div><div id="set-speed" style="margin-top:8px;line-height:1.7">報價速度量測中…</div><div id="set-diag" style="margin-top:8px;line-height:1.7">來源診斷載入中…</div></div>
 <div style="display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap"><button id="refresh">↻ 全域更新</button>
 <button id="font-dec" aria-label="字體縮小" style="background:#1e293b;color:#e6edf3;border:1px solid #334155;border-radius:8px;padding:7px 10px;font-size:13px">A−</button>
 <button id="font-inc" aria-label="字體放大" style="background:#1e293b;color:#e6edf3;border:1px solid #334155;border-radius:8px;padding:7px 10px;font-size:15px">A＋</button>
@@ -1084,7 +1084,7 @@ header{z-index:30}
 <button id="more" style="display:none">展開全部</button>
 
 <details class="collapse" data-collapse="說明"><summary>說明／資料來源</summary><footer id="footer">
-資料來源：臺灣期貨交易所 MIS（期貨報價，盤中約每 2–3 秒更新）、證交所 MIS（股票即時成交／漲幅%／成交量，盤中約每 5 秒批次更新，涵蓋表內全部標的）、證交所 T86（上市法人）、櫃買中心 OpenAPI（上櫃法人）。
+資料來源：臺灣期貨交易所 MIS（期貨報價，盤中指數約每 3.6 秒、個股期貨分類輪轉約每 14 秒更新）、證交所 MIS（股票即時成交／漲幅%／成交量，優先/自選約每 1.8 秒、主表其餘輪轉約每 7 秒更新）、證交所 T86（上市法人）、櫃買中心 OpenAPI（上櫃法人）。
 三大法人買賣超（張）為最近交易日數字，盤後公布、非盤中即時；期貨為近月合約。成交量與上次更新的增量即時顯示、量能跳升列底色提示。公開報價為快照輪詢、非逐筆 tick。
 點任一列可看詳細資料：個股／ETF 期顯示標的詳情（分時、日K、大戶散戶、法人、營收／資券／獲利、新聞，ETF 不適用項目明示）；指數期顯示期貨報價與標的指數走勢（有公開來源者），不適用項目明示。涵蓋：指數期、標準個股期、ETF 期、小型個股期、小型 ETF 期近月合約。
 期現價差＝期貨價−現貨價（台指／小台指現貨為加權指數）；異常標色門檻：指數期 |價差|≥0.3% 黃底、≥0.6% 紅底，個股／ETF 期 ≥0.5% 黃底、≥1% 紅底。價差含股息、到期與流動性因素，僅標示幅度、非套利訊號。法人 T86 首次出現時間為 App 盤後每 2 分鐘輪詢的偵測時間，非交易所公布時間；App 未開啟時不會記錄。
@@ -1215,13 +1215,13 @@ header{z-index:30}
 <div id="intl-list"></div>
 <div id="fh-wrap" style="display:none"><div style="color:#94a3b8;font-size:12px;margin:10px 0 4px">Finnhub 選配（自填金鑰・即時）</div><div id="fh-list"></div></div>
 
-<details class="collapse" data-collapse="說明"><summary>說明／資料來源</summary><div class="txmeta">資料來源：期貨（SI/GC/BZ/CL/NQ/YM 主連）以新浪財經公開行情為近即時主源（非官方授權源，可能限流或中斷，失敗自動退 Yahoo Finance 延遲備援，每列標來源與資料時間）；指數為 Yahoo Finance（延遲約 15 分鐘，免費來源無真即時指數授權），日經 225、KOSPI 為當地指數。Finnhub 為選配：自填免費金鑰（只存手機本機、不打包進 App）補美股、匯率與金銀現貨即時，金銀為現貨代理價、非 COMEX 期貨，有基差；無金鑰不影響其他資料。期貨約每 8 秒、指數詳情每60秒輪詢（失敗退避120／240秒）、Finnhub 約每 24 秒更新；指數延遲約15分鐘非即時。紅漲綠跌。介面操作：各頁面可雙指放大縮小、拖曳平移、雙擊還原；圖表區雙指為圖表縮放。右上 A−／A＋ 可調整整體字體大小（會記住）。本 App 為資訊整理，非投資建議。</div></details></div>
+<details class="collapse" data-collapse="說明"><summary>說明／資料來源</summary><div class="txmeta">資料來源：期貨（SI/GC/BZ/CL/NQ/YM 主連）以新浪財經公開行情為近即時主源（非官方授權源，可能限流或中斷，失敗自動退 Yahoo Finance 延遲備援，每列標來源與資料時間）；指數為 Yahoo Finance（延遲約 15 分鐘，免費來源無真即時指數授權），日經 225、KOSPI 為當地指數。Finnhub 為選配：自填免費金鑰（只存手機本機、不打包進 App）補美股、匯率與金銀現貨即時，金銀為現貨代理價、非 COMEX 期貨，有基差；無金鑰不影響其他資料。期貨約每 4 秒、指數詳情每60秒輪詢（失敗退避120／240秒）、Finnhub 約每 24 秒更新；指數延遲約15分鐘非即時。紅漲綠跌。介面操作：各頁面可雙指放大縮小、拖曳平移、雙擊還原；圖表區雙指為圖表縮放。右上 A−／A＋ 可調整整體字體大小（會記住）。本 App 為資訊整理，非投資建議。</div></details></div>
 </div>
 <div id="intl-sub-fx" style="display:none">
 <div class="datastamp" id="stamp-fx"></div>
 <div class="card"><h2>即時匯率</h2><div id="fx-status" style="color:#94a3b8;font-size:12px">載入中…</div>
 <div id="fx-list"></div>
-<details class="collapse" data-collapse="說明"><summary>說明／資料來源</summary><div class="txmeta">資料來源：匯率 Yahoo Finance 近即時（非銀行即期牌告）；CNY/TWD 由 USDTWD÷USDCNH 交叉計算；美債殖利率 Yahoo 可能延遲、漲跌以 bp 顯示（2 年為期貨殖利率）；比特幣／以太幣為 Binance BTC/USDT、ETH/USDT 即時報價（24 小時交易，USDT 計價非美元）。約每 20 秒更新。紅漲綠跌為該匯率數值漲跌。介面操作：各頁面可雙指放大縮小、拖曳平移、雙擊還原；圖表區雙指為圖表縮放。右上 A−／A＋ 可調整整體字體大小（會記住）。本 App 為資訊整理，非投資建議。</div></details></div>
+<details class="collapse" data-collapse="說明"><summary>說明／資料來源</summary><div class="txmeta">資料來源：匯率 Yahoo Finance 近即時（非銀行即期牌告）；CNY/TWD 由 USDTWD÷USDCNH 交叉計算；美債殖利率 Yahoo 可能延遲、漲跌以 bp 顯示（2 年為期貨殖利率）；比特幣／以太幣為 Binance BTC/USDT、ETH/USDT 即時報價（24 小時交易，USDT 計價非美元）。約每 8 秒更新。紅漲綠跌為該匯率數值漲跌。介面操作：各頁面可雙指放大縮小、拖曳平移、雙擊還原；圖表區雙指為圖表縮放。右上 A−／A＋ 可調整整體字體大小（會記住）。本 App 為資訊整理，非投資建議。</div></details></div>
 </div>
 <div id="intl-sub-us" style="display:none">
 <div class="card"><h2>美股</h2><div id="us-status">載入中…</div>
@@ -1308,7 +1308,7 @@ header{z-index:30}
   <div id="watch-suggest"></div>
   <div id="watch-list"></div>
 <div id="watch-empty" style="display:none">尚無自選股。<br>在上方輸入股票代號或名稱，按「新增」加入；<br>可用 ↑ ↓ 調整順序（手動排序時）、✕ 刪除，清單與分組會保存在手機裡。</div>
-  <details class="collapse" data-collapse="說明"><summary>說明／資料來源</summary><footer>自選股股票價量盤中約每 5 秒更新、期貨約每 2–3 秒更新；三大法人為最近交易日（盤後公布）。量比＝今日量÷前一交易日量；期現價差異常門檻個股／ETF |價差|≥0.5% 標黃、≥1% 標紅（詳情與股期頁同口徑）。警示中心保存最近 200 筆觸發紀錄於手機本機。五檔買佔為大戶進出推估，公開資料無即時分點。介面操作：各頁面可雙指放大縮小、拖曳平移、雙擊還原；圖表區雙指為圖表縮放。右上 A−／A＋ 可調整整體字體大小（會記住）。本 App 為資訊整理，非投資建議。</footer></details>
+  <details class="collapse" data-collapse="說明"><summary>說明／資料來源</summary><footer>自選股股票價量盤中約每 1.8 秒更新（有富果金鑰另輪轉即時報價）、期貨指數約每 3.6 秒、個股期貨約每 14 秒輪轉；三大法人為最近交易日（盤後公布）。量比＝今日量÷前一交易日量；期現價差異常門檻個股／ETF |價差|≥0.5% 標黃、≥1% 標紅（詳情與股期頁同口徑）。警示中心保存最近 200 筆觸發紀錄於手機本機。五檔買佔為大戶進出推估，公開資料無即時分點。介面操作：各頁面可雙指放大縮小、拖曳平移、雙擊還原；圖表區雙指為圖表縮放。右上 A−／A＋ 可調整整體字體大小（會記住）。本 App 為資訊整理，非投資建議。</footer></details>
 </div>
 <div id="view-info" style="display:none">
 <nav class="intl-subnav info-subnav" data-noswipe>
@@ -1442,6 +1442,33 @@ function jfetch(url,method,body,referer){
 // v8.0 per-source diagnostics: settings page shows last ok/fail time + error
 // for each source, so "not updating" is distinguishable: slow vs fetch fail.
 const srcDiagMap={};
+// hot v2 speed diagnostics: measured interval + last success per source
+const speedDiag={};
+function speedMark(name){
+  try{const now=Date.now(),d=speedDiag[name]||{};
+    const iv=d.last?now-d.last:null;
+    speedDiag[name]={last:now,iv:iv==null?d.iv:(d.iv?Math.round(d.iv*0.6+iv*0.4):iv)};
+    renderSpeedDiag();}catch(e){}
+}
+function renderSpeedDiag(){
+  try{const el=document.getElementById("set-speed");if(!el)return;
+    const hm=ts=>ts?new Date(ts).toLocaleTimeString("zh-TW",{hour12:false}):"—";
+    const names=Object.keys(speedDiag);
+    el.innerHTML="<b>報價速度</b>（實測間隔・最後成功・距今秒數）<br>"+
+      (names.length?names.map(n=>{const d=speedDiag[n];
+        return escHtml(n)+"・間隔 "+(d.iv?(d.iv/1000).toFixed(1)+" 秒":"—")+
+        "・成功 "+hm(d.last)+"・"+Math.max(0,Math.round((Date.now()-d.last)/1000))+" 秒前";}).join("<br>")
+        :"盤中開啟後開始量測");
+  }catch(e){}
+}
+setInterval(renderSpeedDiag,1000);
+let quoteRenderTimer=null,quoteRenderLast=0;
+function scheduleQuoteRender(){
+  const now=Date.now();
+  if(now-quoteRenderLast>=600){quoteRenderLast=now;render();return;}
+  if(quoteRenderTimer)return;
+  quoteRenderTimer=setTimeout(()=>{quoteRenderTimer=null;quoteRenderLast=Date.now();render();},600-(now-quoteRenderLast));
+}
 function srcDiag(name,ok,detail){
   try{
   const prev=srcDiagMap[name]||{};
@@ -2571,7 +2598,7 @@ async function fetchStockChunkOnce(chunk){
       open:num(x.o)!=null?num(x.o):(prev.open!=null?prev.open:null),
       high:num(x.h)!=null?num(x.h):(prev.high!=null?prev.high:null),
       low:num(x.l)!=null?num(x.l):(prev.low!=null?prev.low:null),
-      date:x.d||prev.date,time:x.t||prev.time,
+      date:x.d||prev.date,time:x.t||prev.time,fetchedAt:Date.now(),
       bidV:(bidV+askV)>0?bidV:(prev.bidV||0),askV:(bidV+askV)>0?askV:(prev.askV||0),
       strength:strength!=null?strength:(prev.strength!=null?prev.strength:null)};
     recordWhaleFlow(x.c,prev,stockQuotes[x.c],y);
@@ -2600,15 +2627,52 @@ async function refreshRestQuotes(rest){
   try{
     // Incremental rotation: 75 non-priority codes per cycle instead of
     // re-fetching all ~300 every third cycle and blocking priority quotes.
-    const take=Object.keys(stockQuotes).length<50?150:75;
+    const take=150; // hot v2: 150/cycle, full rest ~2 cycles
     const slice=[];
     for(let i=0;i<Math.min(take,rest.length);i++)slice.push(rest[(restCursor+i)%rest.length]);
     restCursor=(restCursor+slice.length)%rest.length;
     const batches=[];
-    for(let i=0;i<slice.length;i+=25)batches.push(slice.slice(i,i+25));
-    const r=await runStockBatches(batches,2);
-    if(r.okAny){applyStockQuotes();render();setStatus();saveSqCache(false);}
+    for(let i=0;i<slice.length;i+=30)batches.push(slice.slice(i,i+30));
+    const r=await runStockBatches(batches,3);
+    if(r.okAny){speedMark("股票主表其餘(MIS輪轉)");applyStockQuotes();scheduleQuoteRender();setStatus();saveSqCache(false);}
   }finally{restRefreshing=false;}
+}
+let fugleOverlayIdx=0,fugleOverlayBusy=false;
+async function fugleQuoteOverlay(priority){
+  // hot v2: Fugle real-time quote overlay, 1 symbol/cycle alternating
+  // detail <-> watch/pinned rotation; ~33 req/min max, inside 52/min budget.
+  if(!fugleKey||fugleOverlayBusy||document.hidden)return;
+  if(!sessionInfo().live)return;
+  const valid=c=>/^[0-9]{4,6}[A-Z]?$/.test(c||"");
+  const pool=[...new Set([...(watchList||[]),...rows.filter(r=>pinIndex(r)>=0).map(r=>r.spot)].filter(valid))];
+  let code=null;
+  if(kCode&&valid(kCode)&&stockCycle%2===1)code=kCode;
+  else if(pool.length)code=pool[fugleOverlayIdx++%pool.length];
+  else if(kCode&&valid(kCode))code=kCode;
+  if(!code)return;
+  fugleOverlayBusy=true;
+  try{
+    const d=await fugleGet("/stock/intraday/quote/"+encodeURIComponent(code),1);
+    const price=d&&(d.lastPrice||d.closePrice||d.price);
+    if(!(price>0))return;
+    const prev=stockQuotes[code]||{};
+    const pc=d.previousClose>0?d.previousClose:prev.prevClose;
+    const sumLv=a=>Array.isArray(a)?a.reduce((x,y)=>x+(+(y&&y.size)||0),0):0;
+    const bidV=sumLv(d.bids),askV=sumLv(d.asks);
+    stockQuotes[code]={...prev,price,
+      rate:d.changePercent!=null?+d.changePercent:(pc?(price-pc)/pc*100:prev.rate),
+      prevClose:pc,open:d.openPrice||prev.open,high:d.highPrice||prev.high,
+      low:d.lowPrice||prev.low,
+      vol:(d.total&&d.total.tradeVolume!=null)?d.total.tradeVolume:prev.vol,
+      bidV:bidV||prev.bidV||0,askV:askV||prev.askV||0,
+      strength:(bidV+askV)>0?bidV/(bidV+askV):prev.strength,
+      priceTime:new Date().toLocaleTimeString("zh-TW",{hour12:false}),
+      priceSrc:"fugle",stale:false,fetchedAt:Date.now()};
+    speedMark("富果即時報價(輪轉)");
+    applyStockQuotes();scheduleQuoteRender();
+    if(kCode===code){detailHeader(kCode,kPrefix);}
+  }catch(e){/* budget/cooldown handled in fuglePump; MIS remains */}
+  finally{fugleOverlayBusy=false;}
 }
 async function refreshStockQuotes(){
   if(stockRefreshing||Date.now()<stockBackoffUntil)return;
@@ -2620,11 +2684,13 @@ async function refreshStockQuotes(){
     const priority=[...new Set(["t00","o00","t13","t17",...watchList,...(kCode?[kCode]:[]),...pinned].filter(c=>valid(c)||["t00","o00","t13","t17"].includes(c)))];
     const rest=[...new Set(rows.map(r=>r.spot).filter(valid))].filter(c=>!priority.includes(c));
     const batches=[];
-    for(let i=0;i<priority.length;i+=15)batches.push(priority.slice(i,i+15));
+    for(let i=0;i<priority.length;i+=30)batches.push(priority.slice(i,i+30));
     stockCycle++;
     // Visible/priority quotes first, two MIS batches in parallel; render once.
-    const r=await runStockBatches(batches,2);
-    applyStockQuotes();render();
+    const r=await runStockBatches(batches,3);
+    if(r.okAny)speedMark("股票優先/自選(MIS)");
+    fugleQuoteOverlay(priority);
+    applyStockQuotes();scheduleQuoteRender();
     if(kCode){detailHeader(kCode,kPrefix);renderWhaleDetail(kCode);drawIntraday();}
     saveWhaleStore(false);saveIntraStore(false);checkAlerts();
     if(r.okAny){stockBackoffMs=0;stockErr="";srcDiag("證交所MIS股票",true,"優先批次成功");saveSqCache(false);}
@@ -2632,7 +2698,7 @@ async function refreshStockQuotes(){
       stockBackoffUntil=Date.now()+stockBackoffMs;
       stockErr=/IOException|unexpected|Socket|EOF/i.test(r.errAny)?"連線中斷":(r.errAny||"無資料");srcDiag("證交所MIS股票",false,stockErr+"，"+Math.round(stockBackoffMs/1000)+"秒後重試");}
     setStatus();
-    refreshRestQuotes(rest); // background, never blocks next priority cycle
+    if(stockCycle%2===0)refreshRestQuotes(rest); // hot v2: rest every other cycle, 150 each
   }finally{stockRefreshing=false;}
 }
 let sqSaveTs=0;
@@ -2660,15 +2726,15 @@ function restoreSqCache(){
 function applyStockQuotes(){
   for(const r of rows){const q=stockQuotes[r.spot];
     if(q){if(q.price!=null){r.sprice=q.price;r.srate=q.rate;}r.sdate=q.date;
-      r.bidV=q.bidV;r.askV=q.askV;r.strength=q.strength;
+      r.bidV=q.bidV;r.askV=q.askV;r.strength=q.strength;r.stime=q.time;r.sfetched=q.fetchedAt||null;r.ssrc=q.priceSrc||null;
       if(q.vol!=null){if(prevSvol[r.spot]!=null&&q.vol>=prevSvol[r.spot])r.sdelta=q.vol-prevSvol[r.spot];
         prevSvol[r.spot]=q.vol;r.svol=q.vol;}}}
 }
 function taipeiNow(){return new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Taipei"}));}
 function sessionInfo(){
   const now=taipeiNow(),m=now.getHours()*60+now.getMinutes(),day=now.getDay(),wd=day>=1&&day<=5;
-  if(wd&&m>=525&&m<=825)return{live:true,label:"盤中即時更新中（約每2–3秒）"};
-  if((wd&&m>=900)||m<=300)return{live:true,label:"夜盤即時更新中（約每2–3秒）"};
+  if(wd&&m>=525&&m<=825)return{live:true,label:"盤中即時更新中（優先約每1.8秒）"};
+  if((wd&&m>=900)||m<=300)return{live:true,label:"夜盤即時更新中（優先約每1.8秒）"};
   return{live:false,label:"非交易時段，顯示最近收盤"};
 }
 function setStatus(extra){
@@ -2701,7 +2767,7 @@ async function refreshQuotes(withStock){
     const otherKinds=[4,5,8,9];
     // v8.5: ONE TAIFEX request per steady cycle (index kind most cycles,
     // one other kind every 6th) -- 2 parallel every 2.5s tripped 429.
-    const kinds=rows.length?[(quoteCycle%6===5)?otherKinds[kindRotate++%otherKinds.length]:1]:[1,...otherKinds];
+    const kinds=rows.length?[(quoteCycle%2===0)?otherKinds[kindRotate++%otherKinds.length]:1]:[1,...otherKinds]; // hot v2: stock-futures kinds every ~8 cycles not 24
     // Two kinds max in steady state, staggered 150ms (not the old six-way
     // burst that tripped TAIFEX 429/520). First load stays serial.
     let settled;
@@ -2742,7 +2808,7 @@ async function refreshQuotes(withStock){
     if(!okKinds)throw new Error(firstErr||"期貨資料抓取失敗");
     futErr="";
     if(kinds.includes(1)){futNote="";futOkTs=Date.now();
-      srcDiag("期交所期貨",true,(nightSess?"夜盤":"日盤")+"指數成功");}
+      srcDiag("期交所期貨",true,(nightSess?"夜盤":"日盤")+"指數成功");speedMark("期貨指數(期交所)");}
     const old={}; for(const r of rows)old[r.prefix]=r;
     const merged=fut.map(r=>{const o=old[r.prefix]||{};
       let fdelta=o.fdelta;
@@ -2775,10 +2841,11 @@ async function refreshQuotes(withStock){
     }
     futDate=(nightSess&&txNight?txNight.date:(txDay?txDay.date:futDate));
     applyStockQuotes();
+    if(kinds[0]!==1)speedMark("個股期貨(期交所輪轉)");
     lastOkTs=Date.now(); backoffMs=0;
     if(Date.now()-cacheSaveTs>20000){cacheSaveTs=Date.now();
       try{localStorage.setItem("cache",JSON.stringify({rows,txDay,txNight,nightRows,instDate,futDate,ts:Date.now()}))}catch(e){}}
-    render(); setStatus();
+    scheduleQuoteRender(); setStatus();
     if(kType==="index"&&$("#detail").style.display==="block")detailHeaderFut();
     $("#errbox").style.display="none";
     if((quoteCycle%60===0||!(nightSess?txDay:txNight))&&Date.now()>=taifexCooldownUntil){
@@ -2887,7 +2954,7 @@ function render(forceFull){
   });
   const show=expanded?list:list.slice(0,60);
   $("#tbody").innerHTML=show.map(r=>`<tr data-spot="${r.spot}" data-prefix="${r.prefix}" class="${pinIndex(r)>=0?"pin":""}${(r.fdelta||0)>=50||(r.sdelta||0)>=300?" surge":""}">
-    <td><div class="name">${r.name}</div><div class="code">${r.spot}・${r.prefix}${r.session?"・"+r.session:""}${r.src?"・"+r.src:""}</div>${/^[0-9]{4,6}[A-Z]?$/.test(r.spot||"")?`<button type="button" class="favbtn${watchList.includes(r.spot)?" on":""}" data-fav="${r.spot}" aria-pressed="${watchList.includes(r.spot)}">${watchList.includes(r.spot)?"★ 已自選":"＋ 加入自選"}</button>`:`<span class="favbtn" title="指數期貨無對應股票，點列看期貨詳情">指數・點看詳情</span>`}</td>
+    <td><div class="name">${r.name}</div><div class="code">${r.spot}・${r.prefix}${r.session?"・"+r.session:""}${r.src?"・"+r.src:""}${r.stime?"・股 "+r.stime:""}${r.sfetched&&Date.now()-r.sfetched>15000?"・<span class=\"down\">舊 "+Math.round((Date.now()-r.sfetched)/1000)+"秒</span>":""}</div>${/^[0-9]{4,6}[A-Z]?$/.test(r.spot||"")?`<button type="button" class="favbtn${watchList.includes(r.spot)?" on":""}" data-fav="${r.spot}" aria-pressed="${watchList.includes(r.spot)}">${watchList.includes(r.spot)?"★ 已自選":"＋ 加入自選"}</button>`:`<span class="favbtn" title="指數期貨無對應股票，點列看期貨詳情">指數・點看詳情</span>`}</td>
     <td>${r.price?fmt(r.price,r.price<100?2:0):"—"}</td>
     <td class="${cls(r.diff)}">${r.diff==null?"—":(r.diff>0?"+":"")+fmt(r.diff,2)}</td>
     <td class="${cls(r.rate)}">${r.rate==null?"—":(r.rate>0?"+":"")+fmt(r.rate,2)+"%"}</td>
@@ -5470,7 +5537,7 @@ async function quoteLoop(){
   try{ok=await refreshQuotes(true);}
   catch(e){try{srcDiag("全域錯誤",false,String(e&&e.message||e));}catch(_){}}
   const elapsed=Date.now()-t0;
-  const delay=ok?Math.max(1000,2500-elapsed):Math.max(backoffMs,1000);
+  const delay=ok?Math.max(700,1800-elapsed):Math.max(backoffMs,1000); // hot v2
   setTimeout(quoteLoop,delay);
 }
 setTimeout(quoteLoop,3000);
@@ -6112,6 +6179,7 @@ async function loadFx(){
       const slim={};for(const k in merged){const d=merged[k];
         slim[k]={price:d.price,prev:d.prev,closes:slimCloses(d.closes,60)};}
       if(uiCacheSave("fxCache_v1",slim,80000))fxCacheTs=Date.now();
+      speedMark("匯率/BTC");
       if(st)st.textContent="更新 "+new Date().toLocaleTimeString("zh-TW",{hour12:false})
         +"・BTC/ETH Binance 即時、匯率 Yahoo 近即時"
         +(got<FX.length-1?"・部分來源失敗，缺項顯示快取":"");
@@ -6122,7 +6190,7 @@ async function loadFx(){
     }else if(st)st.textContent="更新失敗，請檢查網路，App 會自動重試";
   }finally{fxLoading=false;}
   clearTimeout(fxTimer);
-  fxTimer=setTimeout(()=>{if($("#view-intl").style.display!=="none"&&intlSub==="fx"&&!document.hidden)loadFx();},20000);
+  fxTimer=setTimeout(()=>{if($("#view-intl").style.display!=="none"&&intlSub==="fx"&&!document.hidden)loadFx();},8000);
 }
 
 // ---- 國際股市 ----
@@ -6281,11 +6349,11 @@ async function loadIntl(){
   const ist=$("#intl-status");
   if(hadIntlCache&&ist)ist.textContent="快取 "+tpHMS(intlCacheTs)+"・更新中…";
   intlTick++;
-  const yahooDue=(intlTick%3===1)||!Object.keys(intlCache).length;
+  const yahooDue=(intlTick%4===1)||!Object.keys(intlCache).length; // hot v2: sina 4s, yahoo ~16s
   // Sina primary for futures (1 batched request)
   let sina=null;
   try{sina=await fetchSinaFutures();}catch(e){}
-  if(sina){intlSinaCache={...intlSinaCache,...sina};saveIntlCache();
+  if(sina){speedMark("國際期貨(新浪)");intlSinaCache={...intlSinaCache,...sina};saveIntlCache();
     INTL.forEach((f,i)=>{if(!f[3])return;const d=sina[f[3]];
       if(d)intlRow(i,d.price,d.prev,"新浪・近即時 "+(d.time||""));});}
   // Yahoo: indices always on yahooDue; futures sparkline closes, and price
@@ -6318,7 +6386,7 @@ async function loadIntl(){
     +"・期貨新浪近即時／Yahoo 備援、指數延遲約 15 分鐘"
     +(finnhubKey?"、Finnhub 即時（金銀現貨代理）":""));
   clearTimeout(intlTimer);
-  intlTimer=setTimeout(()=>{if($("#view-intl").style.display!=="none"&&intlSub==="index"&&!document.hidden)loadIntl();},8000);
+  intlTimer=setTimeout(()=>{if($("#view-intl").style.display!=="none"&&intlSub==="index"&&!document.hidden)loadIntl();},4000);
 }
 function saveFinnhubKeyFromInput(){
   const inp=$("#finnhub-key"),raw=inp.value.replace(/\s+/g,"");
@@ -6458,20 +6526,23 @@ async function naverJpQuote(sym){
   return {price,prev:prev>0?prev:null};
 }
 async function stockQuote(kind,sym){
+  const cached=stockData[kind][sym]||{};
+  const cachedCloses=cached.closes&&cached.closes.length?cached.closes:null;
   if(kind==="jp"){
     try{const n=await naverJpQuote(sym);
-      let closes=[];try{closes=(await fxOne(sym)).closes||[];}catch(e){}
+      let closes=cachedCloses;
+      if(!closes){try{closes=(await fxOne(sym)).closes||[];}catch(e){closes=[];}}
       return {price:n.price,prev:n.prev,closes,
         src:"Naver・延遲約15分（非即時）"};}
     catch(e){const y=await fxOne(sym);
       return {...y,src:"Yahoo・延遲約15分（Naver失敗備援）"};}
   }
-  const y=await fxOne(sym).catch(()=>null);
   if(finnhubKey){
     try{const f=await fhQuote(sym);
-      return {price:f.price,prev:f.prev||(y&&y.prev),
-        closes:y?y.closes:[],src:"Finnhub・即時"};}catch(e){}
+      return {price:f.price,prev:f.prev||cached.prev||null,
+        closes:cachedCloses||[],src:"Finnhub・即時"};}catch(e){}
   }
+  const y=await fxOne(sym).catch(()=>null);
   if(!y)throw new Error("無資料");
   return {...y,src:finnhubKey?"Yahoo・延遲約15分（Finnhub失敗備援）"
     :"Yahoo・延遲約15分"};
@@ -6486,7 +6557,12 @@ async function loadStockPage(kind){
       if(st)st.textContent="快取 "+tpHMS(c.ts)+"・更新中…";}}
   stockRender(kind);
   stockLoading[kind]=true;
-  const rows=stockRows(kind);let ok=0;
+  let rows=stockRows(kind);let ok=0;
+  // hot v2: US+Finnhub rotate half the list per 15s tick (budget 50/min)
+  if(kind==="us"&&finnhubKey&&Object.keys(stockData.us).length>=rows.length/2){
+    stockTimer.usTick=(stockTimer.usTick||0)+1;
+    rows=rows.filter((r,i)=>i%2===stockTimer.usTick%2);
+  }
   try{
     for(let i=0;i<rows.length;i+=6){
       await Promise.all(rows.slice(i,i+6).map(async r=>{
@@ -6495,6 +6571,7 @@ async function loadStockPage(kind){
       stockRender(kind);
     }
     if(ok){
+      speedMark(kind==="us"?(finnhubKey?"美股(Finnhub輪轉)":"美股(Yahoo延遲)"):"日股(Naver延遲15分)");
       const slim={};for(const k in stockData[kind]){const d=stockData[kind][k];
         slim[k]={price:d.price,prev:d.prev,src:d.src,
           closes:slimCloses(d.closes||[],60)};}
@@ -6513,7 +6590,7 @@ async function loadStockPage(kind){
   clearTimeout(stockTimer[kind]);
   stockTimer[kind]=setTimeout(()=>{
     if($("#view-intl").style.display!=="none"&&intlSub===kind&&!document.hidden)
-      loadStockPage(kind);},60000);
+      loadStockPage(kind);},kind==="us"?(finnhubKey?15000:60000):30000);
 }
 function loadUs(){return loadStockPage("us");}
 function loadJp(){return loadStockPage("jp");}
@@ -7029,7 +7106,7 @@ async function qSinaPoll(){
       if(qData){qData.price=x.price;if(x.prev)qData.prev=x.prev;renderQuote();}
     }}catch(e){}
   clearTimeout(qSinaTimer);
-  qSinaTimer=setTimeout(()=>{if(qCur&&!document.hidden)qSinaPoll();},8000);
+  qSinaTimer=setTimeout(()=>{if(qCur&&!document.hidden)qSinaPoll();},4000);
 }
 function renderQuote(){
   if(!qCur||!qData)return;const d=qData,bars=d.bars;if(!bars.length)return;

@@ -1,10 +1,10 @@
 {
- "hotVersion": 1,
+ "hotVersion": 2,
  "minApkVersionCode": 93,
  "jsUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/hot/index.html",
  "cdnUrl": "https://cdn.jsdelivr.net/gh/Alan-Hub628/muse-kanpandata-data@main/data/hot/index.html",
- "sha256": "9804eeba16e4507dee0ccc137a5a7a53dd672a7475c0db8a8f707fd6dc178519",
- "size": 530767,
- "changelog": "熱更新通道啟用：介面小改動免裝 APK（驗證版，與 v8.22 內建相同功能）",
- "publishedAt": "2026-12-26T17:27:25+08:00"
+ "sha256": "36938069fa48070a76fa6f99ab3abb9d130f34aa85c7a0e25486735db52258d9",
+ "size": 535492,
+ "changelog": "盤中報價加速：優先1.8秒、個股期貨輪轉14秒、主表股票7秒、國際4秒、匯率8秒、美股輪轉、日股30秒、報價速度診斷",
+ "publishedAt": "2026-12-26T17:32:10+08:00"
 }
