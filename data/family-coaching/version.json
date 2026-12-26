@@ -1,9 +1,9 @@
 {
- "versionCode": 4,
- "versionName": "1.3",
+ "versionCode": 5,
+ "versionName": "1.4",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "5c366deba1d4b3e7629d6ac66c9baa6314f4410bf8076784fe5c2f1c32239ba5",
+ "sha256": "f7bfaad28834a7f52b67017850af7808fc8fabaff67e1a5d0e151d66ba185593",
  "size": 66432,
- "changelog": "新增 AI 問答（家長／孩子身分、知識庫十題點選、自由發問＋語音、可填 Gemini 金鑰啟用即時 AI、危機優先給求助專線、問答紀錄），並在更多加入 App 使用方法說明。",
- "publishedAt": "2026-12-26T23:06:24+08:00"
+ "changelog": "使用方法說明移到更多頁最上方並預設展開第一項，首頁加入口",
+ "publishedAt": "2026-12-26T23:10:17+08:00"
 }
