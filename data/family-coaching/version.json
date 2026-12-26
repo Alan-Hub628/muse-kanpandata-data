@@ -2,8 +2,8 @@
  "versionCode": 8,
  "versionName": "1.7",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "8506ce8c0fff9d55075b63eb61d54c4b027b06bd7cc31b79966b56247426be3e",
- "size": 74624,
- "changelog": "v1.7 修復 v1.6 開啟黑屏：先載入內建介面，熱更新失敗自動回滾",
- "publishedAt": "2026-12-26T23:36:53+08:00"
+ "sha256": "9785c5467d16dbc447cb71dc98b920ab111c84175bb588d20cb99fb04430f73f",
+ "size": 78720,
+ "changelog": "v1.7 修復黑屏＋新增新聞分頁（最新育兒報導）",
+ "publishedAt": "2026-12-26T23:38:04+08:00"
 }
