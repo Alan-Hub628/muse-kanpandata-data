@@ -1,10 +1,10 @@
 {
- "hotVersion": 1,
- "minApkVersionCode": 7,
- "jsUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/f48279145263fbef6f3c8e706750049a8434dc34/data/family-coaching/hot/index.html",
- "cdnUrl": "https://cdn.jsdelivr.net/gh/Alan-Hub628/muse-kanpandata-data@f48279145263fbef6f3c8e706750049a8434dc34/data/family-coaching/hot/index.html",
- "sha256": "def33b15925786bbdd201325cb6616be0b4e5c6725f15ee319599abf2d2b9d9e",
- "size": 70920,
- "changelog": "初始熱介面 v1（與 v1.6 內建相同）",
- "publishedAt": "2026-12-26T23:32:41+08:00"
+ "hotVersion": 2,
+ "minApkVersionCode": 8,
+ "jsUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/71724c6e304d4e48b52f04972da583ca0a22c9b9/data/family-coaching/hot/index.html",
+ "cdnUrl": "https://cdn.jsdelivr.net/gh/Alan-Hub628/muse-kanpandata-data@71724c6e304d4e48b52f04972da583ca0a22c9b9/data/family-coaching/hot/index.html",
+ "sha256": "4e0553bbd2333e77c3db2fe5f40b8abc21d9c2107610febaacc42a04f4ba058b",
+ "size": 75147,
+ "changelog": "v1.7 安全介面版：黑屏修復＋新聞分頁（與內建相同）",
+ "publishedAt": "2026-12-26T23:45:49+08:00"
 }
