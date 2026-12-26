@@ -1,8 +1,8 @@
 {
- "versionCode": 93,
- "versionName": "8.22",
- "apk_url": "https://muse.ai/files/1435168729690621/4666245760330748/65dpfswqz87h8xh3cz8jqm72/fa-ren-chou-ma.apk",
- "sha256": "28e91aa8b375ca4eb1f6679dd2644e680e4f46ad75d9537b1cb92d21f18e7440",
- "expires_at": "2026-12-28T17:27:53+08:00",
- "changelog": "v8.22：新增 JS 熱更新，介面小改動免裝 APK（紅條提示、SHA-256 驗證、看門狗自動回滾、設定頁可回滾內建版）；原生變更才需裝 APK。裝好後會提示熱更新 v1 可套用驗證。"
+ "versionCode": 94,
+ "versionName": "8.23",
+ "apk_url": "https://muse.ai/files/1435168729690621/1442035849003294/y2d4l6pj8wvp21tfgiijgsbm/fa-ren-chou-ma.apk",
+ "sha256": "695131e4c73ef888cf05be522a4429c3e5781c8ddf8c2fb04b5c2f8d28cff1ed",
+ "expires_at": "2026-12-28T18:10:04+08:00",
+ "changelog": "v8.23：修熱更新/版本檢查失敗（原生橋接並行抓 jsDelivr/raw、GitHub API 只備援限流冷卻、顯示實際錯誤）；含熱v8全部修復。覆蓋安裝保留自選/警示/金鑰。"
 }

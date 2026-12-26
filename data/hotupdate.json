@@ -1,10 +1,10 @@
 {
- "hotVersion": 7,
+ "hotVersion": 8,
  "minApkVersionCode": 93,
- "jsUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/afb51d2ccd67e968c69d00f5415d2e1ba0f2403d/data/hot/index.html",
- "cdnUrl": "https://cdn.jsdelivr.net/gh/Alan-Hub628/muse-kanpandata-data@afb51d2ccd67e968c69d00f5415d2e1ba0f2403d/data/hot/index.html",
- "sha256": "dacfd563066c0e06e78b9ec617483c999694a2ac1dc7efcf6023dae6cebfe25d",
- "size": 540484,
- "changelog": "修熱更新/版本檢查失敗：改原生橋接抓 jsDelivr/raw、GitHub API 只備援並限流冷卻、顯示實際錯誤",
- "publishedAt": "2026-12-26T18:09:13+08:00"
+ "jsUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/9cb3bc914b8ad2e779729e96e20b0e3f739719d0/data/hot/index.html",
+ "cdnUrl": "https://cdn.jsdelivr.net/gh/Alan-Hub628/muse-kanpandata-data@9cb3bc914b8ad2e779729e96e20b0e3f739719d0/data/hot/index.html",
+ "sha256": "3ec76ce67e07e4829fe9298e5e7feaa16a7d0e28a0f199f260754a9de57122af",
+ "size": 540720,
+ "changelog": "修熱更新/版本檢查失敗：原生橋接並行抓 jsDelivr/raw 取最高版、GitHub API 只備援限流冷卻、顯示實際錯誤",
+ "publishedAt": "2026-12-26T18:10:06+08:00"
 }
