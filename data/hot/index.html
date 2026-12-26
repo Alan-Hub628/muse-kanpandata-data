@@ -8497,26 +8497,39 @@ window.__handleBack=function(){
     }
     return d;
   }
-  function fetchHot(){
-    var now=Date.now();
+  var apiLastAt=0;
+  function fetchManifest(path,field){
+    var now=Date.now(),errs=[];
     var timeout=function(p,ms){return Promise.race([p,new Promise(function(_,rej){setTimeout(function(){rej(new Error("逾時"));},ms);})]);};
-    var api=(typeof jfetchH==="function")
-      ? timeout(jfetchH("https://api.github.com/repos/Alan-Hub628/muse-kanpandata-data/contents/data/hotupdate.json?ref=main&t="+now,
+    // Native bridge fetch (no CORS preflight). Web fetch() with a
+    // Cache-Control header preflights raw.githubusercontent -> 403, which
+    // silently killed the old fallback. GitHub API is last resort only:
+    // unauthenticated limit is 60/hr and 90s version+hot checks blew it.
+    var sources=[
+      ["jsDelivr","https://cdn.jsdelivr.net/gh/Alan-Hub628/muse-kanpandata-data@main/"+path+"?t="+now],
+      ["raw","https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/"+path+"?t="+now+"-"+Math.random()]
+    ];
+    function trySrc(i){
+      if(i>=sources.length){
+        if(now-apiLastAt<600000)return Promise.reject(new Error(errs.join("；")+"；GitHub API 冷卻中"));
+        apiLastAt=now;
+        return timeout(jfetchH("https://api.github.com/repos/Alan-Hub628/muse-kanpandata-data/contents/"+path+"?ref=main&t="+now,
           "Accept","application/vnd.github.raw+json"),8000)
-      : Promise.reject(new Error("no bridge"));
-    var raw=timeout(fetch("https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/hotupdate.json?t="+now+"-"+Math.random(),
-      {cache:"no-store",headers:{"Cache-Control":"no-cache"}}).then(function(r){
-        if(!r.ok)throw new Error("HTTP "+r.status);return r.json();}),8000);
-    return Promise.allSettled([api,raw]).then(function(rs){
-      var vs=rs.filter(function(r){return r.status==="fulfilled"&&r.value&&r.value.hotVersion;}).map(function(r){return r.value;});
-      if(!vs.length)throw new Error("熱更新來源無回應");
-      vs.sort(function(a,b){return (+b.hotVersion||0)-(+a.hotVersion||0);});
-      return vs[0];
-    });
+          .then(function(v){if(v&&v[field])return v;throw new Error("格式異常");})
+          .catch(function(e){throw new Error(errs.join("；")+"；API "+(e&&e.message||e));});
+      }
+      return timeout(jfetch(sources[i][1]),8000)
+        .then(function(v){if(v&&v[field])return v;throw new Error("格式異常");})
+        .catch(function(e){errs.push(sources[i][0]+" "+(e&&e.message||e));return trySrc(i+1);});
+    }
+    return trySrc(0);
   }
-  var hotChecking=false;
+  function fetchHot(){return fetchManifest("data/hotupdate.json","hotVersion");}
+  var hotChecking=false,hotLastCheckAt=0;
   function checkHot(manual){
-    if(hotChecking)return; hotChecking=true;
+    if(hotChecking)return;
+    if(!manual&&Date.now()-hotLastCheckAt<300000)return;
+    hotChecking=true;hotLastCheckAt=Date.now();
     if(manual)hotStatusText("檢查熱更新中…");
     fetchHot().then(function(v){showHotBanner(v);})
       .catch(function(e){ if(manual)hotStatusText("檢查熱更新失敗（"+(e&&e.message||e)+"），不影響看盤。"); })
@@ -8539,27 +8552,7 @@ window.__handleBack=function(){
       AndroidBridge.downloadAndInstall(latest.apk_url, latest.sha256||"");
     }else if(st)st.textContent="此環境不支援 App 內安裝，請用手機 App 操作。";
   }
-  function fetchVersion(){
-    var now=Date.now();
-    var timeout=function(p,ms){return Promise.race([p,new Promise(function(_,rej){
-      setTimeout(function(){rej(new Error("逾時"));},ms);})]);};
-    // GitHub API raw bypasses raw.githubusercontent CDN cache (the reason
-    // v7.4 kept saying "已是最新" after v7.5 was published); raw is fallback.
-    var api=(typeof jfetchH==="function")
-      ? timeout(jfetchH("https://api.github.com/repos/Alan-Hub628/muse-kanpandata-data/contents/data/version.json?ref=main&t="+now,
-          "Accept","application/vnd.github.raw+json"),8000)
-      : Promise.reject(new Error("no bridge"));
-    var raw=timeout(fetch("https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/version.json?t="+now+"-"+Math.random(),
-      {cache:"no-store",headers:{"Cache-Control":"no-cache"}}).then(function(r){
-        if(!r.ok)throw new Error("HTTP "+r.status);return r.json();}),8000);
-    return Promise.allSettled([api,raw]).then(function(rs){
-      var vs=rs.filter(function(r){return r.status==="fulfilled"&&r.value&&r.value.versionCode;})
-        .map(function(r){return r.value;});
-      if(!vs.length)throw new Error("版本來源無回應");
-      vs.sort(function(a,b){return (+b.versionCode||0)-(+a.versionCode||0);});
-      return vs[0];
-    });
-  }
+  function fetchVersion(){return fetchManifest("data/version.json","versionCode");}
   function check(manual){
     if(checking)return;
     var now=Date.now();
