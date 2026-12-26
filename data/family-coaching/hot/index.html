@@ -46,7 +46,7 @@ label{font-size:14px;font-weight:700;color:#6B4A2F}
 .alert a{display:inline-block;margin:4px 6px 0 0;padding:8px 12px;background:#C0392B;color:#fff;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px}
 .ok{background:#E8F5F0;border:1px solid #A9D8C9;border-radius:14px;padding:12px;margin:10px 0}
 nav{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #F3E2D0;display:flex;z-index:20;padding-bottom:env(safe-area-inset-bottom)}
-nav button{flex:1;background:none;color:#A08B78;border-radius:0;padding:9px 1px 8px;font-size:11.5px;white-space:nowrap;font-weight:700;min-width:0}
+nav button{flex:1;background:none;color:#A08B78;border-radius:0;padding:9px 0 8px;font-size:11px;white-space:nowrap;font-weight:700;min-width:0}
 nav button .ic{display:block;font-size:20px;line-height:1.2}
 nav button.on{color:#E06F2E}
 .seg{display:flex;background:#FFF1E4;border-radius:12px;padding:3px;margin:8px 0}
@@ -281,21 +281,21 @@ function kbAnswer(text,who){
 /*QA-CORE-END*/
 
 /* ---------- 畫面 ---------- */
-var TABS=[["home","🏠","首頁"],["checkin","💛","打卡"],["ai","💬","AI問答"],["goals","🎯","小目標"],["report","📈","報告"],["mentor","🧑‍🏫","導師"],["more","⚙️","更多"]];
+var TABS=[["home","🏠","首頁"],["checkin","💛","打卡"],["ai","💬","AI問答"],["goals","🎯","小目標"],["report","📈","報告"],["mentor","🧑‍🏫","導師"],["news","📰","新聞"],["more","⚙️","更多"]];
 function render(){
   $("nav").innerHTML=TABS.map(function(t){return '<button class="'+(state.tab===t[0]?"on":"")+'" onclick="go(\''+t[0]+'\')"><span class="ic">'+t[1]+"</span>"+t[2]+"</button>"}).join("");
   var f=fam();
-  if(!f){$("app").innerHTML=(state.tab==="more"?guideCardHtml()+updateCardHtml()+geminiCardHtml():welcomeHtml());return}
+  if(!f){$("app").innerHTML=(state.tab==="more"?guideCardHtml()+updateCardHtml()+geminiCardHtml():state.tab==="news"?newsHtml():welcomeHtml());return}
   var head='<div class="card"><div class="row"><div><b style="font-size:17px">'+esc(f.nickname)+'</b> <span class="mut">'+esc(f.ageBand)+"</span>"
     +(f.demo?' <span class="chip">示範資料</span>':"")+'</div></div>'
     +'<div class="seg">'+[["parent","家長"],["child","孩子"],["mentor","導師"]].map(function(r){return '<button class="'+(state.role===r[0]?"on":"")+'" onclick="setRole(\''+r[0]+'\')">'+r[1]+"</button>"}).join("")+"</div>"
     +(state.families.length>1?'<label>切換家庭</label><select onchange="switchFam(this.value)">'+state.families.map(function(x){return '<option value="'+x.id+'"'+(x.id===f.id?" selected":"")+">"+esc(x.nickname)+(x.demo?"（示範）":"")+"</option>"}).join("")+"</select>":"")
     +"</div>";
-  var body={home:homeHtml,checkin:checkinHtml,ai:aiHtml,goals:goalsHtml,report:reportHtml,mentor:mentorHtml,more:moreHtml}[state.tab](f);
+  var body={home:homeHtml,checkin:checkinHtml,ai:aiHtml,goals:goalsHtml,report:reportHtml,mentor:mentorHtml,news:newsHtml,more:moreHtml}[state.tab](f);
   $("app").innerHTML=head+body;
   window.scrollTo(0,0);
 }
-function go(t){state.tab=t;save();render()}
+function go(t){state.tab=t;save();render();if(t==="news")maybeFetchNews()}
 function goGuide(){state.tab="more";save();render();setTimeout(function(){var el=document.getElementById("guideCard");if(el)el.scrollIntoView({behavior:"smooth",block:"start"})},50)}
 function setRole(r){state.role=r;if(r==="mentor")state.tab="mentor";save();render();toast("已切換為"+{parent:"家長",child:"孩子",mentor:"導師"}[r]+"視角")}
 function switchFam(id){state.activeId=id;save();render()}
@@ -646,6 +646,53 @@ function clearGeminiKey(){
   state.qa.geminiKey="";save();render();toast("已清除金鑰，改用知識庫回答");
 }
 
+
+/* ---------- 新聞（公開 RSS，原生橋接抓取，快取先顯示） ---------- */
+var NEWS_FILTERS=[["all","全部"],["育兒","育兒親子"],["情緒","兒童情緒"],["霸凌","校園霸凌"],["3C","3C沉迷"],["政策","教養政策"]];
+function newsState(){if(!state.news)state.news={at:0,items:[],error:"",filter:"all"};return state.news}
+function maybeFetchNews(){var n=newsState();if(Date.now()-(n.at||0)>1800000)fetchNewsNow(false)}
+function fetchNewsNow(manual){
+  var n=newsState();n.error="";ui.newsLoading=true;
+  if(state.tab==="news")render();
+  if(window.AndroidBridge&&AndroidBridge.fetchNews){AndroidBridge.fetchNews();return}
+  ui.newsLoading=false;n.error="此環境無法抓取新聞（需在 App 內），顯示舊快取。";save();if(state.tab==="news")render();
+}
+window.onNews=function(json){
+  var n=newsState();ui.newsLoading=false;
+  try{
+    var d=JSON.parse(json);
+    if(d.status==="ok"&&d.items&&d.items.length){n.items=d.items;n.at=Date.now();n.error=""}
+    else n.error=d.message||"新聞抓取失敗，顯示舊快取。";
+  }catch(e){n.error="新聞回應格式不正確，顯示舊快取。"}
+  save();if(state.tab==="news")render();
+};
+function newsHtml(){
+  var n=newsState();
+  var items=(n.items||[]).filter(function(x){
+    if(!n.filter||n.filter==="all")return true;
+    var t=(x.title||"")+" "+(x.summary||"")+" "+(x.topic||"");
+    if(n.filter==="育兒")return /育兒|親子|教養|家長|兒童/.test(t);
+    if(n.filter==="情緒")return /情緒|心理|焦慮|憂鬱|壓力/.test(t);
+    if(n.filter==="霸凌")return /霸凌|校園|排擠/.test(t);
+    if(n.filter==="3C")return /3C|手機|平板|沉迷|網路|遊戲/.test(t);
+    if(n.filter==="政策")return /政策|補助|托育|教育|教育部|衛福部/.test(t);
+    return true;
+  });
+  var h='<div class="card"><h2>📰 最新育兒新聞</h2>'
+    +'<p class="mut">收集育兒、親子、兒童情緒、校園霸凌、3C 沉迷、教養政策等最新報導。來源：Google 新聞 RSS（公開來源），點標題開原文。</p>'
+    +'<div>'+NEWS_FILTERS.map(function(x){return '<span class="chip'+((n.filter||"all")===x[0]?" on":"")+'" onclick="state.news.filter=\''+x[0]+'\';save();render()">'+x[1]+'</span>'}).join("")+'</div>'
+    +'<div class="row" style="margin-top:8px"><button class="ghost small" onclick="fetchNewsNow(true)">'+(ui.newsLoading?"抓取中…":"重新整理")+'</button>'
+    +'<span class="mut">'+(n.at?("上次更新："+new Date(n.at).toLocaleString("zh-TW",{hour12:false})):"尚未抓取")+'</span></div>'
+    +(n.error?'<div class="alert" style="margin-top:10px">'+esc(n.error)+'</div>':"")
+    +'</div>';
+  if(!items.length)return h+'<div class="card"><p class="mut">'+(ui.newsLoading?"正在抓取最新報導…":"目前沒有符合的報導，按「重新整理」再試。")+'</p></div>';
+  return h+items.map(function(x){
+    return '<div class="card"><a href="'+esc(x.link)+'" style="color:#8A4B1F;text-decoration:none"><b style="font-size:16px">'+esc(x.title)+'</b></a>'
+      +(x.summary?'<p style="margin:6px 0">'+esc(x.summary)+'</p>':"")
+      +'<div class="mut">'+esc(x.source||"未知來源")+(x.date?("｜"+esc(x.date)):"")+(x.topic?("｜"+esc(x.topic)):"")+'</div></div>';
+  }).join("");
+}
+
 function guideCardHtml(){
   var items=[
   ["💛 情緒打卡：為什麼每天要打卡？",
@@ -660,6 +707,8 @@ function guideCardHtml(){
    "<p><b>為什麼：</b>AI 負責日常破冰與紀錄，真正的理解與調整靠真人導師定期陪伴。</p><ul><li><b>怎麼用：</b>家長在「導師」頁看導師與會談排程；切換成導師視角可看多家庭總覽、警示與會談前摘要，方便導師快速掌握狀況。</li></ul>"],
   ["🆘 安全與危機求助",
    "<p><b>為什麼：</b>出現自傷、家暴、霸凌等危機訊號時，安全永遠第一，不能等下次會談。</p><ul><li><b>怎麼用：</b>打卡時勾選危機訊號、或在 AI 問答提到相關字詞，App 會優先顯示求助專線：安心 1925、生命線 1995、張老師 1980、保護專線 113、緊急 110，點號碼即可撥打。</li></ul>"],
+  ["📰 新聞：最新育兒報導",
+   "<p><b>為什麼：</b>教養政策、校園事件與兒童議題變化很快，家長先掌握最新報導，比較知道要留意什麼。</p><ul><li><b>怎麼用：</b>點下方「新聞」看最新育兒相關報導，可用上方標籤篩選主題，點標題開原文。來源與時間都標在每則下方。</li><li><b>提醒：</b>新聞來自公開 RSS，僅供參考；涉及孩子狀況時，請以導師與專業人員意見為準。</li></ul>"],
   ["🔄 版本更新",
    "<p><b>為什麼：</b>新功能與修正會持續推出，自動檢查就不用自己找安裝檔。</p><ul><li><b>怎麼用：</b>在「更多」開啟自動檢查。介面小改版走熱更新免安裝（按「套用熱更新」即可）；原生功能改版才需要冷更新安裝 APK。下載都會驗證，失敗自動回滾，資料保留。</li></ul>"],
   ["🔒 資料保存、匯出與刪除",
