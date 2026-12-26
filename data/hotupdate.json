@@ -1,10 +1,10 @@
 {
- "hotVersion": 2,
+ "hotVersion": 3,
  "minApkVersionCode": 93,
  "jsUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/hot/index.html",
  "cdnUrl": "https://cdn.jsdelivr.net/gh/Alan-Hub628/muse-kanpandata-data@main/data/hot/index.html",
- "sha256": "36938069fa48070a76fa6f99ab3abb9d130f34aa85c7a0e25486735db52258d9",
- "size": 535492,
- "changelog": "盤中報價加速：優先1.8秒、個股期貨輪轉14秒、主表股票7秒、國際4秒、匯率8秒、美股輪轉、日股30秒、報價速度診斷",
- "publishedAt": "2026-12-26T17:32:10+08:00"
+ "sha256": "00a86143736fb3e87fffc4de73bbd865a30baf72960b7f2b796a3fe2d384850d",
+ "size": 534268,
+ "changelog": "刪除股期頁篩選按鈕，主表顯示全部，搜尋排序保留",
+ "publishedAt": "2026-12-26T17:37:06+08:00"
 }

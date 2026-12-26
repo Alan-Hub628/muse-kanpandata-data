@@ -764,7 +764,7 @@ header{z-index:30}
 <div class="setstatus" id="finnhub-status" role="status">Finnhub金鑰狀態載入中…</div></div></section>
 <section class="setsec"><h2>雲端K線加速</h2><div class="setcard"><h3>CDN＋自選預抓</h3><p>歷史日K優先走 jsDelivr CDN，CDN 失敗或資料明顯過舊時自動退回 GitHub raw；舊資料不會覆蓋本機較新K線。啟動／回前景閒置時，背景預抓自選股、置頂股期標的與常用指數（加權／櫃買／電子／金融／BTC／國際主要）的雲端K線存本機，點詳情先秒顯示、再背景補最新。預抓並行上限 2 檔、同一檔 6 小時內不重抓（雲端有更新才補），失敗靜默退避，不影響即時報價。</p><div class="setrow"><label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="prefetch-kline" checked> 預抓自選K線</label><button type="button" data-noswipe class="setbtn alt" id="prefetch-now">立即預抓</button></div><div class="setstatus" id="prefetch-status" role="status">預抓狀態載入中…</div></div></section>
 <section class="setsec"><h2>快取備份</h2><div class="setcard"><h3>匯出／匯入備份檔</h3><p>匯出包含自選股與分組排序、警示、功能列順序、字體大小、大戶門檻、自動更新開關與其他本機快取／設定。<b>不含富果／Finnhub 金鑰，也不含任何 token／密碼</b>（匯出前自動過濾）。匯出會開啟系統存檔選單，請選 <b>Google Drive</b> 存到你自己的雲端（也可存手機下載資料夾）；不需在 App 內登入帳號。還原時按「匯入還原」，從 Drive／檔案選備份檔即可。</p><div class="setrow"><button type="button" data-noswipe class="setbtn" id="backup-export" onclick="window.__backupUI&&__backupUI.exportBackup()">匯出備份檔（存我的雲端）</button><button type="button" data-noswipe class="setbtn alt" id="backup-import" onclick="window.__backupUI&&__backupUI.importBackup()">匯入還原</button><input type="file" id="backup-file" accept=".json,application/json" style="display:none"></div><div class="setstatus" id="backup-status" role="status">尚未匯出。匯入還原不會覆蓋手機現有金鑰。</div></div></section>
-<section class="setsec"><h2>關於</h2><div class="setmsg">Muse看盤 v8.22（versionCode 93）。v8.22：新增 JS 熱更新（介面層雲端更新、SHA-256 驗證、紅條提示、看門狗自動回滾、設定頁可手動回滾內建版），小改動免裝 APK。v8.21：籌碼選股大戶推估門檻放寬，近三日推估合計偏買／偏賣且至少兩日同向即列出，嚴格三日同向標「連三」、放寬觸發標「三日合計偏買／偏賣」，每列顯示三日推估、合計與同向天數；仍為日K量價CLV推估、非真實分點。v8.20：各功能欄內的子功能欄固定置頂（國際／資訊／選股子分頁、股期搜尋篩選排序、自選排序與分組篩選、大盤類股分頁、籌碼買賣篩選、個股詳情分頁、國際詳情區間列），捲動內容時緊貼頂部功能列下方不捲走。v8.19：功能列「盤勢」改名「選股」，選股頁加子功能欄（技術選股／籌碼選股）；技術選股為原觸發清單與評分，籌碼選股新增外資投信連三同買／同賣（T86／櫃買真實盤後）與大戶連三買／賣（日K量價推估明標，非分點真實資料）；功能列七分頁換適合圖示（大盤走勢、股期K棒、選股靶心、自選星號、資訊報紙、國際地球、設定齒輪）。v8.18：功能列新增「資訊」，晨報與盤後併入資訊頁子功能欄（晨報／盤後），功能列改七分頁；語音切子頁不中斷。v8.17：功能列匯率併入國際，國際頁加子功能欄（主要指數／匯率／美股／日股）；美股 Finnhub 自填金鑰即時、無金鑰 Yahoo 延遲約15分，日股 Naver 延遲約15分（非即時）／Yahoo 備援，皆可搜尋新增自選。v8.16：所有日線圖（個股、台股指數、國際／匯率／BTC）支援雙指捏合縮放、單指拖曳平移、雙擊還原，主圖／成交量／KD 三段同步；縮放最少約20根、最多完整歷史。各分頁上方的系統訊息、資料時間、API 與版本更新都集中在本頁。更新採自動下載＋SHA-256 驗證＋直接開啟系統安裝；Android 系統安裝確認無法由 App 略過。本 App 為資訊整理，非投資建議。</div></section>
+<section class="setsec"><h2>關於</h2><div class="setmsg">Muse看盤 v8.22（versionCode 93）熱更新 v3。熱 v3：刪除股期頁篩選按鈕（全部／外資買賣超／投信買賣超／雙榜／三大同買／大戶訊號／基差異常），主表顯示全部、搜尋排序保留，列內期現價差異常標色保留。v8.22：新增 JS 熱更新（介面層雲端更新、SHA-256 驗證、紅條提示、看門狗自動回滾、設定頁可手動回滾內建版），小改動免裝 APK。v8.21：籌碼選股大戶推估門檻放寬，近三日推估合計偏買／偏賣且至少兩日同向即列出，嚴格三日同向標「連三」、放寬觸發標「三日合計偏買／偏賣」，每列顯示三日推估、合計與同向天數；仍為日K量價CLV推估、非真實分點。v8.20：各功能欄內的子功能欄固定置頂（國際／資訊／選股子分頁、股期搜尋篩選排序、自選排序與分組篩選、大盤類股分頁、籌碼買賣篩選、個股詳情分頁、國際詳情區間列），捲動內容時緊貼頂部功能列下方不捲走。v8.19：功能列「盤勢」改名「選股」，選股頁加子功能欄（技術選股／籌碼選股）；技術選股為原觸發清單與評分，籌碼選股新增外資投信連三同買／同賣（T86／櫃買真實盤後）與大戶連三買／賣（日K量價推估明標，非分點真實資料）；功能列七分頁換適合圖示（大盤走勢、股期K棒、選股靶心、自選星號、資訊報紙、國際地球、設定齒輪）。v8.18：功能列新增「資訊」，晨報與盤後併入資訊頁子功能欄（晨報／盤後），功能列改七分頁；語音切子頁不中斷。v8.17：功能列匯率併入國際，國際頁加子功能欄（主要指數／匯率／美股／日股）；美股 Finnhub 自填金鑰即時、無金鑰 Yahoo 延遲約15分，日股 Naver 延遲約15分（非即時）／Yahoo 備援，皆可搜尋新增自選。v8.16：所有日線圖（個股、台股指數、國際／匯率／BTC）支援雙指捏合縮放、單指拖曳平移、雙擊還原，主圖／成交量／KD 三段同步；縮放最少約20根、最多完整歷史。各分頁上方的系統訊息、資料時間、API 與版本更新都集中在本頁。更新採自動下載＋SHA-256 驗證＋直接開啟系統安裝；Android 系統安裝確認無法由 App 略過。本 App 為資訊整理，非投資建議。</div></section>
 </div>
 
 <script>
@@ -1051,17 +1051,6 @@ header{z-index:30}
 
 <div class="controls">
   <input id="search" type="search" placeholder="搜尋代號或名稱（例：2313、華通）">
-  <div class="chips" id="filters">
-    <button class="chip on" data-f="all">全部</button>
-    <button class="chip" data-f="foreign">外資買超</button>
-    <button class="chip" data-f="foreignSell">外資賣超</button>
-    <button class="chip" data-f="trust">投信買超</button>
-    <button class="chip" data-f="trustSell">投信賣超</button>
-    <button class="chip" data-f="both">雙榜</button>
-    <button class="chip" data-f="allbuy">三大同買</button>
-    <button class="chip" data-f="whale">大戶訊號</button>
-    <button class="chip" data-f="basis">基差異常</button>
-  </div>
   <div class="chips" id="sorts">
     <button class="chip on" data-s="total">依法人合計</button>
     <button class="chip" data-s="foreign">依外資</button>
@@ -1390,7 +1379,7 @@ window.addEventListener("unhandledrejection",e=>{try{
   window.__lastGlobalErr=String(e&&e.reason&&e.reason.message||e&&e.reason||e);
   if(typeof srcDiag==="function")srcDiag("全域錯誤",false,window.__lastGlobalErr);}catch(_){}});
 const $=s=>document.querySelector(s);
-let rows=[], txDay=null, txNight=null, nightRows=[], instDate="", futDate="", filter="all", sortKey="total", expanded=false, query="";
+let rows=[], txDay=null, txNight=null, nightRows=[], instDate="", futDate="", sortKey="total", expanded=false, query="";
 let instCache=null, marketMap={}, stockQuotes={}, nameMap={"2330":"台積電","2313":"華通","2303":"聯電","5347":"世界","3481":"群創","2454":"聯發科","3443":"創意","3661":"世芯-KY","3034":"聯詠","3008":"大立光","0050":"元大台灣50","00981A":"主動統一台股增長","00991A":"主動復華未來50"}; try{Object.assign(nameMap,JSON.parse(localStorage.getItem("nameMap")||"{}"))}catch(e){} let lastOkTs=0, backoffMs=0, quoteCycle=0, kindRotate=0, stockCycle=0, stockBackoffUntil=0, stockBackoffMs=0, refreshing=false, stockRefreshing=false, restRefreshing=false, restCursor=0, cacheSaveTs=0, futOkTs=0, stockOkTs=0, futErr="", stockErr="", futNote="", taifexCooldownUntil=0, taifex429Streak=0, cnyesFutAt=0, cnyesFutCache=null, cnyesFutFetching=false;
 let prevFvol={}, prevSvol={}, prevVolTs=0;
 const INDUSTRY={"01":"水泥工業","02":"食品工業","03":"塑膠工業","04":"紡織纖維","05":"電機機械","06":"電器電纜","08":"玻璃陶瓷","09":"造紙工業","10":"鋼鐵工業","11":"橡膠工業","12":"汽車工業","14":"建材營造業","15":"航運業","16":"觀光餐旅","17":"金融保險業","18":"貿易百貨業","20":"其他業","21":"化學工業","22":"生技醫療業","23":"油電燃氣業","24":"半導體業","25":"電腦及週邊設備業","26":"光電業","27":"通信網路業","28":"電子零組件業","29":"電子通路業","30":"資訊服務業","31":"其他電子業","32":"文化創意業","33":"農業科技業","34":"電子商務","35":"綠能環保","36":"數位雲端","37":"運動休閒","38":"居家生活"};
@@ -2927,28 +2916,15 @@ function render(forceFull){
   if(forceFull||typeof curTab==="undefined"||curTab==="market")maybeRenderMarket();
   if(!forceFull&&typeof curTab!=="undefined"&&curTab!=="futures")return;
   const tw=document.querySelector('.tablewrap');const sl=tw?tw.scrollLeft:0;
-  let list=rows.filter(r=>{
-    if(query&&!(r.spot.includes(query)||r.name.includes(query)))return false;
-    if(filter==="foreign")return r.foreign>0;
-    if(filter==="foreignSell")return r.foreign<0;
-    if(filter==="trust")return r.trust>0;
-    if(filter==="trustSell")return r.trust<0;
-    if(filter==="both")return r.foreign>0&&r.trust>0;
-    if(filter==="allbuy")return r.foreign>0&&r.trust>0&&r.dealer>0;
-    if(filter==="whale")return (r.strength!=null&&(r.strength>=0.65||r.strength<=0.35))||(r.sdelta||0)>=300||(r.fdelta||0)>=50;
-    if(filter==="basis"){const b=rowBasis(r);return b&&b.level>=1;}
-    return true;
-  });
+  let list=rows.filter(r=>!query||r.spot.includes(query)||r.name.includes(query));
   const key={total:"total",foreign:"foreign",trust:"trust",fvol:"fvol",chg:"rate"}[sortKey];
   const basisAbs=r=>{const b=rowBasis(r);return b?Math.abs(b.pct):null;};
-  const sellKey=filter==="foreignSell"?"foreign":filter==="trustSell"?"trust":null;
   list.sort((a,b)=>{
     const pa=pinIndex(a),pb=pinIndex(b);
-    if(!query&&filter==="all"){
+    if(!query){
       if(pa>=0&&pb>=0)return pa-pb;
       if(pa>=0)return -1; if(pb>=0)return 1;
     }
-    if(sellKey)return (a[sellKey]==null?1e18:a[sellKey])-(b[sellKey]==null?1e18:b[sellKey]);
     if(sortKey==="basis")return (basisAbs(b)==null?-1e18:basisAbs(b))-(basisAbs(a)==null?-1e18:basisAbs(a));
     return (b[key]==null?-1e18:b[key])-(a[key]==null?-1e18:a[key]);
   });
@@ -2977,8 +2953,7 @@ function render(forceFull){
 $("#refresh").onclick=loadAll;
 $("#more").onclick=()=>{expanded=!expanded;render();};
 $("#search").oninput=e=>{query=e.target.value.trim();render();};
-$("#filters").onclick=e=>{if(!e.target.dataset.f)return;filter=e.target.dataset.f;
-  document.querySelectorAll("#filters .chip").forEach(c=>c.classList.toggle("on",c===e.target));render();};
+try{localStorage.removeItem("filter");localStorage.removeItem("futuresFilter");}catch(e){}
 $("#sorts").onclick=e=>{if(!e.target.dataset.s)return;sortKey=e.target.dataset.s;
   document.querySelectorAll("#sorts .chip").forEach(c=>c.classList.toggle("on",c===e.target));render();};
 let toastTimer=null;
