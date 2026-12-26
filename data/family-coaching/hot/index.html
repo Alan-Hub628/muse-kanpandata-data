@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>家庭育兒輔導 優化版</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,"Noto Sans TC","PingFang TC",sans-serif;background:#FFF7EE;color:#3D2C22;font-size:16px;line-height:1.55}
+.wrap{max-width:540px;margin:0 auto;padding:14px 14px 96px}
+header{padding:10px 2px 4px}
+h1{font-size:23px;margin:0;color:#8A4B1F}
+.sub{color:#8A7563;font-size:13.5px;margin-top:2px}
+.card{background:#fff;border:1px solid #F3E2D0;border-radius:18px;padding:16px;margin:12px 0;box-shadow:0 2px 10px rgba(160,100,50,.07)}
+.card h2{font-size:17px;margin:0 0 8px;color:#8A4B1F}
+.card h3{font-size:15px;margin:12px 0 6px}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:11px 16px;background:#F28C52;color:#fff;font-weight:700}
+button:active{opacity:.85}
+button.ghost{background:#FFF1E4;color:#B45E24;border:1px solid #F5C9A5}
+button.teal{background:#2E8B7A}
+button.danger{background:#C0392B}
+button.small{padding:7px 12px;font-size:14px;border-radius:10px}
+button:disabled{opacity:.45}
+input,select,textarea{font:inherit;width:100%;padding:11px 12px;border:1.5px solid #EBD5BE;border-radius:12px;background:#FFFCF8;color:#3D2C22;margin:5px 0 10px}
+label{font-size:14px;font-weight:700;color:#6B4A2F}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row>*{flex:1;min-width:0}
+.chip{display:inline-block;padding:6px 12px;border-radius:999px;background:#FFF1E4;color:#B45E24;font-size:13px;font-weight:700;margin:2px 4px 2px 0}
+.chip.on{background:#F28C52;color:#fff}
+.chip.teal{background:#E2F2EE;color:#1F6B5C}.chip.teal.on{background:#2E8B7A;color:#fff}
+.faces{display:flex;gap:6px;justify-content:space-between;margin:8px 0}
+.face{flex:1;text-align:center;padding:10px 2px;border-radius:14px;border:2px solid #F3E2D0;background:#FFFCF8;cursor:pointer}
+.face .e{font-size:30px;display:block}
+.face .t{font-size:12.5px;color:#8A7563}
+.face.on{border-color:#F28C52;background:#FFF1E4}
+.bar{height:12px;background:#F6E7D7;border-radius:999px;overflow:hidden;margin:4px 0 10px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#F2A65A,#2E8B7A);border-radius:999px}
+.kpis{display:flex;gap:8px}.kpi{flex:1;background:#FFF7EE;border-radius:14px;padding:10px;text-align:center;min-width:0}
+.kpi b{font-size:21px;color:#B45E24;display:block}.kpi span{font-size:12.5px;color:#8A7563}
+.item{border-top:1px solid #F6E7D7;padding:10px 0;display:flex;gap:10px;align-items:flex-start}
+.item:first-of-type{border-top:0}
+.item .grow{flex:1;min-width:0;word-break:break-word}
+.done{text-decoration:line-through;color:#A08B78}
+.mut{color:#8A7563;font-size:13.5px}
+.alert{background:#FDECEA;border:1.5px solid #E8A49D;border-radius:16px;padding:14px;margin:12px 0}
+.alert h2{color:#A93226;margin:0 0 6px;font-size:16px}
+.alert a{display:inline-block;margin:4px 6px 0 0;padding:8px 12px;background:#C0392B;color:#fff;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px}
+.ok{background:#E8F5F0;border:1px solid #A9D8C9;border-radius:14px;padding:12px;margin:10px 0}
+nav{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #F3E2D0;display:flex;z-index:20;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;background:none;color:#A08B78;border-radius:0;padding:9px 1px 8px;font-size:11.5px;white-space:nowrap;font-weight:700;min-width:0}
+nav button .ic{display:block;font-size:20px;line-height:1.2}
+nav button.on{color:#E06F2E}
+.seg{display:flex;background:#FFF1E4;border-radius:12px;padding:3px;margin:8px 0}
+.seg button{flex:1;background:none;color:#B45E24;padding:8px 2px;font-size:14px;min-width:0}
+.seg button.on{background:#fff;box-shadow:0 1px 5px rgba(160,100,50,.18)}
+.price{font-size:26px;font-weight:800;color:#B45E24}
+ul{margin:6px 0;padding-left:20px}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:86px;background:#3D2C22;color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;display:none;z-index:50;max-width:92vw;text-align:center}
+.modal{position:fixed;inset:0;background:rgba(61,44,34,.5);z-index:40;display:flex;align-items:flex-end}
+.modal .sheet{background:#FFF9F2;width:100%;max-width:540px;margin:0 auto;border-radius:22px 22px 0 0;padding:20px 18px 28px;max-height:92vh;overflow:auto}
+.stepdot{text-align:center;color:#E06F2E;font-weight:800;letter-spacing:4px}
+input[type=range]{padding:0;accent-color:#F28C52}
+.check{display:flex;gap:9px;align-items:flex-start;font-weight:400;margin:8px 0}
+.check input{width:auto;margin:4px 0 0;transform:scale(1.25)}
+.hide{display:none!important}
+details{border-top:1px solid #F6E7D7;padding:10px 0}
+details:first-of-type{border-top:0}
+summary{font-weight:800;color:#8A4B1F;cursor:pointer;font-size:15.5px}
+details p,details li{font-size:14.5px}
+details ul{margin:4px 0}
+</style></head><body>
+<div class="wrap">
+<header>
+<h1>家庭育兒輔導 <span class="chip" id="verChip">優化版</span></h1>
+<div class="sub">AI 破冰打卡 → 本週小目標 → 真人導師 → 定期報告</div>
+<div id="saveStatus" class="mut" style="margin-top:4px"></div>
+</header>
+<div id="app"></div>
+</div>
+<nav id="nav"></nav>
+<div id="toast"></div>
+<div id="modal"></div>
+<script>
+"use strict";
+var KEY="familyCoachingOpt.v1";
+var FACES=[["😢","低落",1],["😐","平平",2],["🙂","不錯",3],["😊","開心",4],["🤩","超棒",5]];
+var AGES=["3–5 歲幼兒","6–8 歲國小低年級","9–12 歲國小中高年級","13–15 歲國中","16 歲以上"];
+var state=load()||{families:[],activeId:null,role:"parent",tab:"home",reminder:{on:true,time:"20:00"},update:{auto:true,lastCheck:"",lastResult:"尚未檢查"}};
+if(!state.update)state.update={auto:true,lastCheck:"",lastResult:"尚未檢查"};
+if(!state.reminder)state.reminder={on:true,time:"20:00"};
+if(!state.qa)state.qa={who:"parent",history:[],geminiKey:""};
+if(!state.qa.history)state.qa.history=[];
+var ui={mood:3,intensity:3,pressure:false,conflict:false,crisis:false,period:"week",onboardStep:1,draft:{},voiceTarget:"note",qaBusy:false,qaLast:null};
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function uid(){return "f"+Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
+function today(){var d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function daysAgo(n){var d=new Date();d.setDate(d.getDate()-n);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function load(){try{var s=localStorage.getItem(KEY);return s?JSON.parse(s):null}catch(e){return null}}
+function save(){
+  try{
+    var txt=JSON.stringify(state);
+    localStorage.setItem(KEY,txt);
+    var back=localStorage.getItem(KEY);
+    var ok=(back===txt)&&JSON.parse(back).families.length===state.families.length;
+    $("saveStatus").textContent=ok?"✓ 資料已保存於本機並讀回驗證（"+new Date().toLocaleTimeString("zh-TW",{hour12:false})+"）":"⚠ 保存驗證失敗，請勿清除 App 資料";
+    return ok;
+  }catch(e){$("saveStatus").textContent="⚠ 保存失敗："+e.message;return false}
+}
+function fam(){return state.families.find(function(f){return f.id===state.activeId})||state.families[0]||null}
+function toast(m){var t=$("toast");t.textContent=m;t.style.display="block";setTimeout(function(){t.style.display="none"},2600)}
+/* ---------- 示範資料（明標示範） ---------- */
+function demoFamily(){
+  var moods=[3,2,3,4,3,2,3,4,4,3,4,5,4,4],cks=[];
+  for(var i=13;i>=0;i--){var m=moods[13-i];cks.push({date:daysAgo(i),mood:m,intensity:m<=2?4:2,pressure:i%5===0,conflict:i===9,crisis:false,note:i===0?"（示範）今天一起拼了拼圖":""})}
+  return {id:uid(),nickname:"小星（示範）",ageBand:AGES[2],parentName:"星媽（示範）",mentor:"王導師（示範）",freq:"每週線上 1 次",focus:"情緒表達與親子衝突",demo:true,
+    checkins:cks,
+    goals:[{id:uid(),text:"睡前聊 5 分鐘今天最開心的事",done:true},{id:uid(),text:"生氣時先深呼吸三次再說話",done:false},{id:uid(),text:"週末一起運動 30 分鐘",done:false}],
+    sessions:[{id:uid(),when:daysAgo(-3)+" 19:30",type:"線上會談（示範）"}],
+    notes:[{id:uid(),date:daysAgo(4),text:"（示範）衝突頻率下降，睡前聊天執行穩定。"}],
+    scales:{start:{calm:2,conflict:4,goal:2},end:{calm:4,conflict:2,goal:4}}};
+}
+function newFamily(d){
+  return {id:uid(),nickname:d.nickname,ageBand:d.ageBand,parentName:d.parentName||"",mentor:d.mentor||"尚未指定",freq:d.freq||"尚未設定",focus:d.focus||"",demo:false,
+    checkins:[],goals:[],sessions:[],notes:[],scales:{start:{calm:3,conflict:3,goal:3},end:null}};
+}
+/* ---------- 內建規則回應（離線版，非即時 AI） ---------- */
+function ruleReply(c,nick){
+  if(c.crisis)return "我聽見了，這很重要。請先確保孩子與家人安全，立刻聯絡下方求助專線或導師；若有立即危險請撥 110。您不是一個人面對。";
+  if(c.mood<=2&&c.intensity>=4)return "今天對"+nick+"來說好像特別不容易。先不用急著講道理，陪他坐一會兒、喝口水，等情緒降下來再聊發生了什麼。已把今天標記給導師留意。";
+  if(c.mood<=2)return "謝謝您記錄下來。低落的日子也是成長的一部分，今晚試著用一句「我注意到你今天比較安靜」開啟對話就好。";
+  if(c.conflict)return "有衝突但願意記錄，已經是很好的開始。修復比完美更重要：找個平靜時刻，簡單說聲「剛才我太急了」就能重新連結。";
+  if(c.mood>=4)return "太好了！把今天開心的時刻記下來，睡前和"+nick+"一起回味一次，快樂會被放大，親子連結也會更穩。";
+  return "平穩的一天也值得肯定。維持小目標的節奏，今晚聊聊今天一件小小的好事吧。";
+}
+function streak(f){
+  var set={};f.checkins.forEach(function(c){set[c.date]=1});
+  var n=0;for(var i=0;;i++){if(set[daysAgo(i)])n++;else if(i===0)continue;else break}
+  return n;
+}
+function stats(f,days){
+  var from=daysAgo(days-1),cs=f.checkins.filter(function(c){return c.date>=from});
+  var avg=cs.length?cs.reduce(function(a,c){return a+c.mood},0)/cs.length:0;
+  return {n:cs.length,avg:avg,conf:cs.filter(function(c){return c.conflict}).length,pres:cs.filter(function(c){return c.pressure}).length,
+    goalRate:f.goals.length?Math.round(100*f.goals.filter(function(g){return g.done}).length/f.goals.length):0};
+}
+function crisisCard(){
+  return '<div class="alert"><h2>🆘 需要立即協助？</h2><div>若有自傷、家暴、霸凌等危機訊號，請先確保安全並聯絡：</div>'
+  +'<a href="tel:1925">安心專線 1925</a><a href="tel:1995">生命線 1995</a><a href="tel:1980">張老師 1980</a><a href="tel:113">保護專線 113</a><a href="tel:110">緊急 110</a>'
+  +'<div class="mut" style="margin-top:8px">本 App 為教養陪伴工具，非醫療診斷或心理治療；危機時請以專線與專業人員協助為優先。</div></div>';
+}
+
+/*QA-CORE-START*/
+/* ---------- AI 問答知識庫（離線可用） ---------- */
+var KB=[
+{id:"defy",qp:"孩子不聽話、常頂嘴，怎麼辦？",qc:"我不想聽大人的話，又怕被罵",
+ kw:["不聽話","頂嘴","唱反調","不理我","叫不動","叛逆","回嘴","不配合"],
+ empathy:"每天喊到喉嚨痛、孩子還頂回來，真的很挫折，也容易懷疑自己是不是教不好。先說一句：頂嘴常常是孩子在練習表達意見，不等於故意跟您作對。",
+ cause:"可能原因：指令太多太急、孩子覺得沒被聽見、想爭取自主權，或當下情緒還沒降下來，聽不進道理。",
+ steps:["先降溫再溝通：情緒高漲時只說一句「我等你冷靜，我們再談」，不追著講道理。","指令一次一個、具體可做：把「快去收拾」換成「先把積木放回箱子」。","給有限選擇：例如「先寫國語還是數學？」讓孩子有掌控感。","孩子好好說話時立刻肯定：「你剛才用講的，我有聽到。」"],
+ dont:["不要在氣頭上加碼處罰或翻舊帳。","不要貼標籤說「你就是不聽話」。","不要用大吼壓過頂嘴，孩子只會學到音量決勝負。"],
+ seek:"若衝突幾乎天天發生、伴隨摔東西或攻擊行為，或親子關係明顯疏離，建議找真人導師一起看互動模式。",
+ cEmpathy:"不想被大人管、又怕被罵，心裡一定很矛盾。你不是壞孩子，你只是想自己做決定，這很正常。",
+ cSteps:["先深呼吸三次，讓身體慢下來。","用「我覺得…我希望…」說出想法，例如「我覺得太急了，我希望先休息五分鐘」。","如果大人聲音很大，可以先說「我想冷靜一下，等一下再談」。"]},
+{id:"homework",qp:"孩子功課拖拖拉拉，寫到很晚怎麼辦？",qc:"我不想寫功課，一直拖到很晚",
+ kw:["功課","作業","拖延","拖拖拉拉","寫不完","不想寫","專心","分心"],
+ empathy:"看著孩子發呆摸東摸西、時間一分一秒過去，家長的焦慮很容易爆發。這不是您不夠努力，多半是孩子還沒建立啟動的方法。",
+ cause:"可能原因：功課太難或太多不知從哪開始、放學太累需要先放電、專注力還在發展，或寫功課的經驗總是伴隨責備。",
+ steps:["先休息再開始：放學先吃點心、活動 20–30 分鐘，約定好開始時間。","拆小段：用計時器 15 分鐘專心、休息 5 分鐘，完成一段就打勾。","先做最簡單的一科建立成就感，再處理難的。","陪伴但不代寫：坐在附近做自己的事，需要時再協助拆題。"],
+ dont:["不要全程盯著逐題糾正，壓力越大越拖。","不要用「你看人家都寫完了」比較。","不要把功課拖到睡前才處理，作息會一起亂。"],
+ seek:"若長期寫不完、明顯逃避上學，或懷疑注意力／學習困難，建議與老師討論並尋求導師或專業評估。",
+ cEmpathy:"功課看起來好多、好難，真的會不想開始。你不是懶，可能是不知道從哪裡下手。",
+ cSteps:["先挑最簡單的一題開始，寫完就打一個勾。","用計時器寫 15 分鐘，休息 5 分鐘喝水走動。","卡住超過 3 分鐘，先跳下一題，最後再回來問大人。"]},
+{id:"screen",qp:"孩子沉迷手機／平板，收走就大鬧怎麼辦？",qc:"我一直想玩手機平板，停不下來",
+ kw:["手機","平板","沉迷","遊戲","3c","螢幕","收走","看影片","youtube","電玩"],
+ empathy:"螢幕的吸引力是設計出來的，連大人都難自制，孩子停不下來不代表您管教失敗。重點是建立全家都遵守的規則，而不是每天拔河。",
+ cause:"可能原因：遊戲／影片即時回饋太強、現實生活缺少成就感或陪伴、規則不一致（有時可玩很久、有時突然沒收）。",
+ steps:["一起訂規則：每天時段與長度寫下來貼牆上，大人也示範放下手機。","結束前預告：剩 10 分鐘、5 分鐘各提醒一次，時間到由孩子自己關。","提供替代活動：運動、桌遊、一起做點心，讓離線時間也有趣。","睡前 1 小時全家螢幕休息，手機放客廳充電。"],
+ dont:["不要突然沒收又心軟還回去，規則會失效。","不要把螢幕當唯一獎懲籌碼。","不要在孩子情緒爆發時硬搶，先等冷靜再執行約定。"],
+ seek:"若使用時間失控影響睡眠、課業與人際，或戒斷反應強烈，建議找導師討論，必要時尋求專業協助。",
+ cEmpathy:"手機遊戲真的很好玩，停下來很難，這不是你的錯。我們一起想辦法讓你玩得開心、也不被它綁住。",
+ cSteps:["玩之前先跟大人約好玩多久，設好計時器。","計時器響了，先存檔再關，告訴自己「明天還可以玩」。","關掉後去做一件身體的事：喝水、伸懶腰、到陽台看一看。"]},
+{id:"tantrum",qp:"孩子情緒爆發、哭鬧尖叫時該怎麼處理？",qc:"我生氣難過的時候會大哭大叫，停不下來",
+ kw:["哭鬧","尖叫","情緒爆發","大哭","生氣","發脾氣","崩潰","鬧脾氣","摔東西"],
+ empathy:"孩子在公共場合崩潰大哭，家長又心疼又尷尬。先記得：情緒爆發是大腦還沒發展成熟的求救訊號，不是故意丟您的臉。",
+ cause:"可能原因：太累太餓、需求沒被理解、轉換活動太突然，或還不會用語言表達強烈感受。",
+ steps:["先確保安全，蹲下來與孩子同高，聲音放輕放慢。","幫他說出感受：「你很生氣，因為玩具被拿走了。」被理解後情緒會下降。","陪著等情緒過峰，不急著講道理或要求道歉。","冷靜後再一起回顧：下次生氣可以怎麼做（深呼吸、抱枕頭、找大人）。"],
+ dont:["不要用更大的聲音壓制或威脅「再哭就不要你了」。","不要在爆發當下塞糖果談條件，孩子會學到哭鬧有效。","不要事後嘲笑或翻舊帳。"],
+ seek:"若爆發頻率與強度持續增加、出現自傷或傷人，或影響上學，建議找導師或兒童專業人員評估。",
+ cEmpathy:"生氣難過到大哭大叫，身體好像停不下來，那種感覺很不舒服。你沒有做錯事，你只是需要幫忙讓情緒慢下來。",
+ cSteps:["找一個安全的地方坐下，抱著枕頭或玩偶。","慢慢吸氣數到 4，再慢慢吐氣數到 4，做三次。","好一點以後，告訴大人「我剛才很生氣，因為…」。"]},
+{id:"anxiety",qp:"孩子怕黑、黏人、分離焦慮怎麼辦？",qc:"我怕黑，也怕跟爸爸媽媽分開",
+ kw:["怕黑","分離焦慮","黏人","不敢一個人","害怕","做惡夢","不想上學","焦慮","膽小"],
+ empathy:"孩子半夜跑來擠床、上學哭著不放手，家長心疼又疲憊。害怕是發展中常見的階段，陪伴與規律能幫他慢慢長出安全感。",
+ cause:"可能原因：想像力發展、生活變動（搬家、換老師、手足出生）、白天壓力累積，或曾有受驚經驗。",
+ steps:["建立固定睡前儀式：洗澡、故事、道晚安，順序不變帶來安心。","給小夜燈與安撫物，讓孩子參與佈置自己的床。","分離練習從短開始：先離開幾分鐘準時回來，逐漸拉長，並說到做到。","白天多談感受，肯定勇敢的小進步，不嘲笑害怕。"],
+ dont:["不要用「這麼大了還怕黑」羞辱孩子。","不要偷偷溜走不告而別，會加重不安。","不要用恐怖故事或威脅嚇孩子聽話。"],
+ seek:"若焦慮嚴重影響上學、睡眠或日常功能超過數週，建議找導師討論，必要時尋求兒童心理專業協助。",
+ cEmpathy:"怕黑、怕跟爸爸媽媽分開，是很多小朋友都有的感覺，你不奇怪，也不膽小。",
+ cSteps:["睡前抱著你喜歡的玩偶，想像它在保護你。","害怕時慢慢呼吸，想一件今天開心的事。","真的很怕就去找大人，說「我害怕，可以陪我一下嗎？」這很勇敢。"]},
+{id:"siblings",qp:"手足常吵架搶東西，家長要怎麼處理？",qc:"我跟兄弟姊妹常吵架搶東西",
+ kw:["手足","兄弟","姊妹","姐妹","吵架","搶東西","打架","偏心","爭寵"],
+ empathy:"每天當裁判、兩邊都覺得您偏心，真的很耗神。手足衝突其實是練習協商與同理的天然教室，家長的角色是教練，不是法官。",
+ cause:"可能原因：爭取關注與資源、年齡能力不同、界線與所有權不清楚，或累了餓了情緒低。",
+ steps:["先分開冷靜，確保沒人受傷，再聽雙方各說一次。","教輪流與計時：玩具用計時器輪流，規則事先說好。","不比較、不貼標籤，描述行為不評判人。","安排每個孩子專屬的陪伴時間，減少爭寵。"],
+ dont:["不要永遠叫大的讓小的，委屈會累積。","不要在孩子面前說「你看弟弟多乖」。","不要替他們決定一切，剝奪練習協商的機會。"],
+ seek:"若衝突常演變成肢體攻擊、其中一方明顯畏縮或受傷，建議找導師一起建立家庭規則。",
+ cEmpathy:"跟兄弟姊妹吵架搶東西，心裡又氣又委屈，覺得大人都不公平，這種感覺很難受。",
+ cSteps:["先停下來，深呼吸，不要動手。","用說的：「我先拿到的，請等我玩完換你。」","談不攏就找大人幫忙，不要自己搶回來。"]},
+{id:"friends",qp:"孩子交不到朋友、被排擠怎麼辦？",qc:"我交不到朋友，好像被同學排擠",
+ kw:["朋友","排擠","交不到","被孤立","人際","同學不理","沒人跟我玩","社交"],
+ empathy:"聽到孩子說「沒人跟我玩」，家長的心都揪起來。先穩住自己，孩子最需要的是被相信、被陪伴，而不是立刻被「修好」。",
+ cause:"可能原因：社交技巧還在練習、興趣與同儕不同、班級小團體形成中，或確實有排擠行為需要介入。",
+ steps:["先傾聽不急著給建議：「聽起來很孤單，跟我多說一點。」","在家練習打招呼、加入遊戲、被拒絕時怎麼辦，可用角色扮演。","創造小規模成功經驗：邀一位同學來家裡玩、參加興趣社團。","與老師保持聯繫，了解孩子在校的真實互動。"],
+ dont:["不要說「一定是你先惹人家」或「不要理他們就好」帶過。","不要強迫孩子跟特定對象做朋友。","不要在孩子面前批評同學家長，火上加油。"],
+ seek:"若排擠持續、出現言語或肢體霸凌、孩子情緒明顯低落或拒學，請立即與學校反映並尋求導師／專業協助。",
+ cEmpathy:"沒有人跟你玩、覺得被排擠，心裡一定很孤單很難過。這不是因為你不好，交朋友本來就需要練習。",
+ cSteps:["先找一個看起來友善的同學，簡單打招呼或問「我可以一起玩嗎？」","被拒絕也沒關係，換一個活動或找老師幫忙。","回家把今天發生的事告訴大人，你不用一個人扛。"]},
+{id:"food",qp:"孩子挑食、作息亂，怎麼慢慢調整？",qc:"我不想吃某些食物，晚上也睡不著",
+ kw:["挑食","不吃飯","作息","晚睡","睡不著","起不來","吃飯慢","偏食"],
+ empathy:"煮了半天孩子只吃兩口、晚上精神奕奕早上叫不醒，家長真的會無力。飲食與睡眠都適合「小步調整」，硬碰硬通常兩敗俱傷。",
+ cause:"可能原因：味覺敏感、零食吃太多不餓、白天活動量不足、睡前螢幕刺激，或作息全家不一致。",
+ steps:["固定三餐與點心時間，餐間不給零食，讓孩子帶著飢餓上桌。","新食物少量多次出現，不強迫吃完，陪吃示範。","固定起床時間比固定就寢更有效，白天多曬太陽多活動。","睡前 1 小時關螢幕、調暗燈光，進行安靜儀式。"],
+ dont:["不要追著餵或用電視配飯。","不要把甜點當吃完正餐的獎勵談判。","不要週末補眠到中午，週一更痛苦。"],
+ seek:"若體重生長曲線異常、長期失眠或白天嗜睡，建議諮詢兒科醫師，並與導師討論作息計畫。",
+ cEmpathy:"有些食物的味道你就是不喜歡，晚上睡不著也很煩，這些都可以慢慢練習，不用一次改好。",
+ cSteps:["不喜歡的食物先聞一聞、舔一小口就好，不用全部吃完。","睡前把手機平板放外面，聽故事或音樂讓身體安靜。","早上起床先拉開窗簾，讓太陽幫你醒過來。"]},
+{id:"parentburnout",qp:"家長自己很累、快忍不住發火怎麼辦？",qc:"爸爸媽媽很兇，我有點害怕",
+ kw:["很累","發火","忍不住","想吼","崩潰","沒耐心","壓力大","想打","受不了"],
+ empathy:"照顧孩子又要工作生活，累到快爆炸還要忍住不吼，您已經很努力了。先照顧自己的情緒，不是自私，是給孩子最好的示範。",
+ cause:"可能原因：睡眠不足、支援太少、期待自己完美，或把白天的壓力帶回家，孩子成了最後一根稻草。",
+ steps:["察覺身體訊號（心跳快、拳頭緊）就先暫停：喝水、到陽台呼吸 1 分鐘。","對孩子說實話：「媽媽現在很累，需要冷靜一下，等一下再談。」","降低標準：今晚外食、家事放著，都沒關係。","找支援：伴侶輪班、家人幫忙、固定留一點自己的時間。"],
+ dont:["不要在情緒最高點管教或做重大決定。","不要用自責淹沒自己，修復比完美重要：冷靜後跟孩子道歉和好。","不要把所有壓力都自己扛，開口求助是力量。"],
+ seek:"若經常失控吼叫或動手、情緒低落影響生活，請尋求導師、諮商或醫療專業支持，您值得被照顧。",
+ cEmpathy:"大人很兇的時候，你會害怕，這很正常。大人累的時候也會控制不好情緒，那不是你的錯。",
+ cSteps:["先到安全、安靜的地方待一下。","等大人冷靜了，再說「你剛才很大聲，我有點害怕」。","如果常常很害怕，告訴你信任的老師或其他大人。"]},
+{id:"lying",qp:"孩子說謊或偷拿東西，該怎麼處理？",qc:"我說了謊／拿了不屬於我的東西，很怕被發現",
+ kw:["說謊","偷拿","偷東西","騙人","不承認","拿錢","藏東西"],
+ empathy:"發現孩子說謊或拿了不屬於他的東西，家長震驚又擔心品格。先深呼吸：多數孩子說謊是怕被罵，而不是天生品行不好。",
+ cause:"可能原因：害怕處罰、想要某樣東西卻不知如何開口、模仿大人，或年紀小分不清想像與事實。",
+ steps:["冷靜陳述事實，不設陷阱逼供：「我發現抽屜的錢少了，我們一起想辦法。」","肯定誠實：孩子說實話時先謝謝他的勇氣，再處理行為後果。","陪孩子歸還或賠償，練習修復而不是只有懲罰。","討論下次想要東西時可以怎麼開口、怎麼存錢。"],
+ dont:["不要貼「小偷」「騙子」標籤，孩子會活成標籤的樣子。","不要用嚴厲處罰讓孩子更不敢說實話。","不要在外人面前羞辱孩子。"],
+ seek:"若行為頻繁、金額或影響擴大，或伴隨其他行為問題，建議找導師討論背後需求與家庭規則。",
+ cEmpathy:"說了謊或拿了東西，心裡一定很緊張怕被發現。做錯事不代表你是壞孩子，勇敢說出來就可以一起想辦法。",
+ cSteps:["找一個平靜的時候，告訴大人實話。","把東西還回去，或想辦法補償，並說對不起。","下次想要什麼，先開口問，不要自己拿。"]}
+];
+var CRISIS_WORDS=["自傷","自殺","想死","不想活","割腕","跳樓","家暴","打我","被打","霸凌","欺負我","性侵","摸我身體","不想上學想消失"];
+function crisisHit(text){var t=String(text||"");for(var i=0;i<CRISIS_WORDS.length;i++){if(t.indexOf(CRISIS_WORDS[i])>=0)return true}return false}
+function crisisAnswer(who){
+  if(who==="child")return "謝謝你告訴我，這很重要，你沒有做錯事。\n\n請先找一位你信任的大人（家人、老師）陪在你身邊，告訴他發生了什麼事。如果現在有危險，請撥打 110。\n\n也可以打這些免費專線，會有人聽你說：\n・安心專線 1925\n・生命線 1995\n・張老師 1980\n・保護專線 113（家暴／霸凌求助）\n・緊急 110\n\n你不用一個人扛，說出來就是最勇敢的第一步。本 App 不是醫療診斷，危機時請以專線與專業人員協助為優先。";
+  return "我聽見了，這需要優先處理，請先確保孩子與家人安全。\n\n【立即求助】\n・緊急危險：110\n・保護專線 113（家暴／兒少保護）\n・安心專線 1925\n・生命線 1995\n・張老師 1980\n\n【今天可以做】\n・陪在孩子身邊，冷靜傾聽，不責備、不逼問細節。\n・記錄時間與狀況，必要時聯絡學校與真人導師。\n・若涉及自傷念頭，不要讓孩子獨處，儘速尋求專業評估。\n\n本 App 為教養陪伴工具，非醫療診斷或心理治療；危機時請以專線與專業人員協助為優先。";
+}
+function composeAnswer(item,who){
+  if(who==="child"){
+    return item.cEmpathy+"\n\n【你可以試試看】\n"+item.cSteps.map(function(x,i){return (i+1)+". "+x}).join("\n")
+    +"\n\n【記得】如果事情一直沒有變好，或你覺得很害怕、很難過，請告訴你信任的大人或老師，他們可以幫你。";
+  }
+  return item.empathy+"\n\n【可能原因】\n"+item.cause
+  +"\n\n【今天可以做的小步驟】\n"+item.steps.map(function(x,i){return (i+1)+". "+x}).join("\n")
+  +"\n\n【不要做的事】\n"+item.dont.map(function(x){return "・"+x}).join("\n")
+  +"\n\n【何時找真人導師／專業協助】\n"+item.seek;
+}
+function matchKB(text){
+  var t=String(text||"").toLowerCase(),best=null,bestScore=0;
+  KB.forEach(function(item){
+    var score=0;
+    item.kw.forEach(function(k){if(t.indexOf(k.toLowerCase())>=0)score+=k.length});
+    if(score>bestScore){bestScore=score;best=item}
+  });
+  return bestScore>0?best:null;
+}
+function genericAnswer(who){
+  if(who==="child")return "謝謝你願意說出來。聽起來你心裡有一些不舒服的感覺，這很正常，每個人都會這樣。\n\n【你可以試試看】\n1. 先慢慢呼吸三次，讓身體安靜下來。\n2. 想一想：我現在最需要的是休息、陪伴，還是有人聽我說？\n3. 把感受告訴你信任的大人：「我現在覺得…，希望你陪我一下。」\n\n【記得】如果一直很難過或害怕，請告訴老師或家人，你不用一個人扛。";
+  return "謝謝您願意把問題說出來。教養路上遇到卡關很正常，先陪孩子、也陪自己慢下來。\n\n【可能原因】\n孩子的行為背後通常有需求：可能是太累、需要關注、能力還沒跟上，或情緒還不會表達。\n\n【今天可以做的小步驟】\n1. 先連結再糾正：蹲下來聽孩子說完，幫他說出感受。\n2. 把期待拆成一個小步驟，今天只練一件小事。\n3. 肯定做到的部分，具體說出哪裡做得好。\n4. 睡前用 5 分鐘聊聊今天，維持親子連結。\n\n【不要做的事】\n・不要在情緒高漲時講道理或加碼處罰。\n・不要貼標籤或跟別的孩子比較。\n\n【何時找真人導師／專業協助】\n若狀況持續數週、影響上學或家庭氣氛，建議把這個問題帶到下次會談，和導師一起看。";
+}
+function kbAnswer(text,who){
+  if(crisisHit(text))return {text:crisisAnswer(who),src:"危機求助指引",topic:"危機訊號"};
+  var item=matchKB(text);
+  if(item)return {text:composeAnswer(item,who),src:"知識庫回答",topic:item.qp};
+  return {text:genericAnswer(who),src:"知識庫通用建議",topic:"通用情緒教養"};
+}
+/*QA-CORE-END*/
+
+/* ---------- 畫面 ---------- */
+var TABS=[["home","🏠","首頁"],["checkin","💛","打卡"],["ai","💬","AI問答"],["goals","🎯","小目標"],["report","📈","報告"],["mentor","🧑‍🏫","導師"],["more","⚙️","更多"]];
+function render(){
+  $("nav").innerHTML=TABS.map(function(t){return '<button class="'+(state.tab===t[0]?"on":"")+'" onclick="go(\''+t[0]+'\')"><span class="ic">'+t[1]+"</span>"+t[2]+"</button>"}).join("");
+  var f=fam();
+  if(!f){$("app").innerHTML=(state.tab==="more"?guideCardHtml()+updateCardHtml()+geminiCardHtml():welcomeHtml());return}
+  var head='<div class="card"><div class="row"><div><b style="font-size:17px">'+esc(f.nickname)+'</b> <span class="mut">'+esc(f.ageBand)+"</span>"
+    +(f.demo?' <span class="chip">示範資料</span>':"")+'</div></div>'
+    +'<div class="seg">'+[["parent","家長"],["child","孩子"],["mentor","導師"]].map(function(r){return '<button class="'+(state.role===r[0]?"on":"")+'" onclick="setRole(\''+r[0]+'\')">'+r[1]+"</button>"}).join("")+"</div>"
+    +(state.families.length>1?'<label>切換家庭</label><select onchange="switchFam(this.value)">'+state.families.map(function(x){return '<option value="'+x.id+'"'+(x.id===f.id?" selected":"")+">"+esc(x.nickname)+(x.demo?"（示範）":"")+"</option>"}).join("")+"</select>":"")
+    +"</div>";
+  var body={home:homeHtml,checkin:checkinHtml,ai:aiHtml,goals:goalsHtml,report:reportHtml,mentor:mentorHtml,more:moreHtml}[state.tab](f);
+  $("app").innerHTML=head+body;
+  window.scrollTo(0,0);
+}
+function go(t){state.tab=t;save();render()}
+function goGuide(){state.tab="more";save();render();setTimeout(function(){var el=document.getElementById("guideCard");if(el)el.scrollIntoView({behavior:"smooth",block:"start"})},50)}
+function setRole(r){state.role=r;if(r==="mentor")state.tab="mentor";save();render();toast("已切換為"+{parent:"家長",child:"孩子",mentor:"導師"}[r]+"視角")}
+function switchFam(id){state.activeId=id;save();render()}
+function welcomeHtml(){
+  return '<div class="card" style="text-align:center;padding:26px 18px"><div style="font-size:52px">🏡💛</div>'
+  +'<h2 style="font-size:20px">AI 與真人導師，一起陪伴家庭成長</h2>'
+  +'<p class="mut">三階段：AI 互動破冰 → 真人指導轉銜 → 每 4 週整合觀察。<br>每天 30 秒情緒打卡，小步驟、低門檻，不標籤孩子。</p>'
+  +'<button style="width:100%;margin:6px 0" onclick="openOnboard()">開始建檔（兩步完成）</button>'
+  +'<button class="ghost" style="width:100%" onclick="startDemo()">先看示範模式</button>'
+  +'<button class="ghost" style="width:100%;margin-top:8px" onclick="goGuide()">📖 先看 App 使用方法</button>'
+  +'<p class="mut">適用 3 歲以上至青少年家庭。本服務為教養陪伴，非醫療診斷或心理治療。</p></div>'+crisisCard();
+}
+function homeHtml(f){
+  var s=stats(f,7),doneToday=f.checkins.some(function(c){return c.date===today()});
+  return '<div class="card"><h2>'+(doneToday?"今天已打卡，做得好 💛":"今天還沒打卡")+'</h2>'
+  +'<div class="kpis"><div class="kpi"><b>'+streak(f)+'</b><span>連續打卡天</span></div>'
+  +'<div class="kpi"><b>'+(s.n?s.avg.toFixed(1):"—")+'</b><span>本週平均心情 /5</span></div>'
+  +'<div class="kpi"><b>'+s.goalRate+'%</b><span>小目標完成率</span></div></div>'
+  +'<button style="width:100%;margin-top:12px" onclick="go(\'checkin\')">'+(doneToday?"再記一次今天":"30 秒完成今日打卡")+"</button></div>"
+  +'<div class="card"><h2>💬 AI 問答</h2><p>家長或孩子有煩惱，先問 AI：十個最常見問題可直接點選，也可以自由發問，AI 會給適合的建議。</p><button style="width:100%" onclick="go(\'ai\')">開始 AI 問答</button></div>'
+  +'<div class="card" style="border:2px solid #e08a4c"><h2>📖 App 使用方法</h2><p>第一次用先看說明：為什麼要情緒打卡、小目標與 AI 問答可以做什麼、報告怎麼看。</p><button style="width:100%" onclick="goGuide()">看使用方法說明</button></div>'
+  +'<div class="card"><h2>本週小結</h2><p>本週打卡 '+s.n+' 天，壓力訊號 '+s.pres+' 次，衝突 '+s.conf+' 次。'
+  +(s.conf>=2?"衝突偏多，建議在下次會談和導師一起看觸發點。":s.n>=5?"節奏很穩定，繼續保持小步驟。":"先求有紀錄，不求完美，一天一次就好。")+"</p>"
+  +'<div class="mut">導師：'+esc(f.mentor)+"｜會談："+esc(f.freq)+(f.focus?"｜關注："+esc(f.focus):"")+"</div></div>"
+  +'<div class="card"><h2>本週小目標</h2>'+(f.goals.length?f.goals.slice(0,3).map(function(g){return '<div class="item"><span>'+(g.done?"✅":"⬜")+'</span><div class="grow '+(g.done?"done":"")+'">'+esc(g.text)+"</div></div>"}).join(""):'<p class="mut">還沒有小目標，去訂一個小小的吧。</p>')
+  +'<button class="ghost small" onclick="go(\'goals\')">查看全部小目標</button></div>';
+}
+function checkinHtml(f){
+  var recent=f.checkins.slice(-7).reverse();
+  return '<div class="card"><h2>💛 30 秒情緒打卡</h2><label>'+esc(f.nickname)+' 現在的心情</label>'
+  +'<div class="faces">'+FACES.map(function(x){return '<div class="face'+(ui.mood===x[2]?" on":"")+'" onclick="ui.mood='+x[2]+';render()"><span class="e">'+x[0]+'</span><span class="t">'+x[1]+"</span></div>"}).join("")+"</div>"
+  +'<label>情緒強度：<span id="iv">'+ui.intensity+'</span> / 5</label><input type="range" min="1" max="5" value="'+ui.intensity+'" oninput="ui.intensity=+this.value;document.getElementById(\'iv\').textContent=this.value">'
+  +'<div><span class="chip teal'+(ui.pressure?" on":"")+'" onclick="ui.pressure=!ui.pressure;render()">有壓力訊號</span>'
+  +'<span class="chip teal'+(ui.conflict?" on":"")+'" onclick="ui.conflict=!ui.conflict;render()">今天有衝突</span></div>'
+  +'<label class="check"><input type="checkbox" '+(ui.crisis?"checked":"")+' onchange="ui.crisis=this.checked;render()"><span>出現危機訊號（自傷念頭、家暴、霸凌等）</span></label>'
+  +(ui.crisis?crisisCard():"")
+  +'<label>一句話記錄（可留空）</label><div class="row"><input id="note" placeholder="例如：今天一起拼了拼圖" style="flex:3"><button class="ghost" style="flex:1" onclick="voice(\'note\')">🎤 語音</button></div>'
+  +'<button style="width:100%" onclick="submitCheckin()">完成打卡</button>'
+  +'<div id="reply"></div><p class="mut">離線版回應由內建規則產生，非即時 AI；正式版可串接 AI 並經導師審閱。</p></div>'
+  +'<div class="card"><h2>最近紀錄</h2>'+(recent.length?recent.map(function(c){var fc=FACES[c.mood-1];return '<div class="item"><span style="font-size:22px">'+fc[0]+'</span><div class="grow"><b>'+c.date+"</b> "+fc[1]+"・強度 "+c.intensity+(c.pressure?"・壓力":"")+(c.conflict?"・衝突":"")+(c.crisis?"・⚠危機":"")+(c.note?'<div class="mut">'+esc(c.note)+"</div>":"")+"</div></div>"}).join(""):'<p class="mut">尚無紀錄。</p>')+"</div>";
+}
+function submitCheckin(){
+  var f=fam();var c={date:today(),mood:ui.mood,intensity:ui.intensity,pressure:ui.pressure,conflict:ui.conflict,crisis:ui.crisis,note:$("note").value.trim()};
+  f.checkins.push(c);save();render();
+  $("reply").innerHTML='<div class="ok"><b>破冰回應（內建規則）：</b><br>'+esc(ruleReply(c,f.nickname.replace("（示範）","")))+"</div>";
+  toast("打卡完成，已保存 ✓");
+}
+function voice(target){
+  ui.voiceTarget=target||"note";
+  if(window.AndroidBridge&&AndroidBridge.startVoice){toast("開啟語音辨識…");AndroidBridge.startVoice();return}
+  var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR){toast("此環境不支援語音輸入，請改用鍵盤輸入");return}
+  var r=new SR();r.lang="zh-TW";
+  r.onresult=function(e){onVoiceResult(e.results[0][0].transcript)};
+  r.onerror=function(e){onVoiceError("語音辨識未完成（"+(e.error||"未知原因")+"），請再試一次或改用鍵盤輸入")};
+  try{r.start();toast("請說話…")}catch(err){onVoiceError("語音辨識無法啟動，請改用鍵盤輸入")}
+}
+window.onVoiceResult=function(text){var n=$(ui.voiceTarget||"note")||$("note");if(n){n.value=(n.value?n.value+" ":"")+text;n.focus()}toast("已填入："+text)};
+window.onVoiceError=function(msg){toast(msg||"語音輸入未完成，請改用鍵盤輸入")};
+function goalsHtml(f){
+  return '<div class="card"><h2>🎯 本週小目標</h2><p class="mut">小到幾乎不會失敗，才走得長久。</p>'
+  +(f.goals.length?f.goals.map(function(g){return '<div class="item"><input type="checkbox" style="width:auto;transform:scale(1.3)" '+(g.done?"checked":"")+' onchange="toggleGoal(\''+g.id+'\')"><div class="grow '+(g.done?"done":"")+'">'+esc(g.text)+'</div><button class="ghost small" onclick="delGoal(\''+g.id+'\')">刪除</button></div>'}).join(""):'<p class="mut">還沒有小目標。</p>')
+  +'<label>新增小目標</label><div class="row"><input id="newGoal" placeholder="例如：睡前聊 5 分鐘" style="flex:3"><button style="flex:1" onclick="addGoal()">新增</button></div></div>';
+}
+function addGoal(){var v=$("newGoal").value.trim();if(!v){toast("請先輸入小目標");return}fam().goals.push({id:uid(),text:v,done:false});save();render()}
+function toggleGoal(id){var g=fam().goals.find(function(x){return x.id===id});g.done=!g.done;save();render()}
+function delGoal(id){var f=fam();f.goals=f.goals.filter(function(x){return x.id!==id});save();render()}
+function reportHtml(f){
+  var P={week:["週報",7],month:["月報",30],quarter:["季報",90]}[ui.period],s=stats(f,P[1]);
+  var sc=f.scales,rows=[["calm","情緒穩定"],["conflict","親子衝突頻率（越低越好）"],["goal","目標達成"]];
+  var scaleHtml=rows.map(function(r){
+    var a=sc.start?sc.start[r[0]]:null,b=sc.end?sc.end[r[0]]:null;
+    return "<h3>"+r[1]+"</h3>"
+    +'<div class="mut">季初 '+(a==null?"—":a+" /5")+'</div><div class="bar"><i style="width:'+(a?a*20:0)+'%"></i></div>'
+    +'<div class="mut">季末 '+(b==null?"尚未量測":b+" /5")+'</div><div class="bar"><i style="width:'+(b?b*20:0)+'%"></i></div>';
+  }).join("");
+  return '<div class="card"><h2>📈 成效報告</h2><div class="seg">'
+  +[["week","週"],["month","月"],["quarter","季"]].map(function(p){return '<button class="'+(ui.period===p[0]?"on":"")+'" onclick="ui.period=\''+p[0]+'\';render()">'+p[1]+"報</button>"}).join("")+"</div>"
+  +'<div class="kpis"><div class="kpi"><b>'+s.n+'</b><span>'+P[0]+'打卡天數</span></div><div class="kpi"><b>'+(s.n?s.avg.toFixed(1):"—")+'</b><span>平均心情 /5</span></div><div class="kpi"><b>'+s.conf+'</b><span>衝突次數</span></div></div>'
+  +"<p>"+(s.n===0?"這段期間尚無紀錄，先從每日打卡開始。":"平均心情 "+s.avg.toFixed(1)+" 分，壓力訊號 "+s.pres+" 次，小目標完成率 "+s.goalRate+"%。報告由紀錄自動彙整，正式版經導師審閱後提供。")+"</p></div>"
+  +'<div class="card"><h2>成效量表（季初 vs 季末）</h2>'+scaleHtml
+  +'<h3>填寫季末量表（1–5）</h3>'
+  +rows.map(function(r){return '<label>'+r[1]+'：<span id="sc-'+r[0]+'">'+(sc.end?sc.end[r[0]]:3)+'</span></label><input type="range" min="1" max="5" value="'+(sc.end?sc.end[r[0]]:3)+'" id="in-'+r[0]+'" oninput="document.getElementById(\'sc-'+r[0]+'\').textContent=this.value">'}).join("")
+  +'<button style="width:100%" onclick="saveScale()">保存季末量表</button></div>';
+}
+function saveScale(){fam().scales.end={calm:+$("in-calm").value,conflict:+$("in-conflict").value,goal:+$("in-goal").value};save();render();toast("量表已保存 ✓")}
+function mentorHtml(f){
+  if(state.role!=="mentor")return '<div class="card"><h2>🧑‍🏫 導師後台</h2><p>目前是'+(state.role==="parent"?"家長":"孩子")+'視角。切換到導師視角可看多家庭總覽、警示與會談前摘要。</p><button onclick="setRole(\'mentor\')">切換為導師視角</button></div>'
+    +'<div class="card"><h2>我的導師</h2><p><b>'+esc(f.mentor)+"</b>｜"+esc(f.freq)+"</p>"
+    +(f.sessions.length?f.sessions.map(function(s){return '<div class="item"><span>📅</span><div class="grow">'+esc(s.when)+"　"+esc(s.type)+"</div></div>"}).join(""):'<p class="mut">尚無排程會談。</p>')+"</div>";
+  var cards=state.families.map(function(x){
+    var s=stats(x,7),crisis=x.checkins.some(function(c){return c.crisis&&c.date>=daysAgo(6)});
+    var alert=crisis?"🔴 危機訊號，立即聯絡":(s.conf>=2?"🟠 本週衝突 "+s.conf+" 次":"🟢 穩定");
+    return '<div class="item"><div class="grow"><b>'+esc(x.nickname)+"</b>"+(x.demo?' <span class="chip">示範</span>':"")
+      +'<div class="mut">本週打卡 '+s.n+" 天・平均心情 "+(s.n?s.avg.toFixed(1):"—")+"・目標完成 "+s.goalRate+"%</div>"
+      +"<div>"+alert+'</div></div><button class="ghost small" onclick="switchFam(\''+x.id+'\')">查看</button></div>';
+  }).join("");
+  var s7=stats(f,7);
+  return '<div class="card"><h2>🧑‍🏫 導師後台・多家庭總覽</h2>'+cards+"</div>"
+  +'<div class="card"><h2>會談前摘要（'+esc(f.nickname)+'）</h2><p>近 7 天打卡 '+s7.n+" 天，平均心情 "+(s7.n?s7.avg.toFixed(1):"—")+" 分，壓力 "+s7.pres+" 次、衝突 "+s7.conf+" 次，小目標完成率 "+s7.goalRate+"%。關注焦點："+esc(f.focus||"未設定")+"。建議會談先肯定打卡節奏，再一起看衝突觸發點與下週小目標。</p>"
+  +'<p class="mut">摘要由本機紀錄規則彙整，非即時 AI；正式版可串接 AI 產生並由導師確認。</p></div>'
+  +'<div class="card"><h2>會談排程</h2>'
+  +(f.sessions.length?f.sessions.map(function(s){return '<div class="item"><span>📅</span><div class="grow">'+esc(s.when)+"　"+esc(s.type)+"</div></div>"}).join(""):'<p class="mut">尚無排程。</p>')
+  +'<label>新增會談（日期時間）</label><input id="sessWhen" type="datetime-local"><div class="row"><select id="sessType"><option>線上會談</option><option>實體會談</option></select><button onclick="addSession()">排程</button></div></div>'
+  +'<div class="card"><h2>導師筆記</h2>'
+  +(f.notes.length?f.notes.slice().reverse().map(function(n){return '<div class="item"><div class="grow"><b>'+n.date+'</b><div>'+esc(n.text)+"</div></div></div>"}).join(""):'<p class="mut">尚無筆記。</p>')
+  +'<textarea id="noteText" rows="2" placeholder="本次觀察與下週重點"></textarea><button style="width:100%" onclick="addNote()">新增筆記</button></div>';
+}
+function addSession(){var w=$("sessWhen").value;if(!w){toast("請選日期時間");return}fam().sessions.push({id:uid(),when:w.replace("T"," "),type:$("sessType").value});save();render();toast("會談已排程 ✓")}
+function addNote(){var v=$("noteText").value.trim();if(!v){toast("請輸入筆記");return}fam().notes.push({id:uid(),date:today(),text:v});save();render()}
+function curVer(){
+  try{if(window.AndroidBridge&&AndroidBridge.appVersionName)return "v"+AndroidBridge.appVersionName()+"（versionCode "+AndroidBridge.appVersionCode()+"）"}catch(e){}
+  return "優化版（瀏覽器預覽）";
+}
+function updateCardHtml(){
+  var u=state.update||{auto:true,lastCheck:"",lastResult:"尚未檢查"};
+  var info=ui.updateInfo;
+  return '<div class="card"><h2>🔄 版本更新</h2>'
+  +'<p>APK 版本：<b>'+esc(curVer())+'</b><br>介面版本：<b>'+(CUR_HOT>0?("熱更新 v"+CUR_HOT):"內建版")+'</b></p>'
+  +'<label class="check"><input type="checkbox" '+(u.auto?"checked":"")+' onchange="setAutoUpdate(this.checked)"><span>開啟 App 時自動檢查新版</span></label>'
+  +'<div id="updateStatus" class="mut" style="margin:8px 0">'+esc(u.lastCheck?("上次檢查："+u.lastCheck+"｜"):"")+esc(u.lastResult||"尚未檢查")+'</div>'
+  +(info&&info.status==="new"
+    ?'<div class="ok"><b>有新版 v'+esc(info.latestVersionName)+'</b><div>'+esc(info.changelog||"")+'</div></div>'
+     +'<div class="row"><button onclick="downloadUpdate()">下載並安裝新版</button><button class="ghost" onclick="checkUpdateNow()">重新檢查</button></div>'
+    :'<button style="width:100%" onclick="checkUpdateNow()">檢查更新</button>')
+  +'<div id="hotStatus" class="mut" style="margin:8px 0">'+esc(u.hotResult||"熱更新尚未檢查")+'</div>'
+  +(ui.hotInfo&&ui.hotInfo.status==="hot"
+    ?'<div class="ok"><b>有介面熱更新 v'+esc(ui.hotInfo.hotVersion)+'（免安裝）</b><div>'+esc(ui.hotInfo.changelog||"")+'</div></div>'
+     +'<button style="width:100%" onclick="applyHotNow()">套用熱更新 v'+esc(ui.hotInfo.hotVersion)+'</button>'
+    :'')
+  +'<div class="row" style="margin-top:8px"><button class="ghost" onclick="checkHotNow()">檢查熱更新</button>'
+  +(CUR_HOT>0?'<button class="ghost" onclick="rollbackBuiltin()">回滾內建版</button>':'')+'</div>'
+  +'<p class="mut">冷更新（APK）改原生功能時才需要安裝；熱更新只換介面、免安裝。來源為公開 GitHub repo，下載後驗證大小與 SHA-256 才套用，失敗自動回滾，資料保留。</p></div>';
+}
+function setAutoUpdate(on){
+  state.update.auto=!!on;save();
+  toast(on?"已開啟自動檢查更新 ✓":"已關閉自動檢查更新");
+  if(on)checkUpdateNow(true);
+}
+function setUpdateStatus(text){
+  state.update.lastResult=text;save();
+  var el=$("updateStatus");
+  if(el)el.textContent=(state.update.lastCheck?("上次檢查："+state.update.lastCheck+"｜"):"")+text;
+}
+function checkUpdateNow(auto){
+  ui.updateManual=!auto;
+  setUpdateStatus("檢查更新中…");
+  if(window.AndroidBridge&&AndroidBridge.checkUpdate){AndroidBridge.checkUpdate();return}
+  setUpdateStatus("此環境無法檢查更新（需在 App 內），不影響目前使用。");
+}
+function downloadUpdate(){
+  setUpdateStatus("準備下載新版…");
+  if(window.AndroidBridge&&AndroidBridge.downloadAndInstall){AndroidBridge.downloadAndInstall();return}
+  setUpdateStatus("此環境無法下載安裝（需在 App 內）。");
+}
+/* ---- 熱更新（介面免安裝，v1.6） ---- */
+var CUR_HOT=0;
+try{if(window.AndroidBridge&&AndroidBridge.hotInfo)CUR_HOT=+JSON.parse(AndroidBridge.hotInfo()||"{}").hotVersion||0}catch(e){}
+window.__hotVersion=CUR_HOT;
+window.__hotReady=function(){try{if(window.AndroidBridge&&AndroidBridge.hotReady)AndroidBridge.hotReady(CUR_HOT)}catch(e){}};
+function hotDecision(curHot,curApk,remote){
+  if(!remote||!(+remote.hotVersion>0))return "none";
+  if((+remote.minApkVersionCode||0)>curApk)return "need_apk";
+  if(+remote.hotVersion>curHot)return "hot";
+  return "same";
+}
+window.__hotDecision=hotDecision;
+function setHotStatus(text){
+  state.update.hotResult=text;save();
+  var el=$("hotStatus");if(el)el.textContent=text;
+}
+function curApkCode(){try{return +AndroidBridge.appVersionCode()||0}catch(e){return 0}}
+function checkHotNow(manual){
+  if(!manual){
+    var last=+(state.update.lastHotCheckAt||0);
+    if(Date.now()-last<300000)return; // 自動檢查節流 5 分鐘
+  }
+  state.update.lastHotCheckAt=Date.now();save();
+  ui.hotManual=manual!==false;
+  setHotStatus("檢查熱更新中…");
+  if(window.AndroidBridge&&AndroidBridge.checkHotUpdate){AndroidBridge.checkHotUpdate();return}
+  setHotStatus("此環境無法檢查熱更新（需在 App 內），不影響目前使用。");
+}
+window.onHotCheck=function(json){
+  var info;try{info=JSON.parse(json)}catch(e){setHotStatus("檢查熱更新失敗（回應格式不正確），不影響目前使用。");return}
+  if(info.status!=="ok"){setHotStatus(info.message||"檢查熱更新失敗，不影響目前使用。");return}
+  var d=hotDecision(CUR_HOT,curApkCode(),info);
+  info.status=d;ui.hotInfo=info;
+  if(d==="hot"){
+    setHotStatus("有介面熱更新 v"+info.hotVersion+" 可套用（免安裝）");
+    if(ui.hotManual||state.tab!=="more")toast("有介面熱更新 v"+info.hotVersion+"，到「更多」套用");
+  }else if(d==="need_apk"){
+    setHotStatus("熱更新 v"+info.hotVersion+" 需要新版 APK（冷更新），請先更新 App。");
+    checkUpdateNow(true);
+  }else{
+    setHotStatus("介面已是最新（"+(CUR_HOT>0?("熱更新 v"+CUR_HOT):"內建版")+"，"+new Date().toLocaleTimeString("zh-TW",{hour12:false})+" 檢查）");
+    if(ui.hotManual)toast("介面已是最新 ✓");
+  }
+  if(state.tab==="more"&&fam())render();
+};
+function applyHotNow(){
+  var info=ui.hotInfo;if(!info)return;
+  ui.hotRetryLeft=info.cdnUrl?1:0;
+  setHotStatus("套用熱更新 v"+info.hotVersion+" 中…");
+  if(window.AndroidBridge&&AndroidBridge.hotApply){
+    AndroidBridge.hotApply(info.jsUrl||"",info.sha256||"",+info.size||0,+info.hotVersion||0,+info.minApkVersionCode||0);
+  }else setHotStatus("此環境不支援熱更新，請用手機 App 操作。");
+}
+window.__hotCb=function(status,msg){
+  if(status==="error"&&ui.hotRetryLeft>0&&ui.hotInfo&&ui.hotInfo.cdnUrl){
+    ui.hotRetryLeft--;
+    setHotStatus("主來源下載驗證失敗，改用備援來源重試…");
+    AndroidBridge.hotApply(ui.hotInfo.cdnUrl,ui.hotInfo.sha256||"",+ui.hotInfo.size||0,+ui.hotInfo.hotVersion||0,+ui.hotInfo.minApkVersionCode||0);
+    return;
+  }
+  setHotStatus(msg||status);toast(msg||status);
+  if(status==="need_apk")checkUpdateNow(true);
+};
+function rollbackBuiltin(){
+  setHotStatus("回滾內建版中…");
+  if(window.AndroidBridge&&AndroidBridge.hotRollbackBuiltin)AndroidBridge.hotRollbackBuiltin();
+}
+window.onUpdateCheck=function(json){
+  var info;try{info=JSON.parse(json)}catch(e){setUpdateStatus("檢查更新失敗（回應格式不正確），不影響目前使用。");return}
+  ui.updateInfo=info;
+  state.update.lastCheck=new Date().toLocaleString("zh-TW",{hour12:false});
+  if(info.status==="new"){
+    setUpdateStatus("有新版 v"+info.latestVersionName+" 可更新");
+    showUpdatePrompt(info);
+  }else if(info.status==="latest"){
+    setUpdateStatus("已是最新版 v"+info.currentVersionName);
+    if(ui.updateManual)toast("已是最新版 ✓");
+  }else{
+    setUpdateStatus(info.message||"檢查更新失敗，請確認網路後再試，不影響目前使用。");
+    if(ui.updateManual)toast("檢查更新失敗，請看更多頁說明");
+  }
+  if(state.tab==="more"&&fam())render();
+};
+window.onUpdateStatus=function(status,msg){
+  setUpdateStatus(msg);
+  toast(msg);
+};
+function showUpdatePrompt(info){
+  $("modal").innerHTML='<div class="modal"><div class="sheet"><h2>🔄 有新版 v'+esc(info.latestVersionName)+'</h2>'
+  +'<p>'+esc(info.changelog||"")+'</p>'
+  +'<p class="mut">目前 v'+esc(info.currentVersionName)+'。下載後驗證大小與 SHA-256，再跳系統安裝確認；資料保留。</p>'
+  +'<button style="width:100%" onclick="closeOnboard();downloadUpdate()">下載並安裝</button>'
+  +'<button class="ghost" style="width:100%;margin-top:8px" onclick="closeOnboard()">稍後再說</button></div></div>';
+}
+
+
+/* ---------- AI 問答頁 ---------- */
+function aiHtml(f){
+  var who=state.qa.who||"parent",hasKey=!!state.qa.geminiKey;
+  var qs=KB.map(function(item,i){
+    return '<button class="ghost" style="width:100%;text-align:left;margin:4px 0" onclick="askPreset('+i+')">'+(i+1)+". "+esc(who==="child"?item.qc:item.qp)+"</button>";
+  }).join("");
+  var hist=state.qa.history.slice().reverse();
+  return '<div class="card"><h2>💬 AI 問答</h2>'
+  +'<p>家長或孩子都可以問，AI 會先同理，再給適合的建議小步驟。</p>'
+  +'<div class="seg"><button class="'+(who==="parent"?"on":"")+'" onclick="setQaWho(\'parent\')">👨‍👩‍👧 家長問</button>'
+  +'<button class="'+(who==="child"?"on":"")+'" onclick="setQaWho(\'child\')">🧒 孩子問</button></div>'
+  +'<p class="mut">目前回答來源：<b>'+(hasKey?"即時 AI（Gemini）＋知識庫":"知識庫回答（離線可用）")+'</b>'
+  +(hasKey?"":"；想用即時 AI，可到「更多」填自己的 Gemini 金鑰。")+'</p></div>'
+  +'<div class="card"><h2>最常見的十個問題（點選提問）</h2>'+qs+'</div>'
+  +'<div class="card"><h2>自由發問</h2>'
+  +'<label>'+(who==="child"?"把你的煩惱說出來":"描述您遇到的狀況")+'</label>'
+  +'<textarea id="qaInput" rows="3" placeholder="'+(who==="child"?"例如：同學都不跟我玩，我好難過":"例如：孩子每天寫功課都拖到十點，該怎麼辦？")+'"></textarea>'
+  +'<div class="row"><button class="ghost" style="flex:1" onclick="voice(\'qaInput\')">🎤 語音</button>'
+  +'<button id="qaAskBtn" style="flex:2" '+(ui.qaBusy?"disabled":"")+' onclick="askFree()">'+(ui.qaBusy?"AI 回答中…":"送出問題")+'</button></div>'
+  +'<div id="qaAnswer">'+(ui.qaLast?qaAnswerHtml(ui.qaLast):"")+'</div>'
+  +'<p class="mut">AI 建議為教養陪伴參考，非醫療診斷；危機訊號會優先給求助專線。</p></div>'
+  +crisisCard()
+  +'<div class="card"><h2>問答紀錄</h2>'
+  +(hist.length?hist.map(function(h){
+      return '<div class="item"><div class="grow"><b>'+(h.who==="child"?"🧒 孩子問":"👨‍👩‍👧 家長問")+'</b> <span class="mut">'+esc(h.date)+'｜'+esc(h.src)+'</span>'
+      +'<div><b>問：</b>'+esc(h.q)+'</div><div class="mut">'+esc(h.a).replace(/\n/g,"<br>")+'</div></div>'
+      +'<button class="ghost small" onclick="delQa(\''+h.id+'\')">刪除</button></div>';
+    }).join("")+'<button class="ghost small" onclick="clearQa()">清除全部紀錄</button>'
+    :'<p class="mut">尚無紀錄，點選上方問題或自由發問開始。</p>')
+  +'</div>';
+}
+function qaAnswerHtml(r){
+  return '<div class="ok"><b>'+esc(r.src)+'</b>'+(r.topic?' <span class="mut">（主題：'+esc(r.topic)+'）</span>':"")
+  +'<div style="margin-top:6px">'+esc(r.text).replace(/\n/g,"<br>")+'</div></div>';
+}
+function setQaWho(w){state.qa.who=w;ui.qaLast=null;save();render()}
+function recordQa(q,r){
+  state.qa.history.push({id:uid(),date:today(),who:state.qa.who,q:q,a:r.text,src:r.src});
+  if(state.qa.history.length>100)state.qa.history=state.qa.history.slice(-100);
+  ui.qaLast=r;save();render();
+  var el=$("qaAnswer");if(el)el.scrollIntoView({behavior:"smooth",block:"center"});
+}
+function askPreset(i){
+  var item=KB[i],who=state.qa.who;
+  var q=who==="child"?item.qc:item.qp;
+  recordQa(q,{text:composeAnswer(item,who),src:"知識庫回答",topic:item.qp});
+}
+function askFree(){
+  var q=$("qaInput").value.trim();
+  if(!q){toast("請先輸入問題");return}
+  var who=state.qa.who;
+  if(crisisHit(q)){recordQa(q,{text:crisisAnswer(who),src:"危機求助指引",topic:"危機訊號"});return}
+  var key=state.qa.geminiKey;
+  if(!key){recordQa(q,kbAnswer(q,who));return}
+  ui.qaBusy=true;render();
+  var prompt="你是家庭育兒輔導 AI，服務對象是"+(who==="child"?"孩子，請用簡單溫暖、孩子聽得懂的話":"家長，請給具體可執行的小步驟")
+    +"。請用繁體中文回答，先同理，再說明可能原因、今天可做的小步驟、不要做的事、何時尋求真人導師或專業協助。"
+    +"不要做醫療診斷；若涉及自傷、家暴、霸凌，優先給求助專線 1925/1995/1980/113/110 與找信任的大人。問題："+q;
+  fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",{
+    method:"POST",
+    headers:{"Content-Type":"application/json","x-goog-api-key":key},
+    body:JSON.stringify({contents:[{parts:[{text:prompt}]}]})
+  }).then(function(res){
+    if(!res.ok)throw new Error("HTTP "+res.status);
+    return res.json();
+  }).then(function(data){
+    var text="";
+    try{text=data.candidates[0].content.parts.map(function(x){return x.text||""}).join("")}catch(e){}
+    ui.qaBusy=false;
+    if(text.trim())recordQa(q,{text:text.trim(),src:"即時 AI 回答（Gemini）",topic:"自由發問"});
+    else{var r=kbAnswer(q,who);r.src="知識庫回答（即時 AI 無回應，已自動切換）";recordQa(q,r)}
+  }).catch(function(err){
+    ui.qaBusy=false;
+    var r=kbAnswer(q,who);r.src="知識庫回答（即時 AI 連線失敗："+err.message+"，已自動切換）";
+    recordQa(q,r);
+  });
+}
+function delQa(id){state.qa.history=state.qa.history.filter(function(h){return h.id!==id});save();render()}
+function clearQa(){if(!confirm("確定清除全部問答紀錄？"))return;state.qa.history=[];ui.qaLast=null;save();render()}
+
+function geminiCardHtml(){
+  var has=!!(state.qa&&state.qa.geminiKey);
+  return '<div class="card"><h2>🤖 AI 問答設定（Gemini 金鑰）</h2>'
+  +'<p>目前回答來源：<b>'+(has?"即時 AI（Gemini）＋知識庫":"知識庫回答（離線可用）")+'</b></p>'
+  +'<p class="mut">填入您自己的 Gemini API 金鑰後，自由發問會用即時 AI 回答；不填也能用內建知識庫。金鑰只存這支手機，不打包進 App、不上傳、匯出資料時會自動移除。請勿把金鑰貼到聊天或分享給他人。</p>'
+  +'<label>Gemini API 金鑰</label><input id="geminiKey" type="password" placeholder="'+(has?"已設定（輸入新金鑰可覆蓋）":"貼上您的 Gemini 金鑰")+'" autocomplete="off">'
+  +'<div class="row"><button onclick="saveGeminiKey()">保存金鑰</button>'
+  +(has?'<button class="ghost" onclick="clearGeminiKey()">清除金鑰</button>':"")
+  +'</div><div id="geminiStatus" class="mut" style="margin-top:6px">'+(has?"✓ 金鑰已保存於本機":"尚未設定金鑰，使用知識庫回答")+'</div></div>';
+}
+function saveGeminiKey(){
+  var v=$("geminiKey").value.trim();
+  if(!v){toast("請先貼上金鑰");return}
+  state.qa.geminiKey=v;save();render();toast("Gemini 金鑰已保存於本機 ✓");
+}
+function clearGeminiKey(){
+  state.qa.geminiKey="";save();render();toast("已清除金鑰，改用知識庫回答");
+}
+
+function guideCardHtml(){
+  var items=[
+  ["💛 情緒打卡：為什麼每天要打卡？",
+   "<p><b>為什麼：</b>孩子的情緒每天都在變，靠記憶很容易只記得最吵的那一次。每天 30 秒記下來，累積一兩週就能看出規律：哪幾天特別低落、衝突常發生在什麼時候、壓力訊號有沒有變少。</p><ul><li><b>怎麼用：</b>點下方「打卡」，選心情臉譜、拉強度，有壓力或衝突就點亮標籤，可加一句話或用語音，最後按「完成打卡」。</li><li><b>能得到什麼：</b>連續天數、本週平均心情與小結；導師會談時也有依據，不用憑印象吵架。</li></ul>"],
+  ["🎯 小目標：小到不會失敗才走得久",
+   "<p><b>為什麼：</b>大目標容易放棄，小步驟成功會累積信心，親子關係也跟著變好。</p><ul><li><b>怎麼用：</b>在「小目標」新增本週想練的一件小事（例如睡前聊 5 分鐘），做到就打勾。</li><li><b>訣竅：</b>一次 2–3 個就好，太難就再拆小一點。</li></ul>"],
+  ["💬 AI 問答：十題點選＋自由發問",
+   "<p><b>為什麼：</b>半夜或衝突當下沒人可問時，先有一個冷靜的建議，幫助您和孩子先穩下來。</p><ul><li><b>怎麼用：</b>點下方「AI問答」，先選「家長問」或「孩子問」，可直接點最常見的十個問題，也可在自由發問框打字或語音提問。</li><li><b>回答來源：</b>預設用內建知識庫（離線可用）；在「更多」填自己的 Gemini 金鑰後，自由發問改用即時 AI，畫面會標明來源。</li><li><b>提醒：</b>AI 建議是教養陪伴參考，不是醫療診斷；問答紀錄存在手機裡，可回看或刪除。</li></ul>"],
+  ["📈 報告與成效量表：看見進步",
+   "<p><b>為什麼：</b>改變常常很慢、很小，有數字對照才看得出來，也能決定下一步調整什麼。</p><ul><li><b>怎麼用：</b>「報告」可切換週／月／季，看打卡天數、平均心情、衝突次數；季末填一次量表（情緒穩定、衝突頻率、目標達成），和季初比較。</li></ul>"],
+  ["🧑‍🏫 導師後台與會談：真人接手",
+   "<p><b>為什麼：</b>AI 負責日常破冰與紀錄，真正的理解與調整靠真人導師定期陪伴。</p><ul><li><b>怎麼用：</b>家長在「導師」頁看導師與會談排程；切換成導師視角可看多家庭總覽、警示與會談前摘要，方便導師快速掌握狀況。</li></ul>"],
+  ["🆘 安全與危機求助",
+   "<p><b>為什麼：</b>出現自傷、家暴、霸凌等危機訊號時，安全永遠第一，不能等下次會談。</p><ul><li><b>怎麼用：</b>打卡時勾選危機訊號、或在 AI 問答提到相關字詞，App 會優先顯示求助專線：安心 1925、生命線 1995、張老師 1980、保護專線 113、緊急 110，點號碼即可撥打。</li></ul>"],
+  ["🔄 版本更新",
+   "<p><b>為什麼：</b>新功能與修正會持續推出，自動檢查就不用自己找安裝檔。</p><ul><li><b>怎麼用：</b>在「更多」開啟自動檢查。介面小改版走熱更新免安裝（按「套用熱更新」即可）；原生功能改版才需要冷更新安裝 APK。下載都會驗證，失敗自動回滾，資料保留。</li></ul>"],
+  ["🔒 資料保存、匯出與刪除",
+   "<p><b>為什麼：</b>家庭紀錄很私密，控制權應該在您手上。</p><ul><li>資料只存在這支手機，不上傳雲端；Gemini 金鑰也只存本機，匯出時自動移除。</li><li><b>怎麼用：</b>「更多」的安全與隱私區塊可匯出資料備份，或刪除全部資料（刪除後無法復原）。</li></ul>"]
+  ];
+  return '<div class="card" id="guideCard" style="border:2px solid #e08a4c"><h2>📖 App 使用方法</h2><p class="mut">第一次使用先看這裡：每個功能為什麼存在、可以做什麼、怎麼用。第一項已展開，其他點標題展開。</p>'
+  +items.map(function(x,i){return "<details"+(i===0?" open":"")+"><summary>"+x[0]+"</summary>"+x[1]+"</details>"}).join("")+"</div>";
+}
+function moreHtml(f){
+  return guideCardHtml()+updateCardHtml()+geminiCardHtml()
+  +'<div class="card"><h2>💎 方案（商業化原型）</h2>'
+  +'<div class="item"><div class="grow"><b>免費版</b><div class="mut">每日情緒打卡、小目標、週小結</div></div><div class="price">NT$0</div></div>'
+  +'<div class="item"><div class="grow"><b>導師陪伴版</b><div class="mut">每月 2 次線上會談、月報與季報、導師審閱</div></div><div class="price">洽詢</div></div>'
+  +'<div class="item"><div class="grow"><b>深度陪伴版</b><div class="mut">每週會談＋實體會談、成效量表追蹤</div></div><div class="price">洽詢</div></div>'
+  +'<div class="item"><div class="grow"><b>機構白牌版</b><div class="mut">學校輔導室、安親才藝、諮商教練工作室</div></div><div class="price">洽詢</div></div>'
+  +'<p class="mut">定價待 10–20 戶付費試點驗證：4 週留存、打卡完成率、每戶導師工時。</p></div>'
+  +'<div class="card"><h2>🔔 打卡提醒</h2><label class="check"><input type="checkbox" '+(state.reminder.on?"checked":"")+' onchange="state.reminder.on=this.checked;save()"><span>開啟每日提醒（偏好保存；推播／LINE 串接為正式版）</span></label>'
+  +'<label>提醒時間</label><input type="time" value="'+state.reminder.time+'" onchange="state.reminder.time=this.value;save();toast(\'提醒偏好已保存 ✓\')"></div>'
+  +'<div class="card"><h2>🔒 安全與隱私</h2><ul>'
+  +'<li>最小蒐集：只存暱稱、年齡段與打卡紀錄，不需真實姓名。</li>'
+  +'<li>資料只存這支手機（localStorage），未上傳雲端。</li>'
+  +'<li>家長／孩子／導師角色分權；正式版各家庭獨立帳號。</li>'
+  +'<li>本服務為教養陪伴，非醫療診斷或心理治療；報告經導師審閱。</li>'
+  +'<li>危機訊號會提示求助專線，並標記導師優先聯絡。</li></ul>'
+  +'<div class="row"><button class="ghost" onclick="exportData()">匯出我的資料</button><button class="danger" onclick="wipe()">刪除全部資料</button></div></div>'
+  +crisisCard()
+  +'<div class="card"><h2>家庭管理</h2><div class="row"><button class="ghost" onclick="openOnboard()">新增家庭</button><button class="ghost" onclick="startDemo()">載入示範家庭</button></div>'
+  +'<p class="mut">家庭育兒輔導 '+esc(curVer())+'（離線原型）</p></div>';
+}
+function exportData(){
+  var clone=JSON.parse(JSON.stringify(state));if(clone.qa)delete clone.qa.geminiKey;var json=JSON.stringify(clone,null,2);
+  if(window.AndroidBridge&&AndroidBridge.exportData){AndroidBridge.exportData(json);return}
+  var a=document.createElement("a");a.href="data:application/json;charset=utf-8,"+encodeURIComponent(json);a.download="family-coaching-export.json";a.click();
+}
+function wipe(){
+  if(!confirm("確定刪除這支手機上的全部家庭資料？此動作無法復原。"))return;
+  localStorage.removeItem(KEY);
+  state={families:[],activeId:null,role:"parent",tab:"home",reminder:{on:true,time:"20:00"},update:{auto:true,lastCheck:"",lastResult:"尚未檢查"},qa:{who:"parent",history:[],geminiKey:""}};
+  save();render();toast("資料已刪除");
+}
+/* ---------- 建檔（兩步） ---------- */
+function openOnboard(){ui.onboardStep=1;ui.draft={};renderOnboard()}
+function closeOnboard(){$("modal").innerHTML=""}
+function renderOnboard(){
+  var d=ui.draft,body;
+  if(ui.onboardStep===1){
+    body='<div class="stepdot">● ○</div><h2>第一步：孩子基本資料</h2>'
+    +'<label>孩子暱稱（不需真實姓名）</label><input id="obNick" value="'+esc(d.nickname||"")+'" placeholder="例如：小星">'
+    +'<label>年齡段</label><select id="obAge">'+AGES.map(function(a){return "<option"+(d.ageBand===a?" selected":"")+">"+a+"</option>"}).join("")+"</select>"
+    +'<label class="check"><input type="checkbox" id="obConsent"><span>我是家長／監護人，同意建立家庭資料；資料只存本機，可隨時匯出或刪除。</span></label>'
+    +'<button style="width:100%" onclick="onboardNext()">下一步</button>'
+    +'<button class="ghost" style="width:100%;margin-top:8px" onclick="closeOnboard()">取消</button>';
+  }else{
+    body='<div class="stepdot">● ●</div><h2>第二步：導師與會談（可跳過後補）</h2>'
+    +'<label>家長稱呼</label><input id="obParent" placeholder="例如：星媽">'
+    +'<label>真人導師</label><input id="obMentor" placeholder="尚未指定可留空">'
+    +'<label>會談頻率</label><select id="obFreq"><option>尚未設定</option><option>每週線上 1 次</option><option>每 2 週線上 1 次</option><option>每月實體 1 次</option></select>'
+    +'<label>關注焦點</label><input id="obFocus" placeholder="例如：情緒表達、親子衝突、作息">'
+    +'<button style="width:100%" onclick="onboardDone()">完成建檔，開始第一次打卡</button>'
+    +'<button class="ghost" style="width:100%;margin-top:8px" onclick="onboardDone(true)">跳過，先開始</button>';
+  }
+  $("modal").innerHTML='<div class="modal"><div class="sheet">'+body+"</div></div>";
+}
+function onboardNext(){
+  var nick=$("obNick").value.trim();
+  if(!nick){toast("請輸入孩子暱稱");return}
+  if(!$("obConsent").checked){toast("請先勾選家長同意");return}
+  ui.draft={nickname:nick,ageBand:$("obAge").value};ui.onboardStep=2;renderOnboard();
+}
+function onboardDone(skip){
+  var d=ui.draft;
+  if(!skip){d.parentName=$("obParent").value.trim();d.mentor=$("obMentor").value.trim();d.freq=$("obFreq").value;d.focus=$("obFocus").value.trim()}
+  var f=newFamily(d);state.families.push(f);state.activeId=f.id;state.tab="checkin";
+  save();closeOnboard();render();toast("建檔完成，來完成第一次打卡 💛");
+}
+function startDemo(){
+  var f=demoFamily();state.families.push(f);state.activeId=f.id;state.tab="home";
+  save();render();toast("已載入示範家庭（示範資料）");
+}
+/* ---------- 啟動 ---------- */
+try{var vc=document.getElementById("verChip");if(vc&&window.AndroidBridge&&AndroidBridge.appVersionName)vc.textContent="優化版 v"+AndroidBridge.appVersionName()}catch(e){}
+save();render();
+if(state.update&&state.update.auto)setTimeout(function(){checkUpdateNow(true);checkHotNow(false)},800);
+window.__hotReady();
+</script>
+</body></html>
