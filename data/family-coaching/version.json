@@ -1,9 +1,9 @@
 {
- "versionCode": 7,
- "versionName": "1.6",
+ "versionCode": 8,
+ "versionName": "1.7",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "3657e74432e090c29635c5a794f1949869c5e1626b365189a47d358086fa4495",
+ "sha256": "8506ce8c0fff9d55075b63eb61d54c4b027b06bd7cc31b79966b56247426be3e",
  "size": 74624,
- "changelog": "v1.6 冷熱更新：介面熱更新免安裝（驗證+自動回滾），原生功能走 APK 冷更新",
- "publishedAt": "2026-12-26T23:32:22+08:00"
+ "changelog": "v1.7 修復 v1.6 開啟黑屏：先載入內建介面，熱更新失敗自動回滾",
+ "publishedAt": "2026-12-26T23:36:53+08:00"
 }
