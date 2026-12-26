@@ -2,8 +2,8 @@
  "versionCode": 9,
  "versionName": "1.8",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "86722d5bef79fd28835e66afff276897cd9601ea063364ad403541f11fdf5cb2",
+ "sha256": "604f03e0f6baa727592df7b679ea8e025fa0297e6fe252bec00a0a462c7b7714",
  "size": 86912,
  "changelog": "新聞改 App 內閱讀（點標題直接看全文，不跳出）；自動通知更新（橫幅＋系統通知，同版本只通知一次）",
- "publishedAt": "2026-12-27T00:44:47+08:00"
+ "publishedAt": "2026-12-27T00:45:57+08:00"
 }
