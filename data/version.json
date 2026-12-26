@@ -1,8 +1,8 @@
 {
- "versionCode": 92,
- "versionName": "8.21",
- "apk_url": "https://muse.ai/files/1435168729690621/1035862606246313/35xp9e1jsn0v5xdomggwf3cb/fa-ren-chou-ma.apk",
- "sha256": "d4449b7b4eb322792e83eb3e9c3914cc7e60a1e72a1fac8a6c6ccb44dade7cc8",
- "expires_at": "2026-12-28T17:17:36+08:00",
- "changelog": "v8.21：籌碼選股大戶推估門檻放寬，近三日推估合計偏買／偏賣且至少兩日同向即列出，嚴格三日同向標「連三」、放寬觸發標「三日合計偏買／偏賣」，每列顯示三日推估、合計與同向天數；仍為日K量價CLV推估、非真實分點"
+ "versionCode": 93,
+ "versionName": "8.22",
+ "apk_url": "https://muse.ai/files/1435168729690621/4666245760330748/65dpfswqz87h8xh3cz8jqm72/fa-ren-chou-ma.apk",
+ "sha256": "28e91aa8b375ca4eb1f6679dd2644e680e4f46ad75d9537b1cb92d21f18e7440",
+ "expires_at": "2026-12-28T17:27:53+08:00",
+ "changelog": "v8.22：新增 JS 熱更新，介面小改動免裝 APK（紅條提示、SHA-256 驗證、看門狗自動回滾、設定頁可回滾內建版）；原生變更才需裝 APK。裝好後會提示熱更新 v1 可套用驗證。"
 }
