@@ -764,7 +764,7 @@ header{z-index:30}
 <div class="setstatus" id="finnhub-status" role="status">Finnhub金鑰狀態載入中…</div></div></section>
 <section class="setsec"><h2>雲端K線加速</h2><div class="setcard"><h3>CDN＋自選預抓</h3><p>歷史日K優先走 jsDelivr CDN，CDN 失敗或資料明顯過舊時自動退回 GitHub raw；舊資料不會覆蓋本機較新K線。啟動／回前景閒置時，背景預抓自選股、置頂股期標的與常用指數（加權／櫃買／電子／金融／BTC／國際主要）的雲端K線存本機，點詳情先秒顯示、再背景補最新。預抓並行上限 2 檔、同一檔 6 小時內不重抓（雲端有更新才補），失敗靜默退避，不影響即時報價。</p><div class="setrow"><label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="prefetch-kline" checked> 預抓自選K線</label><button type="button" data-noswipe class="setbtn alt" id="prefetch-now">立即預抓</button></div><div class="setstatus" id="prefetch-status" role="status">預抓狀態載入中…</div></div></section>
 <section class="setsec"><h2>快取備份</h2><div class="setcard"><h3>匯出／匯入備份檔</h3><p>匯出包含自選股與分組排序、警示、功能列順序、字體大小、大戶門檻、自動更新開關與其他本機快取／設定。<b>不含富果／Finnhub 金鑰，也不含任何 token／密碼</b>（匯出前自動過濾）。匯出會開啟系統存檔選單，請選 <b>Google Drive</b> 存到你自己的雲端（也可存手機下載資料夾）；不需在 App 內登入帳號。還原時按「匯入還原」，從 Drive／檔案選備份檔即可。</p><div class="setrow"><button type="button" data-noswipe class="setbtn" id="backup-export" onclick="window.__backupUI&&__backupUI.exportBackup()">匯出備份檔（存我的雲端）</button><button type="button" data-noswipe class="setbtn alt" id="backup-import" onclick="window.__backupUI&&__backupUI.importBackup()">匯入還原</button><input type="file" id="backup-file" accept=".json,application/json" style="display:none"></div><div class="setstatus" id="backup-status" role="status">尚未匯出。匯入還原不會覆蓋手機現有金鑰。</div></div></section>
-<section class="setsec"><h2>關於</h2><div class="setmsg">Muse看盤 v8.22（versionCode 93）熱更新 v5。熱 v5：修分時圖時間軸標籤重疊（共用抽稀、最多6個）、櫃買分時改鉅亨1分K回補全段（不再只有累積直線）、詳情開啟時點功能列先關詳情再切頁。熱 v4：熱更新下載快取修復。熱 v3：刪除股期頁篩選按鈕（全部／外資買賣超／投信買賣超／雙榜／三大同買／大戶訊號／基差異常），主表顯示全部、搜尋排序保留，列內期現價差異常標色保留。v8.22：新增 JS 熱更新（介面層雲端更新、SHA-256 驗證、紅條提示、看門狗自動回滾、設定頁可手動回滾內建版），小改動免裝 APK。v8.21：籌碼選股大戶推估門檻放寬，近三日推估合計偏買／偏賣且至少兩日同向即列出，嚴格三日同向標「連三」、放寬觸發標「三日合計偏買／偏賣」，每列顯示三日推估、合計與同向天數；仍為日K量價CLV推估、非真實分點。v8.20：各功能欄內的子功能欄固定置頂（國際／資訊／選股子分頁、股期搜尋篩選排序、自選排序與分組篩選、大盤類股分頁、籌碼買賣篩選、個股詳情分頁、國際詳情區間列），捲動內容時緊貼頂部功能列下方不捲走。v8.19：功能列「盤勢」改名「選股」，選股頁加子功能欄（技術選股／籌碼選股）；技術選股為原觸發清單與評分，籌碼選股新增外資投信連三同買／同賣（T86／櫃買真實盤後）與大戶連三買／賣（日K量價推估明標，非分點真實資料）；功能列七分頁換適合圖示（大盤走勢、股期K棒、選股靶心、自選星號、資訊報紙、國際地球、設定齒輪）。v8.18：功能列新增「資訊」，晨報與盤後併入資訊頁子功能欄（晨報／盤後），功能列改七分頁；語音切子頁不中斷。v8.17：功能列匯率併入國際，國際頁加子功能欄（主要指數／匯率／美股／日股）；美股 Finnhub 自填金鑰即時、無金鑰 Yahoo 延遲約15分，日股 Naver 延遲約15分（非即時）／Yahoo 備援，皆可搜尋新增自選。v8.16：所有日線圖（個股、台股指數、國際／匯率／BTC）支援雙指捏合縮放、單指拖曳平移、雙擊還原，主圖／成交量／KD 三段同步；縮放最少約20根、最多完整歷史。各分頁上方的系統訊息、資料時間、API 與版本更新都集中在本頁。更新採自動下載＋SHA-256 驗證＋直接開啟系統安裝；Android 系統安裝確認無法由 App 略過。本 App 為資訊整理，非投資建議。</div></section>
+<section class="setsec"><h2>關於</h2><div class="setmsg">Muse看盤 v8.22（versionCode 93）熱更新 v5。熱 v5：修分時圖時間軸標籤重疊（共用抽稀、最多6個）、櫃買分時改鉅亨1分K回補全段（不再只有累積直線）、詳情開啟時點功能列先關詳情再切頁、刪除台指期貨（近月）卡片（台指期資料與詳情保留）。熱 v4：熱更新下載快取修復。熱 v3：刪除股期頁篩選按鈕（全部／外資買賣超／投信買賣超／雙榜／三大同買／大戶訊號／基差異常），主表顯示全部、搜尋排序保留，列內期現價差異常標色保留。v8.22：新增 JS 熱更新（介面層雲端更新、SHA-256 驗證、紅條提示、看門狗自動回滾、設定頁可手動回滾內建版），小改動免裝 APK。v8.21：籌碼選股大戶推估門檻放寬，近三日推估合計偏買／偏賣且至少兩日同向即列出，嚴格三日同向標「連三」、放寬觸發標「三日合計偏買／偏賣」，每列顯示三日推估、合計與同向天數；仍為日K量價CLV推估、非真實分點。v8.20：各功能欄內的子功能欄固定置頂（國際／資訊／選股子分頁、股期搜尋篩選排序、自選排序與分組篩選、大盤類股分頁、籌碼買賣篩選、個股詳情分頁、國際詳情區間列），捲動內容時緊貼頂部功能列下方不捲走。v8.19：功能列「盤勢」改名「選股」，選股頁加子功能欄（技術選股／籌碼選股）；技術選股為原觸發清單與評分，籌碼選股新增外資投信連三同買／同賣（T86／櫃買真實盤後）與大戶連三買／賣（日K量價推估明標，非分點真實資料）；功能列七分頁換適合圖示（大盤走勢、股期K棒、選股靶心、自選星號、資訊報紙、國際地球、設定齒輪）。v8.18：功能列新增「資訊」，晨報與盤後併入資訊頁子功能欄（晨報／盤後），功能列改七分頁；語音切子頁不中斷。v8.17：功能列匯率併入國際，國際頁加子功能欄（主要指數／匯率／美股／日股）；美股 Finnhub 自填金鑰即時、無金鑰 Yahoo 延遲約15分，日股 Naver 延遲約15分（非即時）／Yahoo 備援，皆可搜尋新增自選。v8.16：所有日線圖（個股、台股指數、國際／匯率／BTC）支援雙指捏合縮放、單指拖曳平移、雙擊還原，主圖／成交量／KD 三段同步；縮放最少約20根、最多完整歷史。各分頁上方的系統訊息、資料時間、API 與版本更新都集中在本頁。更新採自動下載＋SHA-256 驗證＋直接開啟系統安裝；Android 系統安裝確認無法由 App 略過。本 App 為資訊整理，非投資建議。</div></section>
 </div>
 
 <script>
@@ -1038,12 +1038,6 @@ header{z-index:30}
 })();
 </script>
 <div id="view-futures" style="display:none">
-
-<div class="card" id="txcard" style="cursor:pointer" title="點看台指期貨詳情">
-  <h2>台指期貨（近月）<span style="font-size:11px;color:#94a3b8;font-weight:400">　點卡片看詳情</span></h2>
-  <div id="txbody">載入中…</div>
-</div>
-
 
 <div id="t86bar">法人 T86：檢查中…</div>
 <div class="datastamp" id="stamp-futures"></div>
@@ -2923,19 +2917,6 @@ function pinIndex(r){
     if(w.name&&r.name.startsWith(w.name))return i;}
   return -1;
 }
-function renderTx(){
-  const el=$("#txbody");
-  if(!txDay){el.textContent="無資料";return;}
-  const line=(label,t)=>t?`<div class="txrow"><span class="txmeta">${label}</span>
-    <span class="txprice ${cls(t.diff)}">${fmt(t.price,0)}</span>
-    <span class="${cls(t.diff)}">${t.diff>0?"+":""}${fmt(t.diff,0)}（${t.rate>0?"+":""}${fmt(t.rate,2)}%）</span>
-    <span class="txmeta">量 ${fmtInt(t.fvol)} 口・${fmtDate(t.date)} ${t.time?t.time.slice(0,2)+":"+t.time.slice(2,4):""}</span></div>`:"";
-  el.innerHTML=line("日盤",txDay)+(txNight&&txNight.price?line("夜盤",txNight):"");
-  {const q=stockQuotes.t00;const b=basisInfo(txDay.price,q?q.price:null,true);
-   if(b)el.innerHTML+='<div class="txmeta">加權指數 '+fmt(q.price,0)
-     +'・期現價差 <span class="'+(b.level===2?"basis-strong":b.level===1?"basis-warn":cls(b.diff))+'">'
-     +basisText(b,0)+'</span>（|價差|≥0.3% 黃、≥0.6% 紅）</div>';}
-}
 function render(forceFull){
   const detailOpen=$("#detail")&&$("#detail").style.display==="block";
   if(!forceFull&&!detailOpen&&typeof curTab!=="undefined"){
@@ -2943,7 +2924,6 @@ function render(forceFull){
     if(curTab==="market"){maybeRenderMarket();return;}
     if(curTab!=="futures")return; // hidden table: skip sort + 60-row DOM rebuild
   }
-  renderTx();
   if(forceFull||typeof curTab==="undefined"||curTab==="watch")renderWatch();
   if(forceFull||typeof curTab==="undefined"||curTab==="market")maybeRenderMarket();
   if(!forceFull&&typeof curTab!=="undefined"&&curTab!=="futures")return;
@@ -5520,7 +5500,6 @@ $("#tbody").addEventListener("click",e=>{
   const tr=e.target.closest("tr[data-spot]");if(!tr)return;
   openDetail(tr.dataset.spot,tr.dataset.prefix);
 });
-$("#txcard").addEventListener("click",()=>openDetail("","TXF"));
 $("#watch-list").addEventListener("click",e=>{
   if(e.target.closest("[data-act]")||e.target.closest("button")||e.target.closest("select")||e.target.closest("input"))return;
   const row=e.target.closest(".wrow[data-code]");if(!row)return;
@@ -5534,7 +5513,7 @@ try{
   try{const ic=JSON.parse(localStorage.getItem("instCache_v1")||"null");
     if(ic&&ic.inst)applyInstitutional(ic);}catch(e){}
   restoreSqCache();applyStockQuotes();
-  if(rows.length||sqCacheTs){renderTx();renderWatch();
+  if(rows.length||sqCacheTs){renderWatch();
     $("#status").textContent="快取 "+tpHMS(cacheTs||sqCacheTs)+"・更新中…";updateStamps();}
 }catch(e){}
 loadAll();
