@@ -1,8 +1,8 @@
 {
- "versionCode": 91,
- "versionName": "8.20",
- "apk_url": "https://muse.ai/files/1435168729690621/29792059800423408/lz5o6a8yp8lclmygz2vlxszu/fa-ren-chou-ma.apk",
- "sha256": "9d11460be1b8e33dab5c49771aadf77cc989401deb467bf999f7af5609c5dd66",
- "expires_at": "2026-12-28T00:28:13+08:00",
- "changelog": "v8.20：各功能欄內的子功能欄固定置頂（國際／資訊／選股子分頁、股期搜尋篩選排序、自選排序與分組篩選、大盤類股分頁、籌碼買賣篩選、個股詳情分頁、國際詳情區間列），捲動內容時緊貼頂部功能列下方不捲走"
+ "versionCode": 92,
+ "versionName": "8.21",
+ "apk_url": "https://muse.ai/files/1435168729690621/1035862606246313/35xp9e1jsn0v5xdomggwf3cb/fa-ren-chou-ma.apk",
+ "sha256": "d4449b7b4eb322792e83eb3e9c3914cc7e60a1e72a1fac8a6c6ccb44dade7cc8",
+ "expires_at": "2026-12-28T17:17:36+08:00",
+ "changelog": "v8.21：籌碼選股大戶推估門檻放寬，近三日推估合計偏買／偏賣且至少兩日同向即列出，嚴格三日同向標「連三」、放寬觸發標「三日合計偏買／偏賣」，每列顯示三日推估、合計與同向天數；仍為日K量價CLV推估、非真實分點"
 }
