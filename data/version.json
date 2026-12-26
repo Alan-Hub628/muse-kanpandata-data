@@ -1,8 +1,10 @@
 {
- "versionCode": 94,
- "versionName": "8.23",
- "apk_url": "https://muse.ai/files/1435168729690621/1442035849003294/y2d4l6pj8wvp21tfgiijgsbm/fa-ren-chou-ma.apk",
- "sha256": "695131e4c73ef888cf05be522a4429c3e5781c8ddf8c2fb04b5c2f8d28cff1ed",
- "expires_at": "2026-12-28T18:10:04+08:00",
- "changelog": "v8.23：修熱更新/版本檢查失敗（原生橋接並行抓 jsDelivr/raw、GitHub API 只備援限流冷卻、顯示實際錯誤）；含熱v8全部修復。覆蓋安裝保留自選/警示/金鑰。"
+ "versionCode": 95,
+ "versionName": "8.24",
+ "apk_url": "https://muse.ai/files/1435168729690621/2333179677239758/nucb2wojs4hhzz40bwf5ph97/fa-ren-chou-ma.apk",
+ "sha256": "23af17c1f5d85db7883d7aea5ec461684aa66800afa25a0077df1e35101e9959",
+ "size": 6592397,
+ "sig": "0ee5fad5dc38eacf1546dcd4acb41ce4fd16f906010f78b738bf7a6263f6f9943790cb92987296d291dc0ddd937072b9ed5ec6a41a2b30c56e5d4f915b7c3108",
+ "changelog": "安全修復：取消熱更新改冷更新通知、白名單驗證、金鑰加密儲存",
+ "expires_at": "2026-12-29T01:16:13+08:00"
 }
