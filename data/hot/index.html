@@ -764,7 +764,7 @@ header{z-index:30}
 <div class="setstatus" id="finnhub-status" role="status">Finnhub金鑰狀態載入中…</div></div></section>
 <section class="setsec"><h2>雲端K線加速</h2><div class="setcard"><h3>CDN＋自選預抓</h3><p>歷史日K優先走 jsDelivr CDN，CDN 失敗或資料明顯過舊時自動退回 GitHub raw；舊資料不會覆蓋本機較新K線。啟動／回前景閒置時，背景預抓自選股、置頂股期標的與常用指數（加權／櫃買／電子／金融／BTC／國際主要）的雲端K線存本機，點詳情先秒顯示、再背景補最新。預抓並行上限 2 檔、同一檔 6 小時內不重抓（雲端有更新才補），失敗靜默退避，不影響即時報價。</p><div class="setrow"><label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="prefetch-kline" checked> 預抓自選K線</label><button type="button" data-noswipe class="setbtn alt" id="prefetch-now">立即預抓</button></div><div class="setstatus" id="prefetch-status" role="status">預抓狀態載入中…</div></div></section>
 <section class="setsec"><h2>快取備份</h2><div class="setcard"><h3>匯出／匯入備份檔</h3><p>匯出包含自選股與分組排序、警示、功能列順序、字體大小、大戶門檻、自動更新開關與其他本機快取／設定。<b>不含富果／Finnhub 金鑰，也不含任何 token／密碼</b>（匯出前自動過濾）。匯出會開啟系統存檔選單，請選 <b>Google Drive</b> 存到你自己的雲端（也可存手機下載資料夾）；不需在 App 內登入帳號。還原時按「匯入還原」，從 Drive／檔案選備份檔即可。</p><div class="setrow"><button type="button" data-noswipe class="setbtn" id="backup-export" onclick="window.__backupUI&&__backupUI.exportBackup()">匯出備份檔（存我的雲端）</button><button type="button" data-noswipe class="setbtn alt" id="backup-import" onclick="window.__backupUI&&__backupUI.importBackup()">匯入還原</button><input type="file" id="backup-file" accept=".json,application/json" style="display:none"></div><div class="setstatus" id="backup-status" role="status">尚未匯出。匯入還原不會覆蓋手機現有金鑰。</div></div></section>
-<section class="setsec"><h2>關於</h2><div class="setmsg">Muse看盤 v8.22（versionCode 93）熱更新 v3。熱 v3：刪除股期頁篩選按鈕（全部／外資買賣超／投信買賣超／雙榜／三大同買／大戶訊號／基差異常），主表顯示全部、搜尋排序保留，列內期現價差異常標色保留。v8.22：新增 JS 熱更新（介面層雲端更新、SHA-256 驗證、紅條提示、看門狗自動回滾、設定頁可手動回滾內建版），小改動免裝 APK。v8.21：籌碼選股大戶推估門檻放寬，近三日推估合計偏買／偏賣且至少兩日同向即列出，嚴格三日同向標「連三」、放寬觸發標「三日合計偏買／偏賣」，每列顯示三日推估、合計與同向天數；仍為日K量價CLV推估、非真實分點。v8.20：各功能欄內的子功能欄固定置頂（國際／資訊／選股子分頁、股期搜尋篩選排序、自選排序與分組篩選、大盤類股分頁、籌碼買賣篩選、個股詳情分頁、國際詳情區間列），捲動內容時緊貼頂部功能列下方不捲走。v8.19：功能列「盤勢」改名「選股」，選股頁加子功能欄（技術選股／籌碼選股）；技術選股為原觸發清單與評分，籌碼選股新增外資投信連三同買／同賣（T86／櫃買真實盤後）與大戶連三買／賣（日K量價推估明標，非分點真實資料）；功能列七分頁換適合圖示（大盤走勢、股期K棒、選股靶心、自選星號、資訊報紙、國際地球、設定齒輪）。v8.18：功能列新增「資訊」，晨報與盤後併入資訊頁子功能欄（晨報／盤後），功能列改七分頁；語音切子頁不中斷。v8.17：功能列匯率併入國際，國際頁加子功能欄（主要指數／匯率／美股／日股）；美股 Finnhub 自填金鑰即時、無金鑰 Yahoo 延遲約15分，日股 Naver 延遲約15分（非即時）／Yahoo 備援，皆可搜尋新增自選。v8.16：所有日線圖（個股、台股指數、國際／匯率／BTC）支援雙指捏合縮放、單指拖曳平移、雙擊還原，主圖／成交量／KD 三段同步；縮放最少約20根、最多完整歷史。各分頁上方的系統訊息、資料時間、API 與版本更新都集中在本頁。更新採自動下載＋SHA-256 驗證＋直接開啟系統安裝；Android 系統安裝確認無法由 App 略過。本 App 為資訊整理，非投資建議。</div></section>
+<section class="setsec"><h2>關於</h2><div class="setmsg">Muse看盤 v8.22（versionCode 93）熱更新 v5。熱 v5：修分時圖時間軸標籤重疊（共用抽稀、最多6個）、櫃買分時改鉅亨1分K回補全段（不再只有累積直線）、詳情開啟時點功能列先關詳情再切頁。熱 v4：熱更新下載快取修復。熱 v3：刪除股期頁篩選按鈕（全部／外資買賣超／投信買賣超／雙榜／三大同買／大戶訊號／基差異常），主表顯示全部、搜尋排序保留，列內期現價差異常標色保留。v8.22：新增 JS 熱更新（介面層雲端更新、SHA-256 驗證、紅條提示、看門狗自動回滾、設定頁可手動回滾內建版），小改動免裝 APK。v8.21：籌碼選股大戶推估門檻放寬，近三日推估合計偏買／偏賣且至少兩日同向即列出，嚴格三日同向標「連三」、放寬觸發標「三日合計偏買／偏賣」，每列顯示三日推估、合計與同向天數；仍為日K量價CLV推估、非真實分點。v8.20：各功能欄內的子功能欄固定置頂（國際／資訊／選股子分頁、股期搜尋篩選排序、自選排序與分組篩選、大盤類股分頁、籌碼買賣篩選、個股詳情分頁、國際詳情區間列），捲動內容時緊貼頂部功能列下方不捲走。v8.19：功能列「盤勢」改名「選股」，選股頁加子功能欄（技術選股／籌碼選股）；技術選股為原觸發清單與評分，籌碼選股新增外資投信連三同買／同賣（T86／櫃買真實盤後）與大戶連三買／賣（日K量價推估明標，非分點真實資料）；功能列七分頁換適合圖示（大盤走勢、股期K棒、選股靶心、自選星號、資訊報紙、國際地球、設定齒輪）。v8.18：功能列新增「資訊」，晨報與盤後併入資訊頁子功能欄（晨報／盤後），功能列改七分頁；語音切子頁不中斷。v8.17：功能列匯率併入國際，國際頁加子功能欄（主要指數／匯率／美股／日股）；美股 Finnhub 自填金鑰即時、無金鑰 Yahoo 延遲約15分，日股 Naver 延遲約15分（非即時）／Yahoo 備援，皆可搜尋新增自選。v8.16：所有日線圖（個股、台股指數、國際／匯率／BTC）支援雙指捏合縮放、單指拖曳平移、雙擊還原，主圖／成交量／KD 三段同步；縮放最少約20根、最多完整歷史。各分頁上方的系統訊息、資料時間、API 與版本更新都集中在本頁。更新採自動下載＋SHA-256 驗證＋直接開啟系統安裝；Android 系統安裝確認無法由 App 略過。本 App 為資訊整理，非投資建議。</div></section>
 </div>
 
 <script>
@@ -1189,7 +1189,7 @@ header{z-index:30}
 <section class="dpsec"><div class="dpsechead"><h2>類股成交金額比重分佈</h2><span></span></div><div id="dp-amount-body"><div class="dpempty">載入中…</div></div></section>
 <section class="dpsec"><div class="dpsechead"><h2>個股漲跌分佈</h2><span></span></div><div id="dp-dist-body"><div class="dpempty">載入中…</div></div></section>
 <div id="dp-tables"></div>
-<details class="collapse" data-collapse="說明"><summary>說明／資料來源</summary><div class="txmeta">大盤分頁仿照參考畫面格式製作，未抄襲商標或資產。加權／櫃買：證交所 MIS，夜間無成交價時顯示最近交易日收盤（Yahoo 備援、標日期）；台股電子盤＝臺指期電子盤交易時段（非電子類股指數期貨）：期交所 MIS 日夜盤（夜盤 15:00–05:00，即時走勢約每2–3秒累積並保存在手機、重開保留，鉅亨1分鐘回補全夜盤、期交所即時尾段，回補失敗才僅顯示App累積）；加權／櫃買：Yahoo 1分K回補（延遲約15分鐘）＋證交所 MIS 即時尾段（約每5秒）；美股指數：Yahoo Finance，延遲約15分鐘非即時；類股／個股分佈、三大法人金額、融資券、期貨未平倉為盤後公布並標日期，抓不到標「待補」不編造。本 App 為資訊整理，非投資建議。</div></details>
+<details class="collapse" data-collapse="說明"><summary>說明／資料來源</summary><div class="txmeta">大盤分頁仿照參考畫面格式製作，未抄襲商標或資產。加權／櫃買：證交所 MIS，夜間無成交價時顯示最近交易日收盤（Yahoo 備援、標日期）；台股電子盤＝臺指期電子盤交易時段（非電子類股指數期貨）：期交所 MIS 日夜盤（夜盤 15:00–05:00，即時走勢約每2–3秒累積並保存在手機、重開保留，鉅亨1分鐘回補全夜盤、期交所即時尾段，回補失敗才僅顯示App累積）；加權：Yahoo 1分K回補（延遲約15分鐘）＋證交所 MIS 即時尾段（約每5秒）；櫃買：鉅亨櫃買指數1分K回補（量為成交金額）＋證交所 MIS 即時尾段，回補失敗才僅顯示App累積；美股指數：Yahoo Finance，延遲約15分鐘非即時；類股／個股分佈、三大法人金額、融資券、期貨未平倉為盤後公布並標日期，抓不到標「待補」不編造。本 App 為資訊整理，非投資建議。</div></details>
 </div>
 <div id="view-intl" style="display:none">
 <div class="datastamp" id="stamp-intl"></div>
@@ -2394,6 +2394,38 @@ function renderTwTicks(pts){
   el.innerHTML=tickPanelHtml(rows.slice(-24).reverse(),2,"逐筆明細（張）",
     "分鐘推估・非交易所逐筆");
 }
+// hot v5 共用時間軸抽稀：所有分時/K線圖 x 軸標籤依圖寬抽稀，最多 6 個，
+// 相鄰標籤中心距至少 minGap px（HH:MM 預設 46），首尾保留、太擠時先丟
+// 尾端前一個（如窄螢幕 13:00 與 13:30 重疊時丟 13:00）。
+function thinAxisLabels(items,pw,minGap){
+  const list=(items||[]).filter(x=>x&&x.label!=null&&isFinite(x.x));
+  if(list.length<=2)return list;
+  const gap=minGap||46;
+  const maxN=Math.max(2,Math.min(6,Math.floor(Math.max(0,pw)/gap)+1));
+  let out;
+  if(list.length<=maxN)out=list.slice();
+  else{const idx=[];for(let i=0;i<maxN;i++)idx.push(Math.round(i*(list.length-1)/(maxN-1)));
+    out=[...new Set(idx)].map(i=>list[i]);}
+  const kept=[];
+  for(const it of out){
+    if(kept.length&&it.x-kept[kept.length-1].x<gap){
+      if(it===out[out.length-1]&&kept.length>1)kept.pop();else continue;}
+    kept.push(it);}
+  return kept;
+}
+function drawAxisLabels(ctx,items,y,left,right){
+  ctx.textAlign="center";
+  for(const it of items){
+    const w=ctx.measureText?ctx.measureText(it.label).width:30;
+    const x=Math.max(left+w/2,Math.min(right-w/2,it.x));
+    ctx.fillText(it.label,x,y);}
+  ctx.textAlign="left";
+}
+// 台股分時固定刻度 09:00..13:30，X 為「09:00 起分鐘數 -> px」
+function twSessionAxisItems(X){
+  return [[0,"09:00"],[60,"10:00"],[120,"11:00"],[180,"12:00"],[240,"13:00"],[270,"13:30"]]
+    .map(([m,label])=>({x:X(m),label}));
+}
 function drawIntraday(){
   const cv=$("#intraday-chart");if(!cv||!kCode)return;
   if($("#intraday-section").style.display==="none")return;
@@ -2449,9 +2481,9 @@ function drawIntraday(){
   // time grid
   for(let h=9;h<=13;h++){const m=(h-9)*60;
     ctx.strokeStyle="#1e293b";ctx.beginPath();
-    ctx.moveTo(X(m),padT);ctx.lineTo(X(m),padT+ph+volH+6);ctx.stroke();
-    ctx.fillStyle="#94a3b8";ctx.fillText(String(h).padStart(2,"0"),Math.min(X(m),padL+pw-16),H-5);}
-  ctx.fillText("13:30",padL+pw-30,H-5);
+    ctx.moveTo(X(m),padT);ctx.lineTo(X(m),padT+ph+volH+6);ctx.stroke();}
+  ctx.fillStyle="#94a3b8";
+  drawAxisLabels(ctx,thinAxisLabels(twSessionAxisItems(X),pw),H-5,padL,padL+pw);
   if(!pts.length||prevClose==null){
     ctx.fillStyle="#94a3b8";ctx.font="14px sans-serif";
     ctx.fillText(pts.length?"昨收資料未取得，無法繪製分時":"分時資料載入中…",padL+10,padT+30);
@@ -3304,7 +3336,21 @@ document.querySelectorAll("[data-infosub]").forEach(b=>
 [["#digest-player","#pm-player"],["#pm-player","#digest-player"]].forEach(([a,b])=>{
   const pa=$(a),pb=$(b);
   if(pa&&pb)pa.addEventListener("play",()=>{if(!pb.paused)pb.pause();});});
+// hot v5：詳情 overlay（#view-quote z50 蓋在頁面上、頂部功能列 z60 可點）
+// 開著時切功能列，必須先關 overlay 再切頁，否則高亮切了內頁不動。
+function closeAllOverlays(){
+  const hide=(id,fn)=>{const e=document.getElementById(id);
+    if(e&&getComputedStyle(e).display!=="none"){
+      try{if(typeof fn==="function")fn();else e.style.display="none";}
+      catch(_){e.style.display="none";}}};
+  hide("view-news",typeof closeNewsReader==="function"?closeNewsReader:null);
+  hide("view-dpdetail",typeof closeDpDetail==="function"?closeDpDetail:null);
+  hide("detail",typeof closeDetail==="function"?closeDetail:null);
+  hide("view-quote",typeof closeQuote==="function"?closeQuote:null);
+  document.body.style.overflow="";
+}
 function switchTab(which,fromBack){
+  closeAllOverlays();
   // 舊分頁名相容：晨報/盤後改進資訊子頁，匯率改進國際子頁
   let pendingInfoSub=null,pendingIntlSub=null;
   if(which==="digest"||which==="postmarket"){pendingInfoSub=which;which="info";}
@@ -4828,9 +4874,8 @@ function drawK(){
     kdl.textContent=kd.K[li]!=null?"K "+fmt(kd.K[li],1)+"・D "+fmt(kd.D[li],1):"KD 資料不足";}
   // date labels
   ctx.fillStyle="#94a3b8";
-  const step=Math.max(1,Math.ceil(vCount/4));
-  for(let i=vStart;i<vEnd;i+=step){
-    const t=kData[i].date.slice(5);ctx.fillText(t,Math.min(X(i)-14,padL+pw-30),H-6);}
+  const dateItems=[];for(let i=vStart;i<vEnd;i++)dateItems.push({x:X(i),label:kData[i].date.slice(5)});
+  drawAxisLabels(ctx,thinAxisLabels(dateItems,pw,52),H-6,padL,padL+pw);
   // crosshair
   if(kSel>=vStart&&kSel<vEnd&&kData[kSel]){const x=X(kSel);
     ctx.strokeStyle="#fbbf24";ctx.setLineDash([4,3]);
@@ -5088,9 +5133,7 @@ function renderWhaleDetail(code){
   panel(retPts,retTop,retH,"散戶累積（"+unitLab+"）");
   // time axis 09..13
   ctx.fillStyle="#94a3b8";
-  for(let h=9;h<=13;h++){const m=(h-9)*60;
-    ctx.fillText(String(h).padStart(2,"0"),Math.min(X(m),padL+pw-16),H-4);}
-  ctx.fillText("13:30",padL+pw-30,H-4);
+  drawAxisLabels(ctx,thinAxisLabels(twSessionAxisItems(X),pw),H-4,padL,padL+pw);
 }
 
 // ---- 外資/投信買賣超最近五日（上市 T86 / 上櫃 TPEx，逐日抓、快取） ----
@@ -6830,7 +6873,7 @@ async function qFetch(){
 
 // v8.12 台股指數詳情（大盤三卡＋台灣指數列共用詳情頁）
 // 資料源：加權 Yahoo ^TWII 分時/日線（延遲約15分）＋證交所 MIS 現價；
-// 櫃買 MIS o00 分時累積＋櫃買中心 tpex_index 日 OHLC（當月，本機累積跨月）；
+// 櫃買 鉅亨 OTC01 1分K回補＋MIS o00 即時尾段（失敗退本機累積）＋櫃買中心 tpex_index 日 OHLC；
 // 電子/金融 MIS t13/t17 分時累積＋證交所 MI_INDEX(IND) 逐日收盤（近45交易日）；
 // 台指期 鉅亨1分K＋期交所即時尾段，日線為本機累積（公開歷史源未取得，明示）。
 function twAvg(bars){let pv=0,vv=0,ps=0;bars.forEach((b,i)=>{const v=Math.max(0,b.v||0);
@@ -6892,6 +6935,43 @@ function twIntradayBars(key,quote){
           {t:Date.now(),c:quote.price,h:quote.hi,l:quote.lo,v:quote.vol||0}];
   }
   return {bars,win:w};}
+// hot v5 櫃買分時回補：鉅亨 TWS:OTC01:INDEX 1分K（2026-12-26 實測：
+// 最近交易日 268 根、09:00–13:30、量為成交金額元、含 vwap；Yahoo ^TWOII
+// 已 404）。取最近交易日全段，MIS 即時點補尾段；失敗由呼叫端退回本機累積。
+let cnyesOtcCache={at:0,data:null},cnyesOtcPromise=null;
+async function cnyesOtcIntraday(){
+  if(cnyesOtcCache.data&&Date.now()-cnyesOtcCache.at<45000)return cnyesOtcCache.data;
+  if(cnyesOtcPromise)return cnyesOtcPromise;
+  cnyesOtcPromise=(async()=>{
+    try{
+      const now=Date.now(),from=Math.floor((now-12*86400000)/1000),to=Math.floor(now/1000)+60;
+      const r=await jfetch("https://ws.api.cnyes.com/ws/api/v1/charting/history?resolution=1&symbol="
+        +encodeURIComponent("TWS:OTC01:INDEX")+"&from="+from+"&to="+to,
+        "GET","","https://www.cnyes.com/");
+      const dd=r&&r.data;
+      if(!dd||!Array.isArray(dd.t)||!dd.t.length)throw new Error("鉅亨櫃買無資料");
+      const tpMin=t=>{const d=new Date(t+8*3600000);return d.getUTCHours()*60+d.getUTCMinutes();};
+      const dateOf=t=>{const d=new Date(t+8*3600000);
+        return d.getUTCFullYear()+"-"+String(d.getUTCMonth()+1).padStart(2,"0")
+          +"-"+String(d.getUTCDate()).padStart(2,"0");};
+      const all=dd.t.map((t,i)=>({t:t*1000,o:dd.o[i],h:dd.h[i],l:dd.l[i],c:dd.c[i],
+          v:dd.v[i]||0,avg:dd.vwap?dd.vwap[i]:null}))
+        .filter(b=>b.c!=null&&tpMin(b.t)>=540&&tpMin(b.t)<=810)
+        .sort((a,b)=>a.t-b.t);
+      if(!all.length)throw new Error("鉅亨櫃買無交易時段資料");
+      const tradeDate=dateOf(all[all.length-1].t);
+      const prior=all.filter(b=>dateOf(b.t)!==tradeDate);
+      const bars=all.filter(b=>dateOf(b.t)===tradeDate);
+      const sessionStart=bars[0].t-(tpMin(bars[0].t)-540)*60000;
+      const data={bars,tradeDate,prev:prior.length?prior[prior.length-1].c:null,
+        sessionStart,sessionEnd:sessionStart+270*60000};
+      cnyesOtcCache={at:Date.now(),data};
+      srcDiag("鉅亨櫃買分時",true,bars.length+" 根・"+tradeDate);
+      return data;
+    }catch(e){srcDiag("鉅亨櫃買分時",false,(e&&e.message)||"連線失敗");throw e;}
+  })().finally(()=>{cnyesOtcPromise=null;});
+  return cnyesOtcPromise;
+}
 async function twIdxFetch(key,range){
   if(key==="t00"){
     const d=await qFetchSym("^TWII",range);
@@ -6905,13 +6985,34 @@ async function twIdxFetch(key,range){
   if(key==="o00"){
     const q=await twMisFetch("o00");
     if(range==="1d"){
-      const {bars,win}=twIntradayBars("o00",q);
-      if(!bars.length)throw new Error("櫃買分時待補（MIS未取得）");
-      twAvg(bars);
-      return {bars,price:q?q.price:bars[bars.length-1].c,prev:q?q.prev:null,
-        open:q?q.open:null,hi:q?q.hi:null,lo:q?q.lo:null,vol:q?q.vol:null,
-        sessionStart:win?win.start:null,sessionEnd:win?win.end:null,tz:"Asia/Taipei",
-        srcNote:"證交所MIS o00 即時累積分時（Yahoo櫃買代號失效、無回補，App開啟期間累積）",fetchedAt:Date.now()};}
+      try{
+        const d=await cnyesOtcIntraday();
+        const lastT=d.bars.length?d.bars[d.bars.length-1].t:0;
+        const tail=(typeof dpLiveBars==="function")
+          ?dpLiveBars("o00").filter(b=>b.t>lastT&&b.t>=d.sessionStart&&b.t<=d.sessionEnd+60000)
+            .map(b=>({...b,v:0})):[];
+        const bars=[...d.bars,...tail];
+        twAvg(bars);
+        const hi=Math.max(...bars.map(b=>b.h!=null?b.h:b.c)),
+              lo=Math.min(...bars.map(b=>b.l!=null?b.l:b.c));
+        return {bars,price:q&&q.price!=null?q.price:bars[bars.length-1].c,
+          prev:q&&q.prev!=null?q.prev:d.prev,
+          open:q&&q.open!=null?q.open:(bars[0].o!=null?bars[0].o:bars[0].c),
+          hi:q&&q.hi!=null?q.hi:hi,lo:q&&q.lo!=null?q.lo:lo,vol:q?q.vol:null,
+          sessionStart:d.sessionStart,sessionEnd:d.sessionEnd,tz:"Asia/Taipei",
+          tradeDate:d.tradeDate,
+          srcNote:"鉅亨櫃買指數1分K回補（量為成交金額）＋證交所MIS o00即時尾段・交易日 "+d.tradeDate,
+          fetchedAt:Date.now()};
+      }catch(e){
+        const {bars,win}=twIntradayBars("o00",q);
+        if(!bars.length)throw new Error("櫃買分時待補（鉅亨/MIS未取得）");
+        twAvg(bars);
+        return {bars,price:q?q.price:bars[bars.length-1].c,prev:q?q.prev:null,
+          open:q?q.open:null,hi:q?q.hi:null,lo:q?q.lo:null,vol:q?q.vol:null,
+          sessionStart:win?win.start:null,sessionEnd:win?win.end:null,tz:"Asia/Taipei",
+          srcNote:"鉅亨回補失敗（"+((e&&e.message)||e)+"），僅證交所MIS o00即時累積（App開啟期間累積、跨重開保留）",
+          fetchedAt:Date.now()};
+      }}
     const d=await jfetch("https://www.tpex.org.tw/openapi/v1/tpex_index");
     const fresh=(d||[]).filter(r=>/^\d{8}$/.test(String(r.Date||""))&&num(r.Close)!=null)
       .map(r=>({t:new Date(+r.Date.slice(0,4),+r.Date.slice(4,6)-1,+r.Date.slice(6,8),13,30).getTime(),
@@ -7179,12 +7280,18 @@ function drawQuote(hi,lo,base,vis){
     if(base){const pc=(v/base-1)*100;ctx.textAlign="left";
       ctx.fillText((pc>0?"+":"")+fmt(pc,2)+"%",L+pw+4,Math.max(T+8,Math.min(T+ph-2,y+3)));}}
   ctx.fillStyle="#9ca3af";
-  if(indexIntra){for(let g=0;g<=2;g++){const tt=t0+(t1-t0)*g/2,x=L+pw*g/2;
-      ctx.textAlign=g===0?"left":g===2?"right":"center";ctx.fillText(qTzTime(tt,qData.tz),x,H-6);}}
-  else{[0,Math.floor(bars.length/2),bars.length-1].forEach((i,g)=>{
-      ctx.textAlign=g===0?"left":g===2?"right":"center";
-      ctx.fillText(qFmtT(bars[i].t),g===0?L:g===2?L+pw:X(i),H-6);});}
-  ctx.textAlign="left";
+  if(indexIntra){
+    const items=[{x:L,label:qTzTime(t0,qData.tz)}];
+    const hourMs=3600000,firstHour=Math.ceil((t0+1)/hourMs)*hourMs;
+    for(let tt=firstHour;tt<t1;tt+=hourMs)
+      items.push({x:L+pw*(tt-t0)/Math.max(1,t1-t0),label:qTzTime(tt,qData.tz)});
+    items.push({x:L+pw,label:qTzTime(t1,qData.tz)});
+    drawAxisLabels(ctx,thinAxisLabels(
+      items.filter((it,i)=>i===0||it.label!==items[i-1].label),pw),H-6,L,L+pw);
+  }else{
+    const items=bars.map((b,i)=>({x:X(i),label:qFmtT(b.t)}));
+    drawAxisLabels(ctx,thinAxisLabels(items,pw,qRange==="5d"?76:52),H-6,L,L+pw);
+  }
   if(qRange==="1d"&&base!=null){ctx.strokeStyle="#d97706";ctx.setLineDash([5,4]);ctx.lineWidth=1;
     ctx.beginPath();ctx.moveTo(L,Y(base));ctx.lineTo(L+pw,Y(base));ctx.stroke();ctx.setLineDash([]);}
   if(qMode!=="k"){
@@ -7581,6 +7688,31 @@ async function dpLoadChart(force){
         +((dpChart.exf&&dpChart.exf.cnyesErr)?"・回補失敗（"+dpChart.exf.cnyesErr+"），僅顯示App累積（跨重開保留）":"")};
     dpDrawChart();return;
   }
+  if(dpSel==="o00"){
+    // hot v5：櫃買改鉅亨 OTC01 1分K回補全段＋MIS即時尾段；失敗退本機累積。
+    let bars,note,win=w,basePrev=prev;
+    try{
+      const d=await cnyesOtcIntraday();
+      if(dpSel!=="o00")return;
+      const lastT=d.bars.length?d.bars[d.bars.length-1].t:0;
+      const tail=dpLiveBars("o00")
+        .filter(b=>b.t>lastT&&b.t>=d.sessionStart&&b.t<=d.sessionEnd+60000)
+        .map(b=>({...b,v:0}));
+      bars=[...d.bars,...tail];
+      if(d.tradeDate!==qTzDate(Date.now(),"Asia/Taipei"))
+        win={start:d.sessionStart,end:d.sessionEnd,label:"09:00–13:30"};
+      if(basePrev==null)basePrev=d.prev;
+      note="櫃買走勢：鉅亨櫃買指數1分鐘回補（量為成交金額）＋證交所MIS即時尾段（約每5秒）"
+        +"・最新 "+hm(Date.now())+"・交易日 "+d.tradeDate;
+    }catch(e){
+      if(dpSel!=="o00")return;
+      bars=dpLiveBars("o00");
+      note="櫃買走勢：鉅亨回補失敗（"+((e&&e.message)||e)
+        +"），僅證交所MIS即時累積（App開啟期間累積、跨重開保留）・最新 "+hm(Date.now());
+    }
+    dpChart.o00={...(dpChart.o00||{}),bars,prev:basePrev,win,note};
+    dpDrawChart();return;
+  }
   const sym=dpSel==="t00"?"^TWII":null; // ^TWOII 404 on Yahoo (v7.8)
   const stale=sym&&(!dpYahooAt[dpSel]||Date.now()-dpYahooAt[dpSel]>60000);
   if(force&&stale||!dpChart[dpSel]||stale&&$("#view-dapan").style.display!=="none"){
@@ -7597,7 +7729,7 @@ async function dpLoadChart(force){
   const tail=live.filter(b=>b.t>lastY);
   dpChart[dpSel]={...base,bars:[...yb,...tail],prev:prev!=null?prev:base.yPrev,win:w,
     note:(sym?"Yahoo 1分K回補（延遲約15分鐘）＋證交所MIS即時尾段（約每5秒）"
-      :"櫃買走勢：證交所MIS即時累積（Yahoo櫃買指數代號已失效，無回補）")
+      :"櫃買走勢：證交所MIS即時累積（鉅亨回補未取得）")
       +"・最新 "+hm(Date.now())
       +"・交易日 "+(base.tradeDate||(d&&d.date?fmtDate(d.date):""))+(base.err?"・回補失敗（"+base.err+"），僅顯示即時累積":"")};
   dpDrawChart();
@@ -7629,14 +7761,18 @@ function dpDrawChart(){
   ctx.strokeStyle="#3d3d3d";ctx.lineWidth=1;
   for(let g=0;g<=4;g++){const y=T+ph*g/4;ctx.beginPath();ctx.moveTo(L,y);ctx.lineTo(L+pw,y);ctx.stroke();}
   // hour gridlines + labels (true time axis, e.g. 15..23,0..5 night)
-  ctx.fillStyle="#9ca3af";ctx.textAlign="center";
+  ctx.fillStyle="#9ca3af";
   const hourMs=3600000,firstHour=Math.ceil(t0/hourMs)*hourMs;
-  for(let t=firstHour;t<=t1;t+=hourMs){
+  const hmLabel=t=>new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Taipei",
+    hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date(t)).replace(/^24:/,"00:");
+  const axisItems=[{x:X(t0),label:hmLabel(t0)}];
+  for(let t=firstHour;t<t1;t+=hourMs){
     const x=X(t);ctx.strokeStyle="#333";ctx.beginPath();ctx.moveTo(x,T);ctx.lineTo(x,T+ph+volH+6);ctx.stroke();
-    const hr=+new Date(t).toLocaleString("en-US",{timeZone:"Asia/Taipei",hour:"numeric",hour12:false})%24;
-    if(pw>280||hr%2===0)ctx.fillText(String(hr),x,H-8);
+    axisItems.push({x,label:hmLabel(t)});
   }
-  ctx.textAlign="left";
+  axisItems.push({x:X(t1),label:hmLabel(t1)});
+  drawAxisLabels(ctx,thinAxisLabels(
+    axisItems.filter((it,i)=>i===0||it.label!==axisItems[i-1].label),pw),H-8,L,L+pw);
   // prev-close dashed
   ctx.strokeStyle="#e5e7eb";ctx.setLineDash([4,4]);
   ctx.beginPath();ctx.moveTo(L,Y(prev));ctx.lineTo(L+pw,Y(prev));ctx.stroke();ctx.setLineDash([]);
