@@ -1,9 +1,10 @@
 {
- "versionCode": 9,
- "versionName": "1.8",
+ "versionCode": 10,
+ "versionName": "1.9",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "604f03e0f6baa727592df7b679ea8e025fa0297e6fe252bec00a0a462c7b7714",
- "size": 86912,
- "changelog": "新聞改 App 內閱讀（點標題直接看全文，不跳出）；自動通知更新（橫幅＋系統通知，同版本只通知一次）",
- "publishedAt": "2026-12-27T00:45:57+08:00"
+ "sha256": "4505f53b121cbdf7b81675d60ec87d76984a6b327ed07f4298a32a16e811236a",
+ "size": 91008,
+ "sig": "7ba9a26549a353c8e56b702e5a9f57f6f825f941441e60b2042228f068f311e1ffcecee0e9f3e92a4ae2dfa9f4fe4b0c353b0945ca782eca39ed683a7bb54305",
+ "changelog": "安全修復：取消熱更新改冷更新通知、金鑰加密、新聞SSRF防護",
+ "publishedAt": "2026-12-27T01:17:58+08:00"
 }
