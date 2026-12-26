@@ -1,10 +1,10 @@
 {
- "hotVersion": 3,
+ "hotVersion": 4,
  "minApkVersionCode": 93,
- "jsUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/hot/index.html",
- "cdnUrl": "https://cdn.jsdelivr.net/gh/Alan-Hub628/muse-kanpandata-data@main/data/hot/index.html",
- "sha256": "00a86143736fb3e87fffc4de73bbd865a30baf72960b7f2b796a3fe2d384850d",
- "size": 534268,
- "changelog": "刪除股期頁篩選按鈕，主表顯示全部，搜尋排序保留",
- "publishedAt": "2026-12-26T17:37:06+08:00"
+ "jsUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/hot/index.html?v=4",
+ "cdnUrl": "https://cdn.jsdelivr.net/gh/Alan-Hub628/muse-kanpandata-data@9232b4505f75a2482359a37598fbeb6e40e37a46/data/hot/index.html",
+ "sha256": "686588d58dc5c31fa9849c5ec9ecd070f6190e66e181253437ee4aa3574c29b9",
+ "size": 534815,
+ "changelog": "修熱更新下載快取：cache-bust＋備援來源重試；含刪股期篩選按鈕",
+ "publishedAt": "2026-12-26T17:39:25+08:00"
 }
