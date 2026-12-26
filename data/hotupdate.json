@@ -1,10 +1,10 @@
 {
- "hotVersion": 6,
+ "hotVersion": 7,
  "minApkVersionCode": 93,
- "jsUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/4981586331375da3a4a63697b9c68df162552220/data/hot/index.html",
- "cdnUrl": "https://cdn.jsdelivr.net/gh/Alan-Hub628/muse-kanpandata-data@4981586331375da3a4a63697b9c68df162552220/data/hot/index.html",
- "sha256": "7776dc120b5b76e343cc1d59522bb2c7d382efc1ae400bc265cc9f6129c7e0b8",
- "size": 541076,
- "changelog": "v5同版號重發為v6（已套18:00首版v5者亦會更新）：刪除台指期貨（近月）卡片；修分時時間軸標籤重疊（共用抽稀最多6個）；櫃買分時鉅亨OTC01 1分K回補全段＋MIS尾段；詳情開啟時點功能列先關詳情再切頁",
- "publishedAt": "2026-12-26T18:05:43+08:00"
+ "jsUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/afb51d2ccd67e968c69d00f5415d2e1ba0f2403d/data/hot/index.html",
+ "cdnUrl": "https://cdn.jsdelivr.net/gh/Alan-Hub628/muse-kanpandata-data@afb51d2ccd67e968c69d00f5415d2e1ba0f2403d/data/hot/index.html",
+ "sha256": "dacfd563066c0e06e78b9ec617483c999694a2ac1dc7efcf6023dae6cebfe25d",
+ "size": 540484,
+ "changelog": "修熱更新/版本檢查失敗：改原生橋接抓 jsDelivr/raw、GitHub API 只備援並限流冷卻、顯示實際錯誤",
+ "publishedAt": "2026-12-26T18:09:13+08:00"
 }
