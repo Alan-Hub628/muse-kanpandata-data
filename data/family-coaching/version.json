@@ -1,10 +1,10 @@
 {
- "versionCode": 14,
- "versionName": "1.13",
+ "versionCode": 15,
+ "versionName": "1.14",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "ed418daca604abfe30fd38cbe0d2467639b7917301a532dfc17cb00274976006",
+ "sha256": "aab3f25313111bc42960da8cbc269565de821e8364baa140182aae90281e6337",
  "size": 99200,
- "sig": "041a325e3ec1c60f371593a06b35f3f976339b54f71fd18cfd4f5b3f27cae91edc3e72aa8b2bb0001466e36737a6a2b6431afa9225d9a7df506beb5b8f6a8403",
- "changelog": "v1.13 安全加固：Gemini 改原生層代打，金鑰不進介面 JS，CSP connect-src 收緊為 none（Gemini 第二意見審查後加固）",
- "publishedAt": "2026-12-27T12:44:49+08:00"
+ "sig": "c6a82797d4dd68b01f2f7509fdd07cb2e65de879a1288b4b78b6c93a56022f754f826127b4e87c549216f8a22b28f5cf093947f22017b25cbd603afd51cbb409",
+ "changelog": "v1.14：AI 問答串流顯示（逐段出現，不必等完整回答）、輸出上限 1024 tokens 並關閉思考加速、精簡提示詞；串流中斷保留已收到部分。金鑰仍只在原生層。",
+ "publishedAt": "2026-12-27T13:12:26+08:00"
 }
