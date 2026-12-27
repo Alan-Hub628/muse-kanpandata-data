@@ -1,10 +1,10 @@
 {
- "versionCode": 15,
- "versionName": "1.14",
+ "versionCode": 16,
+ "versionName": "1.15",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "aab3f25313111bc42960da8cbc269565de821e8364baa140182aae90281e6337",
+ "sha256": "de1e1ea9b988ef33c885ba41d7ba5c799108d9bcb4545407c048f44952928172",
  "size": 99200,
- "sig": "c6a82797d4dd68b01f2f7509fdd07cb2e65de879a1288b4b78b6c93a56022f754f826127b4e87c549216f8a22b28f5cf093947f22017b25cbd603afd51cbb409",
- "changelog": "v1.14：AI 問答串流顯示（逐段出現，不必等完整回答）、輸出上限 1024 tokens 並關閉思考加速、精簡提示詞；串流中斷保留已收到部分。金鑰仍只在原生層。",
- "publishedAt": "2026-12-27T13:12:26+08:00"
+ "sig": "ffe804283343641c45c430d113c830169773a77c988f0b264c98e740770692367fc8a6fd69e77ca7e432d876a07d7b877628e5322813677f7976cc5ffee5d206",
+ "changelog": "v1.15 修復導師後台查看按鈕：點查看切換家庭並捲到會談前摘要加提示與目前查看標示",
+ "publishedAt": "2026-12-27T14:34:16+08:00"
 }
