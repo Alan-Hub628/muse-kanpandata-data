@@ -1,10 +1,10 @@
 {
- "versionCode": 13,
- "versionName": "1.12",
+ "versionCode": 14,
+ "versionName": "1.13",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "fb6ec582ad8f42d4708cb57075b8af50f6b1c4d60f4d608d560dd8f680580211",
+ "sha256": "ed418daca604abfe30fd38cbe0d2467639b7917301a532dfc17cb00274976006",
  "size": 99200,
- "sig": "e6178f063c357feb6aed13a59d2e5bf1e10ba1651120a30ddb37828fe119a8dba6b05ea015cb8b1156be097636eb84bedcc7a0b266f77e81665514fc477bbb07",
- "changelog": "v1.12 首頁新增最常見十大問題（分類、長大後心理與行為影響、家長先做什麼）與三級處理分級，可點進 AI 問答預填；衛教資訊非診斷",
- "publishedAt": "2026-12-27T09:43:19+08:00"
+ "sig": "041a325e3ec1c60f371593a06b35f3f976339b54f71fd18cfd4f5b3f27cae91edc3e72aa8b2bb0001466e36737a6a2b6431afa9225d9a7df506beb5b8f6a8403",
+ "changelog": "v1.13 安全加固：Gemini 改原生層代打，金鑰不進介面 JS，CSP connect-src 收緊為 none（Gemini 第二意見審查後加固）",
+ "publishedAt": "2026-12-27T12:44:49+08:00"
 }
