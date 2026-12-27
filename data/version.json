@@ -1,10 +1,10 @@
 {
- "versionCode": 98,
- "versionName": "8.27",
- "apk_url": "https://muse.ai/files/1435168729690621/1172553445623158/108ygptfa29l6rxpnmq1b0bg/fa-ren-chou-ma.apk",
- "sha256": "bb8258ed6889b6f5f2f279d22b63008be9ba4d305d82b8dc8f60a73c5f11c387",
- "size": 6596493,
- "sig": "f917b6d6572cb3637dd99dc8d2258894eef03471d6a44dced6bd8eccdc472632edf57a89e4b50e82747cdef03264c7ab5a19925f146512f8991498dec001ce09",
- "changelog": "v8.27 加速：股期主表與自選增量渲染（只更新變動列/儲存格，未變動不重建），報價渲染節流 600ms 降至約 200ms 並以 rAF 合併；輪詢節奏與來源不變",
- "expires_at": "2026-12-29T13:12:27+08:00"
+ "versionCode": 99,
+ "versionName": "8.28",
+ "apk_url": "https://muse.ai/files/1435168729690621/1409454231130822/h8hd4x97cwh2ynsksrcd9wo7/fa-ren-chou-ma.apk",
+ "sha256": "f5a383ab9422edc7ddd43c9bef480be96edf18bd0e93ab82e4481f35d770545e",
+ "size": 6604685,
+ "sig": "d3017cbba85cab0bc4d26eb74166aa24c8ef5525ebf0330d97fd37995be7c7860b365bf4eb48e01ebf35d1b01eb28c271debd76f063318e6e44cb1de71982202",
+ "changelog": "v8.28 夜盤法人交易淨口＋期交所隔離驗證窗（被 Cloudflare 擋時手動驗證後抓夜盤 CSV）",
+ "expires_at": "2026-12-29T21:00:48+00:00"
 }
