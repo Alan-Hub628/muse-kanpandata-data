@@ -1,10 +1,10 @@
 {
- "versionCode": 11,
- "versionName": "1.10",
+ "versionCode": 12,
+ "versionName": "1.11",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "c1aa2725f32173960afba9c6ce3c0f8aa7d4945afccf476bd1157cb2175858e9",
+ "sha256": "2a9fc415ce8e2b65737cd0b1e6e70440e56ab62212452e0cf605eec9860de275",
  "size": 95104,
- "sig": "ad81e832b7c4e89fcc2834708524d77e36656b241dfe5d1f26214773b1dcb64dbbd176327623baa7a7716ade05403a5872e87cfe73753abc5787ed426e1d6e0a",
- "changelog": "安全修復：XSS escaping 全面補齊、加 CSP、匯入備份欄位驗證",
- "publishedAt": "2026-12-27T09:27:21+08:00"
+ "sig": "db53a6c04f83d6f4a4a44ef4ff78664a1a9dc63af84c08d05b0f4d9794996237f2021bc757c1a4424a0f517af47b5521b6b92a76dc39749599b4a148fbaf2307",
+ "changelog": "v1.11：新聞頁面隱藏上方標題、系統訊息與孩子卡/角色切換，新聞內容直接置頂；其他分頁維持原樣。保留 XSS/CSP 等安全修復，冷更新通知安裝。",
+ "publishedAt": "2026-12-27T09:35:04+08:00"
 }
