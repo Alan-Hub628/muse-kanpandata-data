@@ -1,10 +1,10 @@
 {
- "versionCode": 17,
- "versionName": "1.16",
+ "versionCode": 18,
+ "versionName": "1.17",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "786025ed91dbb853ddb5bd967da9afae61725bc3a80f7fa25d375be0b803b9eb",
- "size": 107392,
- "sig": "a1c535064edc4245d035d2a8649980c435fe92cd0a2ce024f996cd0033e975723e61d86581f0d931b48d46f236cb0c005c2d31b3158cc30ec7a7614732976b0c",
- "changelog": "v1.16 導師後台新增示範模式：100 個案三個月模擬總覽、篩選列表、個案追蹤與輔導方式對照，可開關清除，不影響真實紀錄",
- "publishedAt": "2026-12-27T17:25:24+08:00"
+ "sha256": "f3c15526eab047496f9bd79c073dbf42d916684e30f8ddc6502474df5c3793af",
+ "size": 115584,
+ "sig": "539b744a24050bc13ffbd394d2cd0ac305313d1fb941f36c49b62b2e67749204d5f2169c2d94e5aed5ddb5d259e0d79d8d815cc568de6a92cc0ab829f42a0d02",
+ "changelog": "v1.17 AI 回答詳細分步驟版：家長/孩子步驟、一週練習計畫、觀察指標、引用方法來源；新增分級輔導方式對照（一對一/團體/線上指導/專業轉介）與建議收費表（待營運方確認，非現行收費）",
+ "publishedAt": "2026-12-27T18:02:04+08:00"
 }
