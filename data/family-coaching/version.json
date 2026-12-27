@@ -1,10 +1,10 @@
 {
- "versionCode": 12,
- "versionName": "1.11",
+ "versionCode": 13,
+ "versionName": "1.12",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "2a9fc415ce8e2b65737cd0b1e6e70440e56ab62212452e0cf605eec9860de275",
- "size": 95104,
- "sig": "db53a6c04f83d6f4a4a44ef4ff78664a1a9dc63af84c08d05b0f4d9794996237f2021bc757c1a4424a0f517af47b5521b6b92a76dc39749599b4a148fbaf2307",
- "changelog": "v1.11：新聞頁面隱藏上方標題、系統訊息與孩子卡/角色切換，新聞內容直接置頂；其他分頁維持原樣。保留 XSS/CSP 等安全修復，冷更新通知安裝。",
- "publishedAt": "2026-12-27T09:35:04+08:00"
+ "sha256": "fb6ec582ad8f42d4708cb57075b8af50f6b1c4d60f4d608d560dd8f680580211",
+ "size": 99200,
+ "sig": "e6178f063c357feb6aed13a59d2e5bf1e10ba1651120a30ddb37828fe119a8dba6b05ea015cb8b1156be097636eb84bedcc7a0b266f77e81665514fc477bbb07",
+ "changelog": "v1.12 首頁新增最常見十大問題（分類、長大後心理與行為影響、家長先做什麼）與三級處理分級，可點進 AI 問答預填；衛教資訊非診斷",
+ "publishedAt": "2026-12-27T09:43:19+08:00"
 }
