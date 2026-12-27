@@ -1,10 +1,10 @@
 {
- "versionCode": 10,
- "versionName": "1.9",
+ "versionCode": 11,
+ "versionName": "1.10",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "4505f53b121cbdf7b81675d60ec87d76984a6b327ed07f4298a32a16e811236a",
- "size": 91008,
- "sig": "7ba9a26549a353c8e56b702e5a9f57f6f825f941441e60b2042228f068f311e1ffcecee0e9f3e92a4ae2dfa9f4fe4b0c353b0945ca782eca39ed683a7bb54305",
- "changelog": "安全修復：取消熱更新改冷更新通知、金鑰加密、新聞SSRF防護",
- "publishedAt": "2026-12-27T01:17:58+08:00"
+ "sha256": "c1aa2725f32173960afba9c6ce3c0f8aa7d4945afccf476bd1157cb2175858e9",
+ "size": 95104,
+ "sig": "ad81e832b7c4e89fcc2834708524d77e36656b241dfe5d1f26214773b1dcb64dbbd176327623baa7a7716ade05403a5872e87cfe73753abc5787ed426e1d6e0a",
+ "changelog": "安全修復：XSS escaping 全面補齊、加 CSP、匯入備份欄位驗證",
+ "publishedAt": "2026-12-27T09:27:21+08:00"
 }
