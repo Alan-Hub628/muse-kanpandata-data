@@ -1,10 +1,10 @@
 {
- "versionCode": 97,
- "versionName": "8.26",
- "apk_url": "https://muse.ai/files/1435168729690621/1818880066063940/ky5qyszjqlqjo625m5zp45rs/fa-ren-chou-ma.apk",
- "sha256": "ba39ac2d8f510aac9b3c7417cf6cfe70b808e5c365aba2285446d63b830c61aa",
+ "versionCode": 98,
+ "versionName": "8.27",
+ "apk_url": "https://muse.ai/files/1435168729690621/1172553445623158/108ygptfa29l6rxpnmq1b0bg/fa-ren-chou-ma.apk",
+ "sha256": "bb8258ed6889b6f5f2f279d22b63008be9ba4d305d82b8dc8f60a73c5f11c387",
  "size": 6596493,
- "sig": "d95b81e404011830a9713ec5ec8ef630fa4bc99b6b7c667d550d52179dba5307b727367c3a0d25dfad5de089c537b2d0ee57d4be7943f9a063ba4e7c9efdef07",
- "changelog": "v8.26 安全加固：晨報/盤後與新聞原文連結改 https-only，http 連結只顯示文字不可點（Gemini 第二意見審查後加固）",
- "expires_at": "2026-12-29T12:44:27+08:00"
+ "sig": "f917b6d6572cb3637dd99dc8d2258894eef03471d6a44dced6bd8eccdc472632edf57a89e4b50e82747cdef03264c7ab5a19925f146512f8991498dec001ce09",
+ "changelog": "v8.27 加速：股期主表與自選增量渲染（只更新變動列/儲存格，未變動不重建），報價渲染節流 600ms 降至約 200ms 並以 rAF 合併；輪詢節奏與來源不變",
+ "expires_at": "2026-12-29T13:12:27+08:00"
 }
