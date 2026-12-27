@@ -1,10 +1,10 @@
 {
- "versionCode": 16,
- "versionName": "1.15",
+ "versionCode": 17,
+ "versionName": "1.16",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "de1e1ea9b988ef33c885ba41d7ba5c799108d9bcb4545407c048f44952928172",
- "size": 99200,
- "sig": "ffe804283343641c45c430d113c830169773a77c988f0b264c98e740770692367fc8a6fd69e77ca7e432d876a07d7b877628e5322813677f7976cc5ffee5d206",
- "changelog": "v1.15 修復導師後台查看按鈕：點查看切換家庭並捲到會談前摘要加提示與目前查看標示",
- "publishedAt": "2026-12-27T14:34:16+08:00"
+ "sha256": "786025ed91dbb853ddb5bd967da9afae61725bc3a80f7fa25d375be0b803b9eb",
+ "size": 107392,
+ "sig": "a1c535064edc4245d035d2a8649980c435fe92cd0a2ce024f996cd0033e975723e61d86581f0d931b48d46f236cb0c005c2d31b3158cc30ec7a7614732976b0c",
+ "changelog": "v1.16 導師後台新增示範模式：100 個案三個月模擬總覽、篩選列表、個案追蹤與輔導方式對照，可開關清除，不影響真實紀錄",
+ "publishedAt": "2026-12-27T17:25:24+08:00"
 }
