@@ -1,10 +1,10 @@
 {
- "versionCode": 95,
- "versionName": "8.24",
- "apk_url": "https://muse.ai/files/1435168729690621/2333179677239758/nucb2wojs4hhzz40bwf5ph97/fa-ren-chou-ma.apk",
- "sha256": "23af17c1f5d85db7883d7aea5ec461684aa66800afa25a0077df1e35101e9959",
- "size": 6592397,
- "sig": "0ee5fad5dc38eacf1546dcd4acb41ce4fd16f906010f78b738bf7a6263f6f9943790cb92987296d291dc0ddd937072b9ed5ec6a41a2b30c56e5d4f915b7c3108",
- "changelog": "安全修復：取消熱更新改冷更新通知、白名單驗證、金鑰加密儲存",
- "expires_at": "2026-12-29T01:16:13+08:00"
+ "versionCode": 96,
+ "versionName": "8.25",
+ "apk_url": "https://muse.ai/files/1435168729690621/1418258276957992/qjfutl6xygvdwiahg1auux3l/fa-ren-chou-ma.apk",
+ "sha256": "5d6ddfb6642af38ab11de34e7d57475974c92341dc8f662c99adac7ea3930c8c",
+ "size": 6596493,
+ "sig": "d48d20a5ea025ac6a0955b9661e5d57fa239b8b2b7d4db9bb1ef9595b1b2c73ed5f8ac2061b1e1112da3b7b8b3dc6c935f26e68454d59e7e515efdd29f70e300",
+ "changelog": "安全修復：XSS escaping 全面補齊、加 CSP、更新通知驗章後才顯示",
+ "expires_at": "2026-12-29T09:26:58+08:00"
 }
