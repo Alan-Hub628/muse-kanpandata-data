@@ -1,10 +1,10 @@
 {
- "versionCode": 100,
- "versionName": "8.29",
- "apk_url": "https://muse.ai/files/1435168729690621/4713508955593288/dm8hzif7kdjjscpmoqsnuxds/fa-ren-chou-ma.apk",
- "sha256": "fd333aff7e5835ba833a869dcf4be806ff06ddc0ad8b4cabdc3cf306a331c750",
- "size": 6604685,
- "sig": "da6cbb6120720d74e91220f2402d2bce8c5d2c0bae7716430594239c6bac9c85b5f226532192fce8fde8eb47e7ad75ceac406c89b2a9ed62b2f1d258be87c80d",
- "changelog": "v8.29 夜盤收盤修正：05:00–08:45 空窗與週末顯示夜盤收盤價與全夜盤走勢（標夜盤收盤），日盤開盤自動切換；回補失敗保留上一時段並標示。",
- "expires_at": "2027-01-02T07:02:11+08:00"
+ "versionCode": 101,
+ "versionName": "8.30",
+ "apk_url": "https://muse.ai/files/1435168729690621/2066805997291428/anpuoacd18dv4bsxs0bmkbqg/fa-ren-chou-ma.apk",
+ "sha256": "bb06152d0015d806e56446492ecbc2f7f1c51910338a187be5e25df2b3755f76",
+ "size": 6608781,
+ "sig": "f9556a83892a7638ff223340c290497fc4b17cdbfc88ecfddfea1bcd897f44dc3f22268b67e496418b6b5bc6aebe72c2d15c9b2db5c4c7e3c9ffb3b6897a3204",
+ "changelog": "v8.30：Gemini 合作強化安全性與更新速度（通知/匯出上限、WebView 收緊、更新檢查快取分桶、背景診斷降頻）；含 v8.29 夜盤收盤顯示修正",
+ "expires_at": "2027-01-02T07:09:23+08:00"
 }
