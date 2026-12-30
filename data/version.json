@@ -1,10 +1,10 @@
 {
- "versionCode": 99,
- "versionName": "8.28",
- "apk_url": "https://muse.ai/files/1435168729690621/1409454231130822/h8hd4x97cwh2ynsksrcd9wo7/fa-ren-chou-ma.apk",
- "sha256": "f5a383ab9422edc7ddd43c9bef480be96edf18bd0e93ab82e4481f35d770545e",
+ "versionCode": 100,
+ "versionName": "8.29",
+ "apk_url": "https://muse.ai/files/1435168729690621/4713508955593288/dm8hzif7kdjjscpmoqsnuxds/fa-ren-chou-ma.apk",
+ "sha256": "fd333aff7e5835ba833a869dcf4be806ff06ddc0ad8b4cabdc3cf306a331c750",
  "size": 6604685,
- "sig": "d3017cbba85cab0bc4d26eb74166aa24c8ef5525ebf0330d97fd37995be7c7860b365bf4eb48e01ebf35d1b01eb28c271debd76f063318e6e44cb1de71982202",
- "changelog": "v8.28 夜盤法人交易淨口＋期交所隔離驗證窗（被 Cloudflare 擋時手動驗證後抓夜盤 CSV）",
- "expires_at": "2026-12-29T21:00:48+00:00"
+ "sig": "da6cbb6120720d74e91220f2402d2bce8c5d2c0bae7716430594239c6bac9c85b5f226532192fce8fde8eb47e7ad75ceac406c89b2a9ed62b2f1d258be87c80d",
+ "changelog": "v8.29 夜盤收盤修正：05:00–08:45 空窗與週末顯示夜盤收盤價與全夜盤走勢（標夜盤收盤），日盤開盤自動切換；回補失敗保留上一時段並標示。",
+ "expires_at": "2027-01-02T07:02:11+08:00"
 }
