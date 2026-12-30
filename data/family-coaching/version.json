@@ -1,10 +1,10 @@
 {
- "versionCode": 20,
- "versionName": "1.19",
+ "versionCode": 21,
+ "versionName": "1.20",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "4fc4ce7afa26cbf99ba13081915fe23285046247cc0ba96022c130d80ed62af6",
- "size": 123776,
- "sig": "91cc3a9db2ddfc8e04da9081eaf55804d46d7d72d447a57a1ab382f0b266084913512375c5085deaca9b908831ee36eab6a203e83b6811982fa632a0bf042b03",
- "changelog": "v1.19：100 個模擬個案新增詳細行為與心理傾向/認知偏差（示範模式點開個案可看家庭情境、行為頻率強度、觸發前兆、維持循環、主要/次要偏差傾向、情緒與依附模式、家長偏差、保護因子、三個月軌跡、觀察與升級訊號；模擬資料非真實個案非診斷）；返回鍵先關閉個案詳細再回上一層",
- "publishedAt": "2026-12-31T06:57:45+08:00"
+ "sha256": "617b574904e72160e26dc5cb8393a010d9f32857fa932bc6432467b4206bc331",
+ "size": 131968,
+ "sig": "1cac4ba20828343be2b62404f84fd396e5e0833ec02d2f1af792b55aa070c5f7fcad9d8b39980b5888dbda48d1f71390eaf1c0e36fa08727a4e9832b56f9ae04",
+ "changelog": "v1.20：Gemini 合作強化安全性與更新速度（金鑰/通知/匯出上限、串流下載、平行檢查更新與新聞、AI串流批次），並匯入100個案模擬完整報告至示範模式離線閱讀",
+ "publishedAt": "2026-12-31T07:08:09+08:00"
 }
