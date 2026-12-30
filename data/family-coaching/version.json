@@ -1,10 +1,10 @@
 {
- "versionCode": 18,
- "versionName": "1.17",
+ "versionCode": 19,
+ "versionName": "1.18",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "f3c15526eab047496f9bd79c073dbf42d916684e30f8ddc6502474df5c3793af",
+ "sha256": "0bae82414c513a8e0ae868e0fb8c80cf84048e2749873e822498d2b6fb8cd8dc",
  "size": 115584,
- "sig": "539b744a24050bc13ffbd394d2cd0ac305313d1fb941f36c49b62b2e67749204d5f2169c2d94e5aed5ddb5d259e0d79d8d815cc568de6a92cc0ab829f42a0d02",
- "changelog": "v1.17 AI 回答詳細分步驟版：家長/孩子步驟、一週練習計畫、觀察指標、引用方法來源；新增分級輔導方式對照（一對一/團體/線上指導/專業轉介）與建議收費表（待營運方確認，非現行收費）",
- "publishedAt": "2026-12-27T18:02:04+08:00"
+ "sig": "6bfcb555ec802a063a20b2fec8829bf9e8cfd511c602853f429bc3bc9a8964d888eb76aa492ea83ae6dd47724566e7b37cd981e5a92c85d0053cca9977b7e801",
+ "changelog": "v1.18 修正返回鍵：彈窗/新聞內閱/更新橫幅先關閉，分頁返回上一頁，首頁連按兩次才離開，不再按上一步直接跳出",
+ "publishedAt": "2026-12-31T06:53:43+08:00"
 }
