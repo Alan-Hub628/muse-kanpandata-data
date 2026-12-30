@@ -1,10 +1,10 @@
 {
- "versionCode": 19,
- "versionName": "1.18",
+ "versionCode": 20,
+ "versionName": "1.19",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "0bae82414c513a8e0ae868e0fb8c80cf84048e2749873e822498d2b6fb8cd8dc",
- "size": 115584,
- "sig": "6bfcb555ec802a063a20b2fec8829bf9e8cfd511c602853f429bc3bc9a8964d888eb76aa492ea83ae6dd47724566e7b37cd981e5a92c85d0053cca9977b7e801",
- "changelog": "v1.18 修正返回鍵：彈窗/新聞內閱/更新橫幅先關閉，分頁返回上一頁，首頁連按兩次才離開，不再按上一步直接跳出",
- "publishedAt": "2026-12-31T06:53:43+08:00"
+ "sha256": "4fc4ce7afa26cbf99ba13081915fe23285046247cc0ba96022c130d80ed62af6",
+ "size": 123776,
+ "sig": "91cc3a9db2ddfc8e04da9081eaf55804d46d7d72d447a57a1ab382f0b266084913512375c5085deaca9b908831ee36eab6a203e83b6811982fa632a0bf042b03",
+ "changelog": "v1.19：100 個模擬個案新增詳細行為與心理傾向/認知偏差（示範模式點開個案可看家庭情境、行為頻率強度、觸發前兆、維持循環、主要/次要偏差傾向、情緒與依附模式、家長偏差、保護因子、三個月軌跡、觀察與升級訊號；模擬資料非真實個案非診斷）；返回鍵先關閉個案詳細再回上一層",
+ "publishedAt": "2026-12-31T06:57:45+08:00"
 }
