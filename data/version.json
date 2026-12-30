@@ -1,10 +1,10 @@
 {
- "versionCode": 101,
- "versionName": "8.30",
- "apk_url": "https://muse.ai/files/1435168729690621/2066805997291428/anpuoacd18dv4bsxs0bmkbqg/fa-ren-chou-ma.apk",
- "sha256": "bb06152d0015d806e56446492ecbc2f7f1c51910338a187be5e25df2b3755f76",
+ "versionCode": 102,
+ "versionName": "8.31",
+ "apk_url": "https://muse.ai/files/1435168729690621/1131966606501037/oap85cvk5g2zsgj7zveukm53/fa-ren-chou-ma.apk",
+ "sha256": "4c8c4c26fbdf6646f57fd7fbe15eaebfdedae2b6e962fc46bc67bcdfa6ab4710",
  "size": 6608781,
- "sig": "f9556a83892a7638ff223340c290497fc4b17cdbfc88ecfddfea1bcd897f44dc3f22268b67e496418b6b5bc6aebe72c2d15c9b2db5c4c7e3c9ffb3b6897a3204",
- "changelog": "v8.30：Gemini 合作強化安全性與更新速度（通知/匯出上限、WebView 收緊、更新檢查快取分桶、背景診斷降頻）；含 v8.29 夜盤收盤顯示修正",
- "expires_at": "2027-01-02T07:09:23+08:00"
+ "sig": "bcc13127e570a6219c4d9cd5b65bac5391133d36e9dc6f2aab1372e052c465f2b3be1e00af6a7873693136093d75b1c8c46dc151bc8d41ffccfac82bd707e109",
+ "changelog": "v8.31：個股詳情功能列（分時／大戶散戶／價量／法人／新聞）改置頂固定於標題列下方，不再遮擋圖表；週期列排其下",
+ "expires_at": "2027-01-02T07:14:02+08:00"
 }
