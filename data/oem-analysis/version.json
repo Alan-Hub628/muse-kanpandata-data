@@ -1,0 +1,10 @@
+{
+ "versionCode": 1,
+ "versionName": "1.0",
+ "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/oem-analysis/oem-analysis.apk.b64",
+ "sha256": "9e3dd16f30c5a7fd9a917db6fd4ef15b2dc13d66bccac1dc66a56f2772e52343",
+ "size": 66432,
+ "sig": "97ae6693ed12bf7f51dfc431df601b876e8f201cb6738d575ecbe0416bb4cfa0ad932a8db13bf0ab4932dfd77307d30ea6e7b6a4e7e0b794b36e851acc6f2d0a",
+ "changelog": "OEM Analysis v1.0 首版：六分頁（車市/車款技術/財務股價/供應鏈/晨報/設定），汽車晨報 GitHub 自動同步，冷更新內建。",
+ "publishedAt": "2026-12-31T13:44:04+08:00"
+}
