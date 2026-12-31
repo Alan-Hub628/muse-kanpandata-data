@@ -1,10 +1,10 @@
 {
- "versionCode": 102,
- "versionName": "8.31",
- "apk_url": "https://muse.ai/files/1435168729690621/1131966606501037/oap85cvk5g2zsgj7zveukm53/fa-ren-chou-ma.apk",
- "sha256": "4c8c4c26fbdf6646f57fd7fbe15eaebfdedae2b6e962fc46bc67bcdfa6ab4710",
- "size": 6608781,
- "sig": "bcc13127e570a6219c4d9cd5b65bac5391133d36e9dc6f2aab1372e052c465f2b3be1e00af6a7873693136093d75b1c8c46dc151bc8d41ffccfac82bd707e109",
- "changelog": "v8.31：個股詳情功能列（分時／大戶散戶／價量／法人／新聞）改置頂固定於標題列下方，不再遮擋圖表；週期列排其下",
- "expires_at": "2027-01-02T07:14:02+08:00"
+ "versionCode": 103,
+ "versionName": "8.32",
+ "apk_url": "https://muse.ai/files/1435168729690621/2559295967930544/gefxrzuy673ewigmv8tq4w8m/fa-ren-chou-ma.apk",
+ "sha256": "92639a68cde86735f5f6150263592bfdf4ac44483302540482c8bdc88042f215",
+ "size": 6612877,
+ "sig": "cfd3f3d71a30ac4a7da274e11e6f97d71436f3ed2ab98901f06eaca19014d73912eb4a6a0a68460db716e84a3be1140cd44207ca2dfd9b9af4f78709c78a440d",
+ "changelog": "v8.32 富果 WebSocket 即時推送（試做）：前景試連富果官方 wss，訂閱上限5檔（詳情頁優先＋自選前幾檔），有權限改推送並標示最後推送時間；無權限/斷線自動退回輪詢並明標來源，退避重連有上限、背景關閉。設定頁富果卡可開關看狀態。",
+ "expires_at": "2027-01-02T21:57:20+08:00"
 }
