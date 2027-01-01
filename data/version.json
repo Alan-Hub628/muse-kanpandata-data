@@ -1,10 +1,10 @@
 {
- "versionCode": 114,
- "versionName": "8.43",
- "apk_url": "https://muse.ai/files/1435168729690621/1019171900888291/2cajg1a981hzwnr9ik2y9vob/fa-ren-chou-ma.apk",
- "sha256": "ac3e19dd894dacf36f31c74ca168ded376e560976c401d78bc90075676e88930",
- "size": 6068109,
- "sig": "737dcc7e066f0adb36c8c077620def81fc8599520c853864750cd66d3e938207e8d5de6f344f9393907120083332e72e85f903f86fb9272ec52199ff43e08708",
- "changelog": "v8.43 圖示依 Gemini 減法重做（N字型粗蠟燭、均線退後）；修直方圖100條根因（MOPS月份補零）＋進度/失敗明標；修股期休市無價（休市持續補抓收盤、無價不覆蓋快取、待補明標）",
- "expires_at": "2027-01-03T14:09:03+00:00"
+ "versionCode": 115,
+ "versionName": "8.44",
+ "apk_url": "https://muse.ai/files/1435168729690621/1544186297627472/8otegel9uwnqx6grv1syf89j/fa-ren-chou-ma.apk",
+ "sha256": "e6f6fc4016bf8583700a3edcf9ebabbda4a68938dd912a6a58ef1b5b37b650f6",
+ "size": 6207373,
+ "sig": "8b250739dc5e65ce36604feee656702b023695a4b6908d8a9938edb2f567658e28371d81e4511e40b7e45a37504aacd40336abd67e84544f48d792a5ac2ac009",
+ "changelog": "v8.44 圖示改仿 CT 風格：深色底、中央金屬立體 Stock、紅色光弧上方、金色光弧下方、小 K 線＋金色量柱。",
+ "expires_at": "2027-01-03T22:11:07+08:00"
 }
