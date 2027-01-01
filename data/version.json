@@ -1,10 +1,10 @@
 {
- "versionCode": 130,
- "versionName": "8.59",
- "apk_url": "https://muse.ai/files/1435168729690621/1093105437147924/kbbn8ibb1tyc6gaawc1dwurz/fa-ren-chou-ma.apk",
- "sha256": "55e86ebd1f1ce93e934e78f461338693036c1510484eabc37d196836d474a423",
+ "versionCode": 131,
+ "versionName": "8.60",
+ "apk_url": "https://muse.ai/files/1435168729690621/1731012798742397/9ch0kjpf4ukadlltvbinifif/fa-ren-chou-ma.apk",
+ "sha256": "219f7c92837a50a6c90affe300391c5793d8c5072ff9173d718037443e5c3806",
  "size": 6641549,
- "sig": "eba0c46852f16bb1fb9747d7a6ae1c15c5776c106b9ad70438dfe821b60ae2bb4251a64e72d4e18ec275f4e44af1350d36f18b426b23ede684a402d6a7fb400a",
- "changelog": "v8.59 移除個股詳情頁「詳情頁設定」卡與齒輪按鈕，設定分頁保留。",
- "expires_at": "2027-01-03T17:23:18+00:00"
+ "sig": "2c938ba7bedcbaa3798375ed94fff4856aa4ffcd16b2429a59f673c8a9f7f4e30b49f7c57bd02198af8269f2a53d38588402f9d6d7a3d773e9a8994fe3ddd20d",
+ "changelog": "v8.60 修財務獲利 Q4 單季資料（年報欄位誤抓導致稅前純益/EPS 異常，改全年減前三季累計）",
+ "expires_at": "2027-01-03T17:25:42+00:00"
 }
