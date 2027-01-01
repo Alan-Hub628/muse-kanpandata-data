@@ -1,10 +1,10 @@
 {
- "versionCode": 117,
- "versionName": "8.46",
- "apk_url": "https://muse.ai/files/1435168729690621/1716419816879158/dqnd8tqd7po0kkpon90hw3gk/fa-ren-chou-ma.apk",
- "sha256": "27fe7c840503d6a9bc2fc6a781dcaac1ef85724f0f1813a47e126a215d3052f3",
+ "versionCode": 118,
+ "versionName": "8.47",
+ "apk_url": "https://muse.ai/files/1435168729690621/1850692932871484/rhs2b87q9g4x9n4umgrdmc4u/fa-ren-chou-ma.apk",
+ "sha256": "835ede42e83448669e84baf3573973c0c059d3800aecec37ca9e0e34772c70fb",
  "size": 6629261,
- "sig": "72ad825a7286ce4812dd4086f34d8727e7e11337181d4f363ca3533d05e9cd097bd637d78c01a0708858010fc80092259cd522ca5fb749ea77c50bb40a489c07",
- "changelog": "v8.46 緊急修股期數據不見：主表固定欄寬、第一欄限寬換行，價格漲跌量欄完整可見",
- "expires_at": "2027-01-03T14:16:25+00:00"
+ "sig": "d4aa637d334d2fb9a19cce584c179ee2cdd5576083481ff36f569510eb0498f20bea456c96608acd7f1298a4aaf5b073f2aed06ad71abd595c8f4403acdce20d",
+ "changelog": "v8.47 營收/獲利直方圖照參考樣式：雙軸柱狀+白線股價、格線圖例最高標籤、營收備註卡與年度走勢、獲利EPS表格欄位",
+ "expires_at": "2027-01-03T14:19:26+00:00"
 }
