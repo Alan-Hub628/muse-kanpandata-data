@@ -1,10 +1,10 @@
 {
- "versionCode": 107,
- "versionName": "8.36",
- "apk_url": "https://muse.ai/files/1435168729690621/1545435297454325/odtdc8dvoj2w12irf2fzd2h7/fa-ren-chou-ma.apk",
- "sha256": "094a86ef97e89d2b0501f63d7b27679b144982da9032631f5eac951678e4d513",
+ "versionCode": 108,
+ "versionName": "8.37",
+ "apk_url": "https://muse.ai/files/1435168729690621/1941563813696316/qjc6onqg8tly8lbk63ca4vpn/fa-ren-chou-ma.apk",
+ "sha256": "e90ca8536b9270914f6143d749e0f1a274710da6cdef71db3e8e8cb06e74e26d",
  "size": 6219661,
- "sig": "15f96df7c32699016dbd1a8bbc468705e1d85cb9d55416d97b7877667f036218d9dd923b48586565bacbb29c04962fe85ae5b7307b990b34ea812df3f57cd800",
- "changelog": "v8.36 圖示再修：K線閃電形狀、紅漲綠跌、五日/十日/月線黃金交叉往上、閃電閃光",
- "expires_at": "2027-01-03T21:49:35+08:00"
+ "sig": "8e4fef889130c49b44175ada91a3d9acf04c9223bfaf2b3b99dccf9e2b06081750548ac44a8a9ef8fe82f921fd709d13a534522fee72d8ff332c75c5f786c30e",
+ "changelog": "v8.37 營收載入最近24個月（圖表+表格 MoM/YoY/累計YoY）；含v8.36閃電K線三均線交叉圖示",
+ "expires_at": "2027-01-03T21:51:45+08:00"
 }
