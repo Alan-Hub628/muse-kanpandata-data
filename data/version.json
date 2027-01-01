@@ -1,10 +1,10 @@
 {
- "versionCode": 127,
- "versionName": "8.56",
- "apk_url": "https://muse.ai/files/1435168729690621/1723863602631635/jw0pls3kylpjzc8x2rhzfau4/fa-ren-chou-ma.apk",
- "sha256": "8a6cab347a7e6ca93cda5d36d8016f3b88e5bb01c6c5608841249e2f42566f09",
+ "versionCode": 128,
+ "versionName": "8.57",
+ "apk_url": "https://muse.ai/files/1435168729690621/2716930808743053/tvzykh0steci81phihpkmszn/fa-ren-chou-ma.apk",
+ "sha256": "dc272a035c51fd608acbdddcd5075c36c8a5ad14c71b57d5881bd76ffc8adc11",
  "size": 6641549,
- "sig": "e52ee5057d6b441cf56d256cc8ffa2c326a2ba57e3d46a1961c12c5356aa2c67368a2b9cc94730504f1b09445047b0993a57c1a8da39f3c0d136c29a13a16e00",
- "changelog": "v8.56 籌碼選股取消大戶買賣超資訊，外資投信連三同買同賣保留",
- "expires_at": "2027-01-03T15:03:24+00:00"
+ "sig": "033a4d45ce1d39cf6f5da8735f7fc75b2c1e5d32aa436b3afb767a7b7a33141c2fe0abd599dfac6112ffb5d616a82990c3ce8d6e74a150c8f4992a6f9e7eee01",
+ "changelog": "v8.57 籌碼選股改外資與投信各自連買連賣（四區塊）",
+ "expires_at": "2027-01-03T15:10:08+00:00"
 }
