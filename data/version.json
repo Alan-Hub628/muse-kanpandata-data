@@ -1,10 +1,10 @@
 {
- "versionCode": 115,
- "versionName": "8.44",
- "apk_url": "https://muse.ai/files/1435168729690621/1544186297627472/8otegel9uwnqx6grv1syf89j/fa-ren-chou-ma.apk",
- "sha256": "e6f6fc4016bf8583700a3edcf9ebabbda4a68938dd912a6a58ef1b5b37b650f6",
- "size": 6207373,
- "sig": "8b250739dc5e65ce36604feee656702b023695a4b6908d8a9938edb2f567658e28371d81e4511e40b7e45a37504aacd40336abd67e84544f48d792a5ac2ac009",
- "changelog": "v8.44 圖示改仿 CT 風格：深色底、中央金屬立體 Stock、紅色光弧上方、金色光弧下方、小 K 線＋金色量柱。",
- "expires_at": "2027-01-03T22:11:07+08:00"
+ "versionCode": 116,
+ "versionName": "8.45",
+ "apk_url": "https://muse.ai/files/1435168729690621/4085286738433913/bjq1jgh5qqn8ydv2yqhzwd8l/fa-ren-chou-ma.apk",
+ "sha256": "59eb35b60a5ed8072afc8e983acfbd9a1d1d1b439714ec2aec105340ca994522",
+ "size": 6625165,
+ "sig": "cf4f5c1155e8a7b430d878750189e693d2e0ffbf3b0e2f7d4651d15f75bd18f97ec7f9ead88737ff21e431fdef789edefa1854ffafde9823945734dc74643306",
+ "changelog": "v8.45 圖示換方法：圖像生成模型高質感 Stock 圖示（紅弧上、金弧下、K線＋金色量柱）。",
+ "expires_at": "2027-01-03T22:13:46+08:00"
 }
