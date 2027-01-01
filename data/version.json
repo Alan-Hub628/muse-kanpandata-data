@@ -1,10 +1,10 @@
 {
  "versionCode": 106,
  "versionName": "8.35",
- "apk_url": "https://muse.ai/files/1435168729690621/1545986287423777/5yoa1eitvy2gq96p36804ry1/fa-ren-chou-ma.apk",
- "sha256": "08bd6849ed292276fea2f5814e5ff8a1fc435bfcb5a7b24a754a3589d2ed832e",
+ "apk_url": "https://muse.ai/files/1435168729690621/1208918691473556/iv0ckxao1zwvvvqm492oc9dw/fa-ren-chou-ma.apk",
+ "sha256": "f685565c2e975c631cfaf92b8feaa785418647060423dd1fdd84e8c5e60062f0",
  "size": 6580109,
- "sig": "66200f68ab5976cbb29e1ecf05210cfdad984057ea79703ca3b587db7f0b903f174d347f43d613925e8b017a7ed2a473fba3dd15501bfec55286517808f10708",
- "changelog": "v8.35 圖示重做：紅色K線往上噴發＋金色閃電閃光（閃電貫穿K棒、閃光光暈與能量粒子、深色底），其他功能不變。",
- "expires_at": "2027-01-03T21:41:18+08:00"
+ "sig": "ee20f51e05f6cfe2a65dfa2559d6233dd3f9d4c9af79db59251c37044be6866d3e79ff95546b0e2834b54c46ae5f49cdd0ce47a4116171eb1f8723c6aa73690e",
+ "changelog": "v8.35 圖示重做：紅色K線往上噴發＋金色閃電閃光；股期收盤／休市顯示修正：顯示日盤收盤價不再大面積空白，收盤後標收盤。其他功能不變。",
+ "expires_at": "2027-01-03T21:43:50+08:00"
 }
