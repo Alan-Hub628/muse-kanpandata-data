@@ -1,10 +1,10 @@
 {
- "versionCode": 118,
- "versionName": "8.47",
- "apk_url": "https://muse.ai/files/1435168729690621/1850692932871484/rhs2b87q9g4x9n4umgrdmc4u/fa-ren-chou-ma.apk",
- "sha256": "835ede42e83448669e84baf3573973c0c059d3800aecec37ca9e0e34772c70fb",
- "size": 6629261,
- "sig": "d4aa637d334d2fb9a19cce584c179ee2cdd5576083481ff36f569510eb0498f20bea456c96608acd7f1298a4aaf5b073f2aed06ad71abd595c8f4403acdce20d",
- "changelog": "v8.47 營收/獲利直方圖照參考樣式：雙軸柱狀+白線股價、格線圖例最高標籤、營收備註卡與年度走勢、獲利EPS表格欄位",
- "expires_at": "2027-01-03T14:19:26+00:00"
+ "versionCode": 119,
+ "versionName": "8.48",
+ "apk_url": "https://muse.ai/files/1435168729690621/2269748530249711/pvssmigwalqkvrv9vrxaeq6i/fa-ren-chou-ma.apk",
+ "sha256": "2397039adba7d9657b1020d347944d000fe63b9592237578e67d5f2205dd006a",
+ "size": 6633357,
+ "sig": "637f45fdd48ae065bfaa40be3f5207567f10c63f88343704f068fcb3b009e56a58b4ffef3727be19515e0937f4ed5b08a207540942d9a7e0f48209fdef502901",
+ "changelog": "v8.48 詳情功能列各自獨立分頁；股期排序全表遞減（再點取消回復置頂）；休市無價個股期貨以期交所每日行情補收盤/結算價",
+ "expires_at": "2027-01-03T14:24:59+00:00"
 }
