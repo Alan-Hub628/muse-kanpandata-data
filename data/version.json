@@ -1,10 +1,10 @@
 {
- "versionCode": 136,
- "versionName": "8.65",
- "apk_url": "https://muse.ai/files/1435168729690621/1165488273032433/czqzuwmq9jonswoflc6sf0eq/fa-ren-chou-ma.apk",
- "sha256": "fc868e2d6a886d58bcea909881337bd1de33c064f1b954c2ae324b15e004f049",
+ "versionCode": 137,
+ "versionName": "8.66",
+ "apk_url": "https://muse.ai/files/1435168729690621/1714008653549362/xk1btt42qzpl603fak6iwr9q/fa-ren-chou-ma.apk",
+ "sha256": "c6f4cc8997b63c128e86847cf3245eb454cb8f62692fc76f0ab640218919ac4e",
  "size": 6645645,
- "sig": "cc76e918a6682a60906ea3daaf9a99aa8231548332ddbd9671a4cc0a096fc9c076485cec384d732a489c60afb88ef2d3c77d1097280bf2966864444dcae9340a",
- "changelog": "v8.65 資訊晨報隱藏美股收盤、未來一週美國行事曆（含標普前20）與台股法說會三大項，保留今日重點、關鍵指標速覽、國際與主動式 ETF；聊天晨報完整版不變。",
- "expires_at": "2027-01-04T01:58:06+08:00"
+ "sig": "8c6c86147238423d2fa08bb83a9576a470beae679c3dba8bedde32696c80dbd7ec314b8b80885b2d6ebfad7567d452f24f3d57ead10f27801baeb5e28b1c5a09",
+ "changelog": "v8.66 主動ETF解析移至選股、資訊晨報新增一週行事曆",
+ "expires_at": "2027-01-03T18:02:38+00:00"
 }
