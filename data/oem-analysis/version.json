@@ -1,10 +1,10 @@
 {
- "versionCode": 7,
- "versionName": "1.6",
+ "versionCode": 8,
+ "versionName": "1.7",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/oem-analysis/oem-analysis.apk.b64",
- "sha256": "3dd27047c3c0df42f29a8a9fbca25dce2a0469fd852c0d61c954c46d98c01bb9",
+ "sha256": "362005abe15df43af8d58c4f31af93910b2a7260960cec3899b4daee284f9e32",
  "size": 374275,
- "sig": "215a420cae64d10f9cda8daf3e824a7881da5b94c0da2352a15e2715a365002e8b4bca816e199f75eeb3ac8688ca94d6a0ea86b77a44fbe174914fa4a2df7e07",
- "changelog": "v1.6 晨報語音每天自動更新：開啟 App/進晨報頁自動同步並下載快取語音，按播放即可，不需手動下載；失敗自動重試。",
- "publishedAt": "2027-01-01T22:56:54+08:00"
+ "sig": "65fed70cba7a5799a3ffbf289ce049a9d16b554eac04c7ab607683c45946ec5be160779d914d0d72a8ffee16ce0da66ec539f6ee344ccba8feb361098dd0c701",
+ "changelog": "v1.7 設定頁新增字體大小調整（小/中/大/特大＋滑桿 85–140%），全 App 生效並保存",
+ "publishedAt": "2027-01-01T23:04:50+08:00"
 }
