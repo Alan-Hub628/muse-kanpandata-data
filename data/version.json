@@ -1,10 +1,10 @@
 {
- "versionCode": 119,
- "versionName": "8.48",
- "apk_url": "https://muse.ai/files/1435168729690621/2269748530249711/pvssmigwalqkvrv9vrxaeq6i/fa-ren-chou-ma.apk",
- "sha256": "2397039adba7d9657b1020d347944d000fe63b9592237578e67d5f2205dd006a",
+ "versionCode": 120,
+ "versionName": "8.49",
+ "apk_url": "https://muse.ai/files/1435168729690621/1234042542617107/jelwerru1wdr093pw2gwsmvs/fa-ren-chou-ma.apk",
+ "sha256": "39a276b40f4824814d9e6a4c99341bf51b21fbfe83d3a9f77fb71a005c5dfc34",
  "size": 6633357,
- "sig": "637f45fdd48ae065bfaa40be3f5207567f10c63f88343704f068fcb3b009e56a58b4ffef3727be19515e0937f4ed5b08a207540942d9a7e0f48209fdef502901",
- "changelog": "v8.48 詳情功能列各自獨立分頁；股期排序全表遞減（再點取消回復置頂）；休市無價個股期貨以期交所每日行情補收盤/結算價",
- "expires_at": "2027-01-03T14:24:59+00:00"
+ "sig": "c8bd1fe85f559b03508622175817cafc4f04c9b77f6fe5d240f778b75f9f2818e883db1c2aa91b2420d79cff56213954de857e3f9396464977aa52b9093e3f0d",
+ "changelog": "v8.49 籌碼選股大戶推估改近三週（15日）；詳情功能列各自獨立分頁；股期排序全表遞減、再點取消回復置頂；休市無價以期交所每日行情補收盤/結算價",
+ "expires_at": "2027-01-03T14:26:54+00:00"
 }
