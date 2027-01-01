@@ -1,10 +1,10 @@
 {
- "versionCode": 106,
- "versionName": "8.35",
- "apk_url": "https://muse.ai/files/1435168729690621/3987219351419382/ki0py83dqt9eh80zu3sfnuyo/fa-ren-chou-ma.apk",
- "sha256": "4f4ce436354a2a4516b1073960a156cd891d2aa39712092327e8d2d329fd748d",
- "size": 6580109,
- "sig": "16337b7829a4c12bf5dec0ae440d9fa210557644727ac18ac1498cd4710dda22650ff7c3d759a061acf5ede8adafd0d61cc7c891cee3cbcf45cd10f69cb85702",
- "changelog": "v8.35 圖示重做：紅色K線往上噴發＋金色閃電閃光；股期收盤／休市顯示日盤收盤價不再大面積空白；自選頁移除警示中心（個股警示保留）。",
- "expires_at": "2027-01-03T21:44:49+08:00"
+ "versionCode": 107,
+ "versionName": "8.36",
+ "apk_url": "https://muse.ai/files/1435168729690621/1545435297454325/odtdc8dvoj2w12irf2fzd2h7/fa-ren-chou-ma.apk",
+ "sha256": "094a86ef97e89d2b0501f63d7b27679b144982da9032631f5eac951678e4d513",
+ "size": 6219661,
+ "sig": "15f96df7c32699016dbd1a8bbc468705e1d85cb9d55416d97b7877667f036218d9dd923b48586565bacbb29c04962fe85ae5b7307b990b34ea812df3f57cd800",
+ "changelog": "v8.36 圖示再修：K線閃電形狀、紅漲綠跌、五日/十日/月線黃金交叉往上、閃電閃光",
+ "expires_at": "2027-01-03T21:49:35+08:00"
 }
