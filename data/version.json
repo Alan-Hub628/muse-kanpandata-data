@@ -1,10 +1,10 @@
 {
- "versionCode": 134,
- "versionName": "8.63",
- "apk_url": "https://muse.ai/files/1435168729690621/1197051472685944/cb4wcrmaclgi2qnpbd98opug/fa-ren-chou-ma.apk",
- "sha256": "cf3c63ea903a5d37db7e5ec570cfe4dd20f058ae38d44e3a11550e18a8cbd611",
+ "versionCode": 135,
+ "versionName": "8.64",
+ "apk_url": "https://muse.ai/files/1435168729690621/1446916283939601/g7idc8882ta4g0rh4iqih07r/fa-ren-chou-ma.apk",
+ "sha256": "0e16bc6da65459f0bb846c02fec48e759fb97c274c1bbcc1ea155582b2a9caad",
  "size": 6641549,
- "sig": "1790e8e1ac4add5363ce73b8efc124f9c9d0c450a6a0b0690860391f421932f5775627175ce9db3192f41b4f3bde6c1ce048cd5680bb81dc777c85e373681207",
- "changelog": "v8.63 所有抓100項資料改12項（營收12個月、資券12日、獲利12季），移除財務/資券直方圖只留表格",
- "expires_at": "2027-01-03T17:47:10+00:00"
+ "sig": "a8f007f78239fded55a68f03c99527028598b96e928cfc1e6f8ce5c246cb313626772723db1b8b6ffb834bce4adbbb996302f508a883a1c773ea31a28eaeb80c",
+ "changelog": "v8.64 資訊晨報／盤後表格一頁看全，不橫滑不截斷",
+ "expires_at": "2027-01-03T17:51:21+00:00"
 }
