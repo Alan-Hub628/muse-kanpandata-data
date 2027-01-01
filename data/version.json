@@ -1,10 +1,10 @@
 {
- "versionCode": 124,
- "versionName": "8.53",
- "apk_url": "https://muse.ai/files/1435168729690621/3043527979329877/lu8oczkt0uxo13xnam6195zi/fa-ren-chou-ma.apk",
- "sha256": "f5b1f381be7510f5031ccf119145dd8f08c5d20dff5a819f7e056ffa28cc9e95",
+ "versionCode": 125,
+ "versionName": "8.54",
+ "apk_url": "https://muse.ai/files/1435168729690621/2343363612904408/vyin2h84trq0fyl75oo0mrst/fa-ren-chou-ma.apk",
+ "sha256": "4c379f1f18acb8bb4f59e00dd76da0bf18f02812c172fd490fe66f91f44d0eaa",
  "size": 6641549,
- "sig": "860c54d32b84f5a0392ca484c17010e2f8f6255894405e7fa4c7b6c4f39410cf4534c8f346fc469736ec634f5501444734880fac6db546f69fcbb835d2bae904",
- "changelog": "v8.53 大戶散戶趨勢圖拉滿一年（集保約52週全畫、部分載入自動續抓）、門檻按鈕一列、左軸刻度小數、表格五欄完整，預設大戶1000張/散戶400張。",
- "expires_at": "2027-01-03T14:43:42+00:00"
+ "sig": "14140ff56be7b9ccc160d4fa8256a2ae0bd08b68ee5d8ec4b4907acfccf4291df32beda9d99f3d50bad34f2bcc8062be9cc3d2084a0d1e5e1b2482ce8425f106",
+ "changelog": "v8.54 個股功能列七項全同畫面呈現不需橫滑，週期列一併一列看全",
+ "expires_at": "2027-01-03T14:45:58+00:00"
 }
