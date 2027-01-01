@@ -1,10 +1,10 @@
 {
- "versionCode": 3,
- "versionName": "1.2",
+ "versionCode": 4,
+ "versionName": "1.3",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/oem-analysis/oem-analysis.apk.b64",
- "sha256": "09778bf06777ed403553397d99a1f826d78fa782ff0d3a7aeea5616eabfebd54",
- "size": 91265,
- "sig": "8d41e7b96e6bdcc918a766d10957330679e0973ee2e132d9c21ea948f738ef44fe9c8603b0a06722c2e66431141cff3bf00b94cb6208705c1b739acd10276601",
- "changelog": "v1.2：App 圖示改為原創紅色轎跑側面造型（adaptive icon＋各密度），其他功能不變。",
- "publishedAt": "2027-01-01T21:32:18+08:00"
+ "sha256": "05a380c716277933f57c305771dc0b15801f6a627022619f8a2e072ef6d4b371",
+ "size": 370179,
+ "sig": "1984cdb82e543e9a79f4b0395e6b9746e8250bcd300db83de583e95e0b520170b018a6f3571d66e8dc89027748fe969c9824c2ac9213451b25ce5da04ed2bc01",
+ "changelog": "v1.3 圖示改寫實紅色轎跑",
+ "publishedAt": "2027-01-01T21:35:36+08:00"
 }
