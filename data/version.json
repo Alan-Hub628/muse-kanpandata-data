@@ -1,10 +1,10 @@
 {
- "versionCode": 105,
- "versionName": "8.34",
- "apk_url": "https://muse.ai/files/1435168729690621/30755203220837142/03gmdgqm2l1i0llx7lqw31ie/fa-ren-chou-ma.apk",
- "sha256": "1833e0f398b792a4e5094ddbf9995b2709a6c102814c82d37ca7f268fdea3f92",
- "size": 6051725,
- "sig": "e1fff14810cd91d4cb43f2acd3f9eb88c91768537fbb9ee426fee35ae0239e65a3078de79d7d51ae2b3b6b3c99d30d6738a3403df70e4006b9756d89ca2e4708",
- "changelog": "v8.34 圖示更新：紅色K線往上噴發（K棒陡升、量柱、噴發光效、深色底），其他功能不變。",
- "expires_at": "2027-01-03T21:37:15+08:00"
+ "versionCode": 106,
+ "versionName": "8.35",
+ "apk_url": "https://muse.ai/files/1435168729690621/1545986287423777/5yoa1eitvy2gq96p36804ry1/fa-ren-chou-ma.apk",
+ "sha256": "08bd6849ed292276fea2f5814e5ff8a1fc435bfcb5a7b24a754a3589d2ed832e",
+ "size": 6580109,
+ "sig": "66200f68ab5976cbb29e1ecf05210cfdad984057ea79703ca3b587db7f0b903f174d347f43d613925e8b017a7ed2a473fba3dd15501bfec55286517808f10708",
+ "changelog": "v8.35 圖示重做：紅色K線往上噴發＋金色閃電閃光（閃電貫穿K棒、閃光光暈與能量粒子、深色底），其他功能不變。",
+ "expires_at": "2027-01-03T21:41:18+08:00"
 }
