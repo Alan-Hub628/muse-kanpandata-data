@@ -1,10 +1,10 @@
 {
- "versionCode": 116,
- "versionName": "8.45",
- "apk_url": "https://muse.ai/files/1435168729690621/4085286738433913/bjq1jgh5qqn8ydv2yqhzwd8l/fa-ren-chou-ma.apk",
- "sha256": "59eb35b60a5ed8072afc8e983acfbd9a1d1d1b439714ec2aec105340ca994522",
- "size": 6625165,
- "sig": "cf4f5c1155e8a7b430d878750189e693d2e0ffbf3b0e2f7d4651d15f75bd18f97ec7f9ead88737ff21e431fdef789edefa1854ffafde9823945734dc74643306",
- "changelog": "v8.45 圖示換方法：圖像生成模型高質感 Stock 圖示（紅弧上、金弧下、K線＋金色量柱）。",
- "expires_at": "2027-01-03T22:13:46+08:00"
+ "versionCode": 117,
+ "versionName": "8.46",
+ "apk_url": "https://muse.ai/files/1435168729690621/1716419816879158/dqnd8tqd7po0kkpon90hw3gk/fa-ren-chou-ma.apk",
+ "sha256": "27fe7c840503d6a9bc2fc6a781dcaac1ef85724f0f1813a47e126a215d3052f3",
+ "size": 6629261,
+ "sig": "72ad825a7286ce4812dd4086f34d8727e7e11337181d4f363ca3533d05e9cd097bd637d78c01a0708858010fc80092259cd522ca5fb749ea77c50bb40a489c07",
+ "changelog": "v8.46 緊急修股期數據不見：主表固定欄寬、第一欄限寬換行，價格漲跌量欄完整可見",
+ "expires_at": "2027-01-03T14:16:25+00:00"
 }
