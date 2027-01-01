@@ -1,10 +1,10 @@
 {
- "versionCode": 137,
- "versionName": "8.66",
- "apk_url": "https://muse.ai/files/1435168729690621/1714008653549362/xk1btt42qzpl603fak6iwr9q/fa-ren-chou-ma.apk",
- "sha256": "c6f4cc8997b63c128e86847cf3245eb454cb8f62692fc76f0ab640218919ac4e",
+ "versionCode": 138,
+ "versionName": "8.67",
+ "apk_url": "https://muse.ai/files/1435168729690621/1236665092368992/ug8zz9ndzkzf45l6tr8yzmze/fa-ren-chou-ma.apk",
+ "sha256": "07a6cbd5ede769747fe0b69c55dbab0f77d09933a618876e6118e1aa4995d6e4",
  "size": 6645645,
- "sig": "8c6c86147238423d2fa08bb83a9576a470beae679c3dba8bedde32696c80dbd7ec314b8b80885b2d6ebfad7567d452f24f3d57ead10f27801baeb5e28b1c5a09",
- "changelog": "v8.66 主動ETF解析移至選股、資訊晨報新增一週行事曆",
- "expires_at": "2027-01-03T18:02:38+00:00"
+ "sig": "034f3c50ff9a23fbbd7ee7447238ed32593822ef80a1b297e6530cef7ff87d2d7ea0eb3bd8a044ab1958826201253057269215f02774fb15a1452387775b8b05",
+ "changelog": "v8.67 修一週行事曆 NaN/undefined，行事曆改放資訊新子分頁",
+ "expires_at": "2027-01-04T02:10:00+08:00"
 }
