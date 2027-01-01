@@ -1,10 +1,10 @@
 {
- "versionCode": 121,
- "versionName": "8.50",
- "apk_url": "https://muse.ai/files/1435168729690621/4783781845240141/54ejvab5pmtdca0bk7dqnz0n/fa-ren-chou-ma.apk",
- "sha256": "a931b804ded2f6f53ce19d9680ab394efe720fd976da9925d4558724eecc4026",
- "size": 6633357,
- "sig": "21fc91febe18807e6fa89fe691f77a9dc939dabc906e944fb1296cf11369eee34f42bfe92c3e7b30f55fc176424fed9b55d0c1c77a7f926432d7065c9620280a",
- "changelog": "v8.50 資券分頁照參考樣式重做：融資/融券/券資比/借券賣/當沖子分頁，雙軸增減柱＋餘額橘線＋股價白線，融資成本推估明標",
- "expires_at": "2027-01-03T22:29:32+08:00"
+ "versionCode": 122,
+ "versionName": "8.51",
+ "apk_url": "https://muse.ai/files/1435168729690621/1494653846110686/mmzgs51veybhhjek6ah1exb9/fa-ren-chou-ma.apk",
+ "sha256": "18d386a07d638c2ef0bd4f6d1cae9359bef6bc376af9011b8fd35ec7563d66b6",
+ "size": 6637453,
+ "sig": "7f445eb6ba101532ca396de309372cd123e59f2ed5e6177b11e58dd6e8ea6269188e1646148d226e6a9a2a13137913c0ae079aa7c680b23d7a94595027370004",
+ "changelog": "v8.51 詳情價量改多空分頁（多空優勢/比例條/籌碼價量基本技術分組）；含 v8.50 資券照參考樣式重做",
+ "expires_at": "2027-01-03T22:31:44+08:00"
 }
