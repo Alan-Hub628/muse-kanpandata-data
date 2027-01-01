@@ -1,10 +1,10 @@
 {
- "versionCode": 6,
- "versionName": "1.5",
+ "versionCode": 7,
+ "versionName": "1.6",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/oem-analysis/oem-analysis.apk.b64",
- "sha256": "83d3e0372f8821abe512795d5aed3f7306149ddfe7a09d8d258d675abc580b2a",
+ "sha256": "3dd27047c3c0df42f29a8a9fbca25dce2a0469fd852c0d61c954c46d98c01bb9",
  "size": 374275,
- "sig": "46851e522d03c5c3a70e4ea17e42a10661b4ab2e03dd05a5f741516d7641b8e263ee735a2b876c35629a06c8336a4fad4e8fe52affd9af58b6acb60334d45d04",
- "changelog": "v1.5 供應鏈顯示器硬體軟體＋晨報語音下載快取 App 內播放，本期無語音明標未同步",
- "publishedAt": "2027-01-01T22:38:50+08:00"
+ "sig": "215a420cae64d10f9cda8daf3e824a7881da5b94c0da2352a15e2715a365002e8b4bca816e199f75eeb3ac8688ca94d6a0ea86b77a44fbe174914fa4a2df7e07",
+ "changelog": "v1.6 晨報語音每天自動更新：開啟 App/進晨報頁自動同步並下載快取語音，按播放即可，不需手動下載；失敗自動重試。",
+ "publishedAt": "2027-01-01T22:56:54+08:00"
 }
