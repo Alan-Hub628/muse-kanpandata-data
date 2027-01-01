@@ -1,10 +1,10 @@
 {
- "versionCode": 21,
- "versionName": "1.20",
+ "versionCode": 22,
+ "versionName": "1.21",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/family-coaching/family-coaching-opt.apk.b64",
- "sha256": "617b574904e72160e26dc5cb8393a010d9f32857fa932bc6432467b4206bc331",
- "size": 131968,
- "sig": "1cac4ba20828343be2b62404f84fd396e5e0833ec02d2f1af792b55aa070c5f7fcad9d8b39980b5888dbda48d1f71390eaf1c0e36fa08727a4e9832b56f9ae04",
- "changelog": "v1.20：Gemini 合作強化安全性與更新速度（金鑰/通知/匯出上限、串流下載、平行檢查更新與新聞、AI串流批次），並匯入100個案模擬完整報告至示範模式離線閱讀",
- "publishedAt": "2026-12-31T07:08:09+08:00"
+ "sha256": "65b3984a49dae528475528d3aa2b9e14a5b82897bc547e092005818e3e41c24a",
+ "size": 653239,
+ "sig": "edac2244ace946507092d8d77e814da4e7b4b765a0770805fcf550069b9f2c46998a16949b45de01d1481f3f7bace73377f933bf900645ab2ec54f7baee0cd0e",
+ "changelog": "v1.21 圖示改漂亮3D家庭（溫暖小屋抱一家三口＋愛心），其他功能不變",
+ "publishedAt": "2027-01-01T22:36:57+08:00"
 }
