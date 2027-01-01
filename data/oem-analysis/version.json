@@ -1,10 +1,10 @@
 {
- "versionCode": 5,
- "versionName": "1.4",
+ "versionCode": 6,
+ "versionName": "1.5",
  "apkUrl": "https://raw.githubusercontent.com/Alan-Hub628/muse-kanpandata-data/main/data/oem-analysis/oem-analysis.apk.b64",
- "sha256": "9e536386f1f5bb368593e4199b5ab54d243b0a7b618e35f3ac6a546d8908c8ad",
+ "sha256": "83d3e0372f8821abe512795d5aed3f7306149ddfe7a09d8d258d675abc580b2a",
  "size": 374275,
- "sig": "25320a4cf120245422423d5863c3d519823a9eafcff9e7d0059205fe6e4901508fa9ae3990bccbdefd2de495644aeaddc0ecacc71f465b0670f79d9d0d684b08",
- "changelog": "v1.4 供應鏈改鎖定車用顯示器硬體與軟體：24家車廠面板/Mini LED/OLED/DDIC/背光/觸控/HUD與座艙OS/晶片/OTA/多屏，查無明標待查證",
- "publishedAt": "2027-01-01T22:37:39+08:00"
+ "sig": "46851e522d03c5c3a70e4ea17e42a10661b4ab2e03dd05a5f741516d7641b8e263ee735a2b876c35629a06c8336a4fad4e8fe52affd9af58b6acb60334d45d04",
+ "changelog": "v1.5 供應鏈顯示器硬體軟體＋晨報語音下載快取 App 內播放，本期無語音明標未同步",
+ "publishedAt": "2027-01-01T22:38:50+08:00"
 }
