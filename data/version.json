@@ -1,10 +1,10 @@
 {
- "versionCode": 135,
- "versionName": "8.64",
- "apk_url": "https://muse.ai/files/1435168729690621/1446916283939601/g7idc8882ta4g0rh4iqih07r/fa-ren-chou-ma.apk",
- "sha256": "0e16bc6da65459f0bb846c02fec48e759fb97c274c1bbcc1ea155582b2a9caad",
- "size": 6641549,
- "sig": "a8f007f78239fded55a68f03c99527028598b96e928cfc1e6f8ce5c246cb313626772723db1b8b6ffb834bce4adbbb996302f508a883a1c773ea31a28eaeb80c",
- "changelog": "v8.64 資訊晨報／盤後表格一頁看全，不橫滑不截斷",
- "expires_at": "2027-01-03T17:51:21+00:00"
+ "versionCode": 136,
+ "versionName": "8.65",
+ "apk_url": "https://muse.ai/files/1435168729690621/1165488273032433/czqzuwmq9jonswoflc6sf0eq/fa-ren-chou-ma.apk",
+ "sha256": "fc868e2d6a886d58bcea909881337bd1de33c064f1b954c2ae324b15e004f049",
+ "size": 6645645,
+ "sig": "cc76e918a6682a60906ea3daaf9a99aa8231548332ddbd9671a4cc0a096fc9c076485cec384d732a489c60afb88ef2d3c77d1097280bf2966864444dcae9340a",
+ "changelog": "v8.65 資訊晨報隱藏美股收盤、未來一週美國行事曆（含標普前20）與台股法說會三大項，保留今日重點、關鍵指標速覽、國際與主動式 ETF；聊天晨報完整版不變。",
+ "expires_at": "2027-01-04T01:58:06+08:00"
 }
