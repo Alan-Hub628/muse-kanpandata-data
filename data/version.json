@@ -1,10 +1,9 @@
 {
- "versionCode": 128,
- "versionName": "8.57",
- "apk_url": "https://muse.ai/files/1435168729690621/2716930808743053/tvzykh0steci81phihpkmszn/fa-ren-chou-ma.apk",
- "sha256": "dc272a035c51fd608acbdddcd5075c36c8a5ad14c71b57d5881bd76ffc8adc11",
+ "versionCode": 129,
+ "versionName": "8.58",
+ "apk_url": "https://muse.ai/files/1435168729690621/1237523618838503/bkr032v1q2fcdq2rgc4832qw/fa-ren-chou-ma.apk",
+ "sha256": "acca4432ae373159418c5547472613ebe5e1a563458565005f48841b6cffb8b4",
  "size": 6641549,
- "sig": "033a4d45ce1d39cf6f5da8735f7fc75b2c1e5d32aa436b3afb767a7b7a33141c2fe0abd599dfac6112ffb5d616a82990c3ce8d6e74a150c8f4992a6f9e7eee01",
- "changelog": "v8.57 籌碼選股改外資與投信各自連買連賣（四區塊）",
- "expires_at": "2027-01-03T15:10:08+00:00"
+ "sig": "40ef6ee88042cd2b30f3edfa8516caa9e9d672ffa5b8fec1cd8bdece531385fc60f14a6dd618c7f4b777868df56549bb5fa9128279d5928754748a4a21d7b006",
+ "changelog": "v8.58 籌碼選股外資與投信改不同分頁"
 }
