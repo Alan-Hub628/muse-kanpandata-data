@@ -1,10 +1,10 @@
 {
- "versionCode": 112,
- "versionName": "8.41",
- "apk_url": "https://muse.ai/files/1435168729690621/2092426308082509/o6o4jan0wv15sb0sk03pcbnu/fa-ren-chou-ma.apk",
- "sha256": "24a72f7a250eab3b50e8091cfa82ba7e7cf24670a4f367256be21ca7ed3bff1b",
- "size": 6154125,
- "sig": "93811f343b7b3bdf69c07efbd63574a907df6f9719549092a2adc9a92982f438fa3850697b4a81b15881843878ff5c1b54d3d576bc6e2f3d96d5870b667c6f0e",
- "changelog": "v8.41 圖示再修：K線閃電走勢改呈 N 字型（左下陡升→斜下急回→右上陡升突破，紅漲綠跌），五日／十日／月線精緻平滑曲線黃金交叉往上，無背景閃電裝飾。",
- "expires_at": "2027-01-03T14:02:27+00:00"
+ "versionCode": 113,
+ "versionName": "8.42",
+ "apk_url": "https://muse.ai/files/1435168729690621/4673632492861573/gwt7k2xtse9yorq0y1pw6ncp/fa-ren-chou-ma.apk",
+ "sha256": "a58df78d946a657f8ff3d199008e09ae0c68754c42419c6bab81aeb58d1dbefa",
+ "size": 6068109,
+ "sig": "466b932e30f5ffb4b0cebe6d69b337e43d61f98de9febfb053d8bdd56155e87046763a6988733d436891734bf8b1138e82e4ad2cdea65bd638b59f24ff0c750e",
+ "changelog": "v8.42 圖示依 Gemini 減法重做（N字型粗蠟燭、均線退後）；修直方圖100條根因（MOPS月份補零）＋進度/失敗明標與重試",
+ "expires_at": "2027-01-03T14:07:33+00:00"
 }
