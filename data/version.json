@@ -1,10 +1,10 @@
 {
- "versionCode": 104,
- "versionName": "8.33",
- "apk_url": "https://muse.ai/files/1435168729690621/3017682305253947/kcke6mo31v1vt16z2cfglwng/fa-ren-chou-ma.apk",
- "sha256": "6b796fefb02c0528d100b13e8496c4599cce8b10764f9d0e27cda6ce9187ceae",
- "size": 6612877,
- "sig": "77feb8fa0ed22ac537affa125f5a5119b77fc64297937c686ac97766f88ead338172c77019a2cc0d857429b7968c20949a82f70dc1623ea00aab56afe0476a09",
- "changelog": "v8.33 夜盤休市標示修正：加入台股國定假日行事曆，假日／週末／夜盤結束後標「夜盤收盤」與休市，不顯示即時時間冒充即時。",
- "expires_at": "2027-01-03T21:19:20+08:00"
+ "versionCode": 105,
+ "versionName": "8.34",
+ "apk_url": "https://muse.ai/files/1435168729690621/30755203220837142/03gmdgqm2l1i0llx7lqw31ie/fa-ren-chou-ma.apk",
+ "sha256": "1833e0f398b792a4e5094ddbf9995b2709a6c102814c82d37ca7f268fdea3f92",
+ "size": 6051725,
+ "sig": "e1fff14810cd91d4cb43f2acd3f9eb88c91768537fbb9ee426fee35ae0239e65a3078de79d7d51ae2b3b6b3c99d30d6738a3403df70e4006b9756d89ca2e4708",
+ "changelog": "v8.34 圖示更新：紅色K線往上噴發（K棒陡升、量柱、噴發光效、深色底），其他功能不變。",
+ "expires_at": "2027-01-03T21:37:15+08:00"
 }
