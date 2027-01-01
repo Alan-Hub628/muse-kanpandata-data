@@ -1,10 +1,10 @@
 {
- "versionCode": 110,
- "versionName": "8.39",
- "apk_url": "https://muse.ai/files/1435168729690621/1741812430881683/4xgkw4hwef07jf94helzhay9/fa-ren-chou-ma.apk",
- "sha256": "28e57da64a89d1e2461c8c30a48e4926ecacb2aa4eb70c9694979856c062ff3a",
+ "versionCode": 111,
+ "versionName": "8.40",
+ "apk_url": "https://muse.ai/files/1435168729690621/1508399321487680/7tqo7v5ivhorw1vfvduxfw5d/fa-ren-chou-ma.apk",
+ "sha256": "ce562556d1042af905615f0a6e148261d17c855365697152c4cb9c87f852a68e",
  "size": 6145933,
- "sig": "0e4afa7ef9b524644fa21c5926aa262054954dec7860ccbcad20f039f54a76f15e2c897a44e3ed380c8ca3a2db3656aaedd462147d898a4a9902e41cb3600207",
- "changelog": "v8.39 圖示再修（移除背景閃電、K線閃電走勢、均線精緻交叉）＋詳情頁直方圖抓 100 條（營收連續100個月／資券100交易日／獲利100季，來源不足明標實際條數）。",
- "expires_at": "2027-01-03T13:58:48+00:00"
+ "sig": "1f06abd25ac6a1af5229c44de9c6fbdcc10953cfc2e6bc6d9a1c075ffa1b0863e587a3496020938e459c520f090477ab915d32f7b6709f4505954c26f89e650b",
+ "changelog": "v8.40 圖示再修＋直方圖100條＋詳情功能列新增財務/資券並精緻化（膠囊選中漸層）。",
+ "expires_at": "2027-01-03T13:59:42+00:00"
 }
