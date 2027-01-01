@@ -1,10 +1,10 @@
 {
- "versionCode": 126,
- "versionName": "8.55",
- "apk_url": "https://muse.ai/files/1435168729690621/1723947285927595/ia1g066h8g8sj36nccnietps/fa-ren-chou-ma.apk",
- "sha256": "f8dbf61111ed3d27486d787e02c97ca5ffd4952a234ffdb3ee7e881779153ab0",
- "size": 6645645,
- "sig": "f741ce43bfa1705ad1e47ed1f076f6da96be7d26e6efef9a2363fd2dd24a681a30cd8679ac537a645af4f6500a7114ffee1bf5997251b8f2769b63b33a7a2104",
- "changelog": "v8.55 大戶散戶預設大戶>400張／散戶<50張，點選門檻曲線圖與表格即時更新",
- "expires_at": "2027-01-03T14:55:23+00:00"
+ "versionCode": 127,
+ "versionName": "8.56",
+ "apk_url": "https://muse.ai/files/1435168729690621/1723863602631635/jw0pls3kylpjzc8x2rhzfau4/fa-ren-chou-ma.apk",
+ "sha256": "8a6cab347a7e6ca93cda5d36d8016f3b88e5bb01c6c5608841249e2f42566f09",
+ "size": 6641549,
+ "sig": "e52ee5057d6b441cf56d256cc8ffa2c326a2ba57e3d46a1961c12c5356aa2c67368a2b9cc94730504f1b09445047b0993a57c1a8da39f3c0d136c29a13a16e00",
+ "changelog": "v8.56 籌碼選股取消大戶買賣超資訊，外資投信連三同買同賣保留",
+ "expires_at": "2027-01-03T15:03:24+00:00"
 }
