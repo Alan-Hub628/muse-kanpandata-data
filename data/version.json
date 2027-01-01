@@ -1,10 +1,10 @@
 {
- "versionCode": 131,
- "versionName": "8.60",
- "apk_url": "https://muse.ai/files/1435168729690621/1731012798742397/9ch0kjpf4ukadlltvbinifif/fa-ren-chou-ma.apk",
- "sha256": "219f7c92837a50a6c90affe300391c5793d8c5072ff9173d718037443e5c3806",
- "size": 6641549,
- "sig": "2c938ba7bedcbaa3798375ed94fff4856aa4ffcd16b2429a59f673c8a9f7f4e30b49f7c57bd02198af8269f2a53d38588402f9d6d7a3d773e9a8994fe3ddd20d",
- "changelog": "v8.60 修財務獲利 Q4 單季資料（年報欄位誤抓導致稅前純益/EPS 異常，改全年減前三季累計）",
- "expires_at": "2027-01-03T17:25:42+00:00"
+ "versionCode": 132,
+ "versionName": "8.61",
+ "apk_url": "https://muse.ai/files/1435168729690621/1175255268633226/yjqfa55n630jctztzqhdw9sk/fa-ren-chou-ma.apk",
+ "sha256": "79635c819dcdd9075c2a449a0dedb31881ead87e86f6d763ba9dc09cc0b2c9e4",
+ "size": 6645645,
+ "sig": "abe23a77e9c68da4e622c1feccd2bd0675202750339318d119b30aef82fdca882031de3729357cc3c03643592ed852f71b88fb7774a8d2cdd1396f5224d81005",
+ "changelog": "v8.61 修財務獲利抓取全失敗：隔年抓取減半請求、小批次退避重試、失敗保留舊快取明標",
+ "expires_at": "2027-01-04T01:36:56+08:00"
 }
