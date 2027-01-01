@@ -1,10 +1,10 @@
 {
- "versionCode": 120,
- "versionName": "8.49",
- "apk_url": "https://muse.ai/files/1435168729690621/1234042542617107/jelwerru1wdr093pw2gwsmvs/fa-ren-chou-ma.apk",
- "sha256": "39a276b40f4824814d9e6a4c99341bf51b21fbfe83d3a9f77fb71a005c5dfc34",
+ "versionCode": 121,
+ "versionName": "8.50",
+ "apk_url": "https://muse.ai/files/1435168729690621/4783781845240141/54ejvab5pmtdca0bk7dqnz0n/fa-ren-chou-ma.apk",
+ "sha256": "a931b804ded2f6f53ce19d9680ab394efe720fd976da9925d4558724eecc4026",
  "size": 6633357,
- "sig": "c8bd1fe85f559b03508622175817cafc4f04c9b77f6fe5d240f778b75f9f2818e883db1c2aa91b2420d79cff56213954de857e3f9396464977aa52b9093e3f0d",
- "changelog": "v8.49 籌碼選股大戶推估改近三週（15日）；詳情功能列各自獨立分頁；股期排序全表遞減、再點取消回復置頂；休市無價以期交所每日行情補收盤/結算價",
- "expires_at": "2027-01-03T14:26:54+00:00"
+ "sig": "21fc91febe18807e6fa89fe691f77a9dc939dabc906e944fb1296cf11369eee34f42bfe92c3e7b30f55fc176424fed9b55d0c1c77a7f926432d7065c9620280a",
+ "changelog": "v8.50 資券分頁照參考樣式重做：融資/融券/券資比/借券賣/當沖子分頁，雙軸增減柱＋餘額橘線＋股價白線，融資成本推估明標",
+ "expires_at": "2027-01-03T22:29:32+08:00"
 }
