@@ -1,10 +1,10 @@
 {
- "versionCode": 113,
- "versionName": "8.42",
- "apk_url": "https://muse.ai/files/1435168729690621/4673632492861573/gwt7k2xtse9yorq0y1pw6ncp/fa-ren-chou-ma.apk",
- "sha256": "a58df78d946a657f8ff3d199008e09ae0c68754c42419c6bab81aeb58d1dbefa",
+ "versionCode": 114,
+ "versionName": "8.43",
+ "apk_url": "https://muse.ai/files/1435168729690621/1019171900888291/2cajg1a981hzwnr9ik2y9vob/fa-ren-chou-ma.apk",
+ "sha256": "ac3e19dd894dacf36f31c74ca168ded376e560976c401d78bc90075676e88930",
  "size": 6068109,
- "sig": "466b932e30f5ffb4b0cebe6d69b337e43d61f98de9febfb053d8bdd56155e87046763a6988733d436891734bf8b1138e82e4ad2cdea65bd638b59f24ff0c750e",
- "changelog": "v8.42 圖示依 Gemini 減法重做（N字型粗蠟燭、均線退後）；修直方圖100條根因（MOPS月份補零）＋進度/失敗明標與重試",
- "expires_at": "2027-01-03T14:07:33+00:00"
+ "sig": "737dcc7e066f0adb36c8c077620def81fc8599520c853864750cd66d3e938207e8d5de6f344f9393907120083332e72e85f903f86fb9272ec52199ff43e08708",
+ "changelog": "v8.43 圖示依 Gemini 減法重做（N字型粗蠟燭、均線退後）；修直方圖100條根因（MOPS月份補零）＋進度/失敗明標；修股期休市無價（休市持續補抓收盤、無價不覆蓋快取、待補明標）",
+ "expires_at": "2027-01-03T14:09:03+00:00"
 }
