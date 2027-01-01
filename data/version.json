@@ -1,10 +1,10 @@
 {
- "versionCode": 132,
- "versionName": "8.61",
- "apk_url": "https://muse.ai/files/1435168729690621/1175255268633226/yjqfa55n630jctztzqhdw9sk/fa-ren-chou-ma.apk",
- "sha256": "79635c819dcdd9075c2a449a0dedb31881ead87e86f6d763ba9dc09cc0b2c9e4",
+ "versionCode": 133,
+ "versionName": "8.62",
+ "apk_url": "https://muse.ai/files/1435168729690621/1220931120591637/m20dlv5wxxn2tg1jouwrwhj2/fa-ren-chou-ma.apk",
+ "sha256": "c61f4c7d0787cd2b15690187069dc0518787a0fbebd64c125d8785901f303077",
  "size": 6645645,
- "sig": "abe23a77e9c68da4e622c1feccd2bd0675202750339318d119b30aef82fdca882031de3729357cc3c03643592ed852f71b88fb7774a8d2cdd1396f5224d81005",
- "changelog": "v8.61 修財務獲利抓取全失敗：隔年抓取減半請求、小批次退避重試、失敗保留舊快取明標",
- "expires_at": "2027-01-04T01:36:56+08:00"
+ "sig": "93ba28007d890677c1c847c9b2af4e450dabee094d6462662c7cc076b0a1527732b01d6e9963cefc503e079d68758a9c9f91b5ee0e34b610f0be836556b0b704",
+ "changelog": "v8.62 財務獲利改抓近12季（不再100季），圖表表格顯示12季並標示期間；營收與資券維持100。",
+ "expires_at": "2027-01-03T17:42:18+00:00"
 }
