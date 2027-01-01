@@ -1,10 +1,10 @@
 {
- "versionCode": 111,
- "versionName": "8.40",
- "apk_url": "https://muse.ai/files/1435168729690621/1508399321487680/7tqo7v5ivhorw1vfvduxfw5d/fa-ren-chou-ma.apk",
- "sha256": "ce562556d1042af905615f0a6e148261d17c855365697152c4cb9c87f852a68e",
- "size": 6145933,
- "sig": "1f06abd25ac6a1af5229c44de9c6fbdcc10953cfc2e6bc6d9a1c075ffa1b0863e587a3496020938e459c520f090477ab915d32f7b6709f4505954c26f89e650b",
- "changelog": "v8.40 圖示再修＋直方圖100條＋詳情功能列新增財務/資券並精緻化（膠囊選中漸層）。",
- "expires_at": "2027-01-03T13:59:42+00:00"
+ "versionCode": 112,
+ "versionName": "8.41",
+ "apk_url": "https://muse.ai/files/1435168729690621/2092426308082509/o6o4jan0wv15sb0sk03pcbnu/fa-ren-chou-ma.apk",
+ "sha256": "24a72f7a250eab3b50e8091cfa82ba7e7cf24670a4f367256be21ca7ed3bff1b",
+ "size": 6154125,
+ "sig": "93811f343b7b3bdf69c07efbd63574a907df6f9719549092a2adc9a92982f438fa3850697b4a81b15881843878ff5c1b54d3d576bc6e2f3d96d5870b667c6f0e",
+ "changelog": "v8.41 圖示再修：K線閃電走勢改呈 N 字型（左下陡升→斜下急回→右上陡升突破，紅漲綠跌），五日／十日／月線精緻平滑曲線黃金交叉往上，無背景閃電裝飾。",
+ "expires_at": "2027-01-03T14:02:27+00:00"
 }
