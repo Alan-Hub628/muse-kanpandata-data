@@ -1,10 +1,10 @@
 {
- "versionCode": 122,
- "versionName": "8.51",
- "apk_url": "https://muse.ai/files/1435168729690621/1494653846110686/mmzgs51veybhhjek6ah1exb9/fa-ren-chou-ma.apk",
- "sha256": "18d386a07d638c2ef0bd4f6d1cae9359bef6bc376af9011b8fd35ec7563d66b6",
- "size": 6637453,
- "sig": "7f445eb6ba101532ca396de309372cd123e59f2ed5e6177b11e58dd6e8ea6269188e1646148d226e6a9a2a13137913c0ae079aa7c680b23d7a94595027370004",
- "changelog": "v8.51 詳情價量改多空分頁（多空優勢/比例條/籌碼價量基本技術分組）；含 v8.50 資券照參考樣式重做",
- "expires_at": "2027-01-03T22:31:44+08:00"
+ "versionCode": 123,
+ "versionName": "8.52",
+ "apk_url": "https://muse.ai/files/1435168729690621/1878127943280321/2ndtiv4dsvjlsnci91xdqytj/fa-ren-chou-ma.apk",
+ "sha256": "98b99272b169e7da2fb3b3c9a7161ab865986fa36d6bffc4cb3c68eecfd368e7",
+ "size": 6641549,
+ "sig": "476e3980d260a3476d4f9045d63ae67fb7a25e3cdb7a99f6262fb9c433fa528c9488a2a048a52ac24265f3ff7d5b15cecb8efa6fae31019824e6018e35ac3e04",
+ "changelog": "v8.52 大戶散戶分頁照參考樣式重做（集保週資料/門檻可選/張數比例與持股人數/雙軸折線）；盤中累積保留子區塊",
+ "expires_at": "2027-01-03T22:36:42+08:00"
 }
